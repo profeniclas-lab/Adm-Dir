@@ -1,0 +1,58 @@
+// Migrado integralmente do Dir-Adm — DA-18
+export const DA_18_LESSONS = {
+  "DA-18-001": {
+    "id": "DA-18-001",
+    "objective": "Compreender poder hierárquico, identificar limites jurídicos e aplicar a distinção em provas de nível médio.",
+    "concept": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada.",
+    "explanation": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas. A análise de concursos exige reconhecer a natureza da pessoa jurídica ou do vínculo, verificar a competência e identificar a norma aplicável. A distinção não se resolve apenas pelo nome do órgão ou do cargo. Evite generalizações e observe as exceções legais quando existirem. A validade de cada atuação depende do contexto jurídico concreto.\n\nComparação essencial: Hierarquia envolve comando e revisão interna; tutela administrativa sobre entidades indiretas decorre de lei e não é hierarquia plena.\n\nAplicação em provas e atenção às pegadinhas: A relação entre ministério e autarquia não é idêntica à relação entre chefe e subordinado do mesmo órgão.",
+    "example": "Uma chefia redistribui tarefas entre unidades subordinadas dentro de suas competências.",
+    "examTip": "A banca pode afirmar indevidamente: Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação. Também é incorreto afirmar: A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal. Atenção adicional: A relação entre ministério e autarquia não é idêntica à relação entre chefe e subordinado do mesmo órgão.",
+    "summary": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+    "reviewQuestion": "Por que está errada a afirmação: Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação.",
+    "reviewAnswer": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas. Exemplo: Uma chefia redistribui tarefas entre unidades subordinadas dentro de suas competências."
+  },
+  "DA-18-002": {
+    "id": "DA-18-002",
+    "objective": "Compreender poder disciplinar, identificar limites jurídicos e aplicar a distinção em provas de nível médio.",
+    "concept": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais.",
+    "explanation": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes. A análise de concursos exige reconhecer a natureza da pessoa jurídica ou do vínculo, verificar a competência e identificar a norma aplicável. A distinção não se resolve apenas pelo nome do órgão ou do cargo. Evite generalizações e observe as exceções legais quando existirem. A validade de cada atuação depende do contexto jurídico concreto.\n\nComparação essencial: Poder disciplinar alcança vínculos funcionais e outras sujeições especiais; poder de polícia alcança restrições gerais nas hipóteses legais.\n\nAplicação em provas e atenção às pegadinhas: Multa de trânsito a cidadão não é, em regra, exercício de poder disciplinar.",
+    "example": "A administração instaura procedimento adequado para apurar possível infração funcional.",
+    "examTip": "A banca pode afirmar indevidamente: Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. Também é incorreto afirmar: A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa. Atenção adicional: Multa de trânsito a cidadão não é, em regra, exercício de poder disciplinar.",
+    "summary": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+    "reviewQuestion": "Por que está errada a afirmação: Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+    "reviewAnswer": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes. Exemplo: A administração instaura procedimento adequado para apurar possível infração funcional."
+  },
+  "DA-18-003": {
+    "id": "DA-18-003",
+    "objective": "Compreender poder regulamentar e normativo, identificar limites jurídicos e aplicar a distinção em provas de nível médio.",
+    "concept": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+    "explanation": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos. A análise de concursos exige reconhecer a natureza da pessoa jurídica ou do vínculo, verificar a competência e identificar a norma aplicável. A distinção não se resolve apenas pelo nome do órgão ou do cargo. Evite generalizações e observe as exceções legais quando existirem. A validade de cada atuação depende do contexto jurídico concreto.\n\nComparação essencial: Regulamento executivo detalha a execução da lei; não pode criar obrigação primária sem suporte jurídico, ressalvadas hipóteses constitucionais específicas.\n\nAplicação em provas e atenção às pegadinhas: Decreto regulamentar não substitui lei para inovar livremente na ordem jurídica.",
+    "example": "Um decreto detalha procedimentos de execução de lei sem inovar contra seu conteúdo.",
+    "examTip": "A banca pode afirmar indevidamente: Regulamento executivo pode contrariar livremente a lei que pretende executar. Também é incorreto afirmar: Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa. Atenção adicional: Decreto regulamentar não substitui lei para inovar livremente na ordem jurídica.",
+    "summary": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+    "reviewQuestion": "Por que está errada a afirmação: Regulamento executivo pode contrariar livremente a lei que pretende executar.",
+    "reviewAnswer": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos. Exemplo: Um decreto detalha procedimentos de execução de lei sem inovar contra seu conteúdo."
+  },
+  "DA-18-004": {
+    "id": "DA-18-004",
+    "objective": "Compreender poder de polícia, identificar limites jurídicos e aplicar a distinção em provas de nível médio.",
+    "concept": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+    "explanation": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle. A análise de concursos exige reconhecer a natureza da pessoa jurídica ou do vínculo, verificar a competência e identificar a norma aplicável. A distinção não se resolve apenas pelo nome do órgão ou do cargo. Evite generalizações e observe as exceções legais quando existirem. A validade de cada atuação depende do contexto jurídico concreto.\n\nComparação essencial: Polícia administrativa atua preventivamente ou repressivamente sobre atividades e direitos; polícia judiciária se volta à investigação de infrações penais.\n\nAplicação em provas e atenção às pegadinhas: Poder de polícia não significa apenas atividade de corporações policiais.",
+    "example": "Fiscalização sanitária verifica requisitos de funcionamento de estabelecimento conforme a lei.",
+    "examTip": "A banca pode afirmar indevidamente: Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal. Também é incorreto afirmar: Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese. Atenção adicional: Poder de polícia não significa apenas atividade de corporações policiais.",
+    "summary": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+    "reviewQuestion": "Por que está errada a afirmação: Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+    "reviewAnswer": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle. Exemplo: Fiscalização sanitária verifica requisitos de funcionamento de estabelecimento conforme a lei."
+  },
+  "DA-18-005": {
+    "id": "DA-18-005",
+    "objective": "Compreender abuso de poder: excesso e desvio de finalidade, identificar limites jurídicos e aplicar a distinção em provas de nível médio.",
+    "concept": "Excesso de poder ocorre quando agente extrapola limites de competência.",
+    "explanation": "Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei. A análise de concursos exige reconhecer a natureza da pessoa jurídica ou do vínculo, verificar a competência e identificar a norma aplicável. A distinção não se resolve apenas pelo nome do órgão ou do cargo. Evite generalizações e observe as exceções legais quando existirem. A validade de cada atuação depende do contexto jurídico concreto.\n\nComparação essencial: Excesso de poder é extrapolação de competência; desvio de finalidade ocorre quando a competência é usada para fim diverso do legal.\n\nAplicação em provas e atenção às pegadinhas: Um agente pode ser formalmente competente e ainda praticar abuso por desvio de finalidade.",
+    "example": "Fiscal competente aplica sanção para perseguir desafeto: a finalidade desviada compromete o ato.",
+    "examTip": "A banca pode afirmar indevidamente: Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Também é incorreto afirmar: Se o agente é competente, qualquer finalidade pessoal torna o ato válido. Atenção adicional: Um agente pode ser formalmente competente e ainda praticar abuso por desvio de finalidade.",
+    "summary": "Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+    "reviewQuestion": "Por que está errada a afirmação: Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência.",
+    "reviewAnswer": "Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei. Exemplo: Fiscal competente aplica sanção para perseguir desafeto: a finalidade desviada compromete o ato."
+  }
+};

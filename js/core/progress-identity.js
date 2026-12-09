@@ -1,10 +1,10 @@
 /** ADM-DIR: inspeção somente leitura. Não interpreta texto livre como ID. */
-import { APP_ID, CONTENT_AREA } from '../config/identity.js';
+import { APP_ID, ACCEPTED_AREAS } from '../config/identity.js';
 const object = value => value !== null && typeof value === 'object';
 const MAX_NODES = 500000, MAX_DEPTH = 64, MAX_ISSUES = 12;
-const MODULE = /^DEMO-\d{2,}$/;
-const TOPIC = /^DEMO-\d{2,}-\d{3,}(?:-DIAG)?$/;
-const QUESTION = /^Q-(?:REAL-)?DEMO-\d{2,}-[A-Z0-9-]+$/;
+const MODULE = /^(?:ADM|AP|DA|DEMO)-\d{2,}$/;
+const TOPIC = /^(?:ADM|AP|DA|DEMO)-\d{2,}-\d{3,}(?:-DIAG)?$/;
+const QUESTION = /^Q-(?:REAL-)?(?:ADM|AP|DA|DEMO)-\d{2,}-[A-Z0-9-]+$/;
 const ID_FIELDS = /(?:^id$|^ids$|^qid$|^key$|^module$|^scope$|Id$|Ids$)/i;
 const ID_ARRAYS = /(?:^ids$|Ids$|^questions$|^reviewQueue$)/i;
 const ID_MAPS = new Set(['modules','diagnostics','exercises','lessons','flashcards','questionHistory','reviewSchedule','reviewAttempts']);
@@ -12,7 +12,7 @@ const sentinel = value => value == null || value==='' || ['todos','todas','sem-m
 const badIdentifier = value => typeof value === 'string' && value.trim().split(/[:|/]/).some(part => {
   if (/^(?:pt-estudo|info-estudo|adm-estudo|dir-adm|mat-raclog-estudo|dir-constitucional|estudo-demo)$/i.test(part)) return true;
   if (/^Q-/i.test(part)) return !QUESTION.test(part);
-  if (/^DEMO-/i.test(part)) return !MODULE.test(part)&&!TOPIC.test(part);
+  if (/^(?:ADM|AP|DA|DEMO)-/i.test(part)) return !MODULE.test(part)&&!TOPIC.test(part);
   if (/^(?:SIM)-\d+$/.test(part)) return false;
   return /^[A-Z][A-Z0-9]*-\d+/i.test(part);
 });
@@ -22,8 +22,8 @@ const matchesField = (key, value) => {
   if (/^(?:selected)?moduleId$/i.test(key) || key==='module') return MODULE.test(value);
   if (/^(?:selected)?subtopicId$/i.test(key)) return TOPIC.test(value);
   if (/^(?:questionId|qid)$/i.test(key)) return QUESTION.test(value);
-  if (key==='area') return value===CONTENT_AREA || (value.startsWith('modulo:') && MODULE.test(value.slice(7)));
-  if (key==='scope') return value===CONTENT_AREA || value==='todas' || (value.startsWith('modulo:') && MODULE.test(value.slice(7)));
+  if (key==='area') return ACCEPTED_AREAS.includes(value) || (value.startsWith('modulo:') && MODULE.test(value.slice(7)));
+  if (key==='scope') return ACCEPTED_AREAS.includes(value) || value==='todas' || (value.startsWith('modulo:') && MODULE.test(value.slice(7)));
   return !badIdentifier(value);
 };
 const pathPart = key => /^[a-z_$][\w$]*$/i.test(key) ? '.'+key : '['+JSON.stringify(key.slice(0,70))+']';

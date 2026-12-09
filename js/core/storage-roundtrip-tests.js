@@ -29,18 +29,18 @@ export function runStorageRoundtripTests(realStorage = window.localStorage) {
   const checks = [];
   const check = (name, passed, detail = '') => checks.push({ name, passed: !!passed, detail });
   const state = createInitialState();
-  state.progress.modules['DEMO-01'] = { percentage: 42, completed: false };
-  state.progress.questionHistory['Q-DEMO-01-001-01'] = [{ correct: true, at: '2026-01-01T00:00:00.000Z' }];
-  state.progress.errors.push({ questionId: 'Q-DEMO-01-001-02', count: 1 });
+  state.progress.modules['ADM-01'] = { percentage: 42, completed: false };
+  state.progress.questionHistory['Q-ADM-01-001-01'] = [{ correct: true, at: '2026-01-01T00:00:00.000Z' }];
+  state.progress.errors.push({ questionId: 'Q-ADM-01-001-02', count: 1 });
   const original = JSON.stringify(state);
   try {
     const isolated = mockStorage();
     check('Primeiro salvamento em instalação vazia', simulatedSave(isolated, state).ok);
     const loaded = inspectStoredProgress(isolated);
     check('Recarga simulada mantém módulos, histórico e erros', loaded.ok && JSON.stringify(normalizeState(loaded.state).progress) === JSON.stringify(state.progress));
-    state.progress.modules['DEMO-01'].percentage = 75;
+    state.progress.modules['ADM-01'].percentage = 75;
     check('Segundo salvamento confirmado', simulatedSave(isolated, state).ok);
-    check('Segunda recarga conserva a última alteração', inspectStoredProgress(isolated).state?.progress.modules['DEMO-01']?.percentage === 75);
+    check('Segunda recarga conserva a última alteração', inspectStoredProgress(isolated).state?.progress.modules['ADM-01']?.percentage === 75);
     const corrupt = mockStorage({ [STORAGE_KEY]: '{arquivo-incompleto' });
     const corruptBefore = corrupt.snapshot();
     check('JSON corrompido não é substituído', !simulatedSave(corrupt, state).ok && corrupt.snapshot() === corruptBefore);

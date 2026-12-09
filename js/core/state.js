@@ -26,6 +26,19 @@ export function normalizeState(candidate) {
   if (!candidate || typeof candidate !== "object" || Array.isArray(candidate)) return initial;
   // Falha fechada: jamais transforma estado de outro aplicativo em ADM-DIR.
   if (candidate.schemaVersion !== STATE_SCHEMA_VERSION || candidate.appId !== APP_ID || !inspectProgressIdentity(candidate).ok) return initial;
+  // O catálogo DEMO foi desativado na Fase D. Preservar o snapshot completo
+  // dos testes anteriores, sem misturá-los à aprendizagem administrativa.
+  // A normalização é somente em memória; a gravação normal mantém a proteção
+  // de conflitos. Nunca limpar um estado que já contém identificadores reais.
+  const activity = JSON.stringify({navigation:candidate.navigation,progress:candidate.progress});
+  if (/(?:Q-(?:REAL-)?|)DEMO-\d{2,}/.test(activity)
+      && !/(?:ADM|AP|DA)-\d{2,}/.test(activity)) {
+    return {
+      ...initial, preferences:{...initial.preferences,...candidate.preferences},
+      metadata:{...initial.metadata,...candidate.metadata,
+        phaseDDemoArchive:JSON.stringify(candidate)}
+    };
+  }
   return {
     ...initial, ...candidate,
     navigation: { ...initial.navigation, ...(candidate.navigation || {}) },

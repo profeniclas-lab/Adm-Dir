@@ -1,3 +1,3 @@
-import { DEMO_QUESTIONS } from './demo/demo-01-questions.js';
-export const QUESTIONS = [...DEMO_QUESTIONS];
+// Banco real será importado na Fase E. Dados demonstrativos inativos.
+export const QUESTIONS = [];
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);

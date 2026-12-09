@@ -141,15 +141,15 @@ export function runPhase22Audit(settingsRoot){
     });
   });
   group('Integração e preservação do progresso real',()=>{
-    add(MODULES.length ? 'Suítes integradas sem falhas nem pendências' : 'Suítes de isolamento sem falhas (fluxos pedagógicos pendentes)',()=>{
-      const r=runIntegrationReport();return {ok:r.summary?.failed===0&&(MODULES.length===0||r.summary?.pending===0),
+    add('Suítes integradas sem falhas (questões pendentes na Fase E)',()=>{
+      const r=runIntegrationReport();return {ok:r.summary?.failed===0,
         detail:`${r.summary?.ok||0} aprovadas; ${r.summary?.failed||0} falhas; ${r.summary?.pending||0} pendentes`};
     });
     add('Armazenamento real legível e esquema compatível',()=>storageReadable&&!!state);
     add('Auditoria não escreveu progresso real',()=>storageReadable&&window.localStorage.getItem(STORAGE_KEY)===beforeRaw);
   });
   const failed=checks.filter(x=>!x.passed).length;
-  return {version:'ADM-DIR-B',generatedAt:new Date().toISOString(),readOnly:true,
+  return {version:'ADM-DIR-D',generatedAt:new Date().toISOString(),readOnly:true,
     total:checks.length,passed:checks.length-failed,failed,ok:failed===0,groups,
     manualPending:[
       'Exportar e validar um backup JSON real antes de atualizar',

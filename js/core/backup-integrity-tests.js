@@ -20,21 +20,21 @@ export function runBackupIntegrityChecks(storage=window.localStorage){
   check('Recuperação bruta do ADM-DIR é aceita',normalizeRecoveryInput(state).ok);
   check('Recuperação bruta administrativa é rejeitada',!normalizeRecoveryInput({...state,appId:'adm-estudo'}).ok);
   const nestedCases = [
-    ['Fila de revisão: módulo administrativo',p=>{p.reviewQueue=[{moduleId:'ADM-01'}];}],
-    ['Simulado: IDs de questões administrativos',p=>{p.simulados={active:{ids:['Q-DA-17-001-01']},history:[]};}],
-    ['Simulado: histórico de área administrativa',p=>{p.simulados={active:null,history:[{area:'AP'}]};}],
-    ['Banco: sessão com questão administrativa',p=>{p.questionBank={session:{ids:['Q-ADM-01-001-01']}};}],
-    ['Banco: filtro de módulo administrativo',p=>{p.questionBank={filter:{moduleId:'DA-17'}};}],
-    ['Revisão adaptativa: chave administrativa',p=>{p.adaptiveReview={'question:Q-ADM-01-001-01':{}};}],
-    ['Jornada: ID composto administrativo',p=>{p.journey={events:[{id:'question:2026-11-26:Q-ADM-01-001-01'}]};}]
+    ['Fila de revisão: módulo de outra disciplina',p=>{p.reviewQueue=[{moduleId:'CONST-01'}];}],
+    ['Simulado: IDs de questões de outra disciplina',p=>{p.simulados={active:{ids:['Q-POR-17-001-01']},history:[]};}],
+    ['Simulado: histórico de área de outra disciplina',p=>{p.simulados={active:null,history:[{area:'CONST'}]};}],
+    ['Banco: sessão com questão de outra disciplina',p=>{p.questionBank={session:{ids:['Q-CONST-01-001-01']}};}],
+    ['Banco: filtro de módulo de outra disciplina',p=>{p.questionBank={filter:{moduleId:'POR-17'}};}],
+    ['Revisão adaptativa: chave de outra disciplina',p=>{p.adaptiveReview={'question:Q-CONST-01-001-01':{}};}],
+    ['Jornada: ID composto de outra disciplina',p=>{p.journey={events:[{id:'question:2026-11-26:Q-CONST-01-001-01'}]};}]
   ];
   for(const [name,mutate] of nestedCases){
     const candidate=JSON.parse(JSON.stringify(state));mutate(candidate.progress);
     check(name,!validateProgressBackup(envelope(candidate)).valid);
   }
-  check('Validação local bloqueia IDs administrativos aninhados',(()=>{const candidate=JSON.parse(JSON.stringify(state));candidate.progress.reviewQueue=[{questionId:'Q-ADM-01-001-01'}];return !validateStateForSaving(candidate);})());
-  check('Texto explicativo que menciona ADM não é bloqueado',(()=>{const candidate=JSON.parse(JSON.stringify(state));candidate.progress.questionHistory['Q-DEMO-01-001-01']={note:'Exemplo textual: ADM-01 é um código antigo.'};return inspectProgressIdentity(candidate).ok&&validateProgressBackup(envelope(candidate)).valid;})());
-  const fake={getItem:k=>k===STORAGE_KEY?JSON.stringify({...state,progress:{...state.progress,reviewQueue:[{moduleId:'ADM-01'}]}}):null};
+  check('Validação local bloqueia IDs de outra disciplina aninhados',(()=>{const candidate=JSON.parse(JSON.stringify(state));candidate.progress.reviewQueue=[{questionId:'Q-CONST-01-001-01'}];return !validateStateForSaving(candidate);})());
+  check('Texto explicativo que menciona CONST não é bloqueado',(()=>{const candidate=JSON.parse(JSON.stringify(state));candidate.progress.questionHistory['Q-DEMO-01-001-01']={note:'Exemplo textual: CONST-01 é um código antigo.'};return inspectProgressIdentity(candidate).ok&&validateProgressBackup(envelope(candidate)).valid;})());
+  const fake={getItem:k=>k===STORAGE_KEY?JSON.stringify({...state,progress:{...state.progress,reviewQueue:[{moduleId:'CONST-01'}]}}):null};
   check('Inspeção local não altera progresso incompatível',!inspectStoredProgress(fake).ok);
 
  }catch(e){check('Testes de referência',false,String(e?.message||e));}

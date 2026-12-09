@@ -24,9 +24,9 @@ const storage={getItem(k){touched.push(k);return data.get(k)??null},setItem(k,v)
 globalThis.window={localStorage:storage};globalThis.localStorage=storage;
 let state=loadState();
 assert.equal(state.appId,APP_ID);
-state.progress.modules['DEMO-01']={started:true};
+state.progress.modules['ADM-01']={started:true};
 assert.equal(saveState(state).ok,true);
-assert.equal(loadState().progress.modules['DEMO-01'].started,true);
+assert.equal(loadState().progress.modules['ADM-01'].started,true);
 const envelope={format:BACKUP_FORMAT,backupVersion:1,storageKey:STORAGE_KEY,createdAt:new Date().toISOString(),schemaVersion:identity.STATE_SCHEMA_VERSION,state};
 assert.equal(validateProgressBackup(envelope).valid,true);
 for(const other of ['adm-estudo','dir-adm','dir-constitucional','estudo-demo','pt-estudo','info-estudo','mat-raclog-estudo']){
@@ -34,7 +34,7 @@ for(const other of ['adm-estudo','dir-adm','dir-constitucional','estudo-demo','p
  assert.equal(normalizeRecoveryInput({...state,appId:other}).ok,false);
 }
 for(const k of foreignKeys)assert.equal(validateProgressBackup({...envelope,storageKey:k}).valid,false);
-for(const prefix of ['ADM','AP','DA','CONST','POR','INF']){
+for(const prefix of ['CONST','POR','INF']){
  const candidate=structuredClone(state);candidate.progress.modules[prefix+'-01']={started:true};
  assert.equal(validateProgressBackup({...envelope,state:candidate}).valid,false);
 }
