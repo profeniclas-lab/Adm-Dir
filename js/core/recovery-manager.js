@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — consulta, exportação e liberação manual de cópias locais. */
+/** ADM-DIR — consulta, exportação e liberação manual de cópias locais. */
 import { RECOVERY_KEY, clearRecoveryCopy, normalizeRecoveryInput } from './progress-recovery-guard.js';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function recoveryCopyInfo(storage=window.localStorage){
@@ -8,7 +8,7 @@ export function recoveryCopyInfo(storage=window.localStorage){
     let parsed;try{parsed=JSON.parse(raw);}catch{return {exists:true,valid:false,bytes:new Blob([raw]).size,message:'Cópia ilegível: preservada sem alteração.'};}
     const checked=normalizeRecoveryInput(parsed);
     return {exists:true,valid:checked.ok,bytes:new Blob([raw]).size,updatedAt:checked.ok?checked.backup.state?.metadata?.updatedAt:null,
-      message:checked.ok?'Cópia ESTUDO-DEMO compatível encontrada.':'Cópia incompatível ou inválida; preservada sem alteração.'};
+      message:checked.ok?'Cópia ADM-DIR compatível encontrada.':'Cópia incompatível ou inválida; preservada sem alteração.'};
   }catch{return {exists:true,valid:false,inaccessible:true,message:'Armazenamento local inacessível.'};}
 }
 export function exportRecoveryCopy(storage=window.localStorage){
@@ -17,7 +17,7 @@ export function exportRecoveryCopy(storage=window.localStorage){
   try{
     if(!normalizeRecoveryInput(JSON.parse(raw)).ok)return {ok:false,message:'Cópia incompatível preservada; exportação bloqueada.'};
     const url=URL.createObjectURL(new Blob([raw],{type:'application/json;charset=utf-8'})),a=document.createElement('a');
-    a.href=url;a.download=`estudo-demo-recuperacao-local-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
+    a.href=url;a.download=`adm-dir-recuperacao-local-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
     return {ok:true,message:'Download solicitado; confirme se o arquivo foi salvo antes de liberar a cópia local.'};
   }catch{return {ok:false,message:'Não foi possível baixar a cópia; dados mantidos.'};}
@@ -41,6 +41,6 @@ export function renderRecoveryManager(){
   <h2 class="section-title">Cópia local de recuperação</h2>${detail}
   <button type="button" class="btn" data-recovery-export="1" ${info.valid?'':'disabled'}>Baixar cópia anterior (.json)</button>
   <button type="button" class="btn" data-recovery-release="1" ${info.valid?'':'disabled'}>Liberar cópia local</button>
-  <p class="page-subtitle">Baixe e preserve externamente a cópia antes de liberá-la. Somente arquivos ESTUDO-DEMO são aceitos na restauração.</p>
+  <p class="page-subtitle">Baixe e preserve externamente a cópia antes de liberá-la. Somente arquivos ADM-DIR são aceitos na restauração.</p>
   <p id="recovery-manager-result" role="status" aria-live="polite"></p></section>`;
 }

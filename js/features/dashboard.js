@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — Dashboard focado, somente leitura.
+/** ADM-DIR — Dashboard focado, somente leitura.
  * Mantém export dashboardSummary; testes técnicos estão em Configurações.
  * Não grava, migra, apaga ou recalcula os registros persistidos.
  */
@@ -72,10 +72,10 @@ export function dashboardLayoutChecks(root, navigationRoot = globalThis.document
     ['Navegação para estatísticas disponível',!!root?.querySelector('[data-nav="estatisticas"]')],
     ['Navegação para Configurações disponível',!!root?.querySelector('[data-nav="configuracoes"]') || !!navigationRoot?.querySelector('#sidebar [data-nav="configuracoes"]')]
   ];
-  return {version:'DEMO-B',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
+  return {version:'ADM-DIR-B',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
 }
 export function formatDashboardLayoutReport(r) {
-  return ['ESTUDO-DEMO | VERIFICAÇÃO DO DASHBOARD','Gerado em: '+r.generatedAt,
+  return ['ADM-DIR | VERIFICAÇÃO DO DASHBOARD','Gerado em: '+r.generatedAt,
     'Teste estrutural: '+(r.ok?'APROVADO':'COM FALHAS'),
     ...r.checks.map(x=>`${x.passed?'OK':'FALHA'} — ${x.name}`),
     'Somente leitura; nenhuma resposta é alterada.',
@@ -87,7 +87,7 @@ export function renderDashboard(mainElement,state) {
   const nextDue=s.scheduled.filter(x=>Date.parse(x.dueAt)>Date.now()).sort((a,b)=>Date.parse(a.dueAt)-Date.parse(b.dueAt))[0];
   const copy=s.active.length?
     `Você iniciou ${s.active.length} módulo(s). Os módulos concluídos saem das pendências, mas continuam disponíveis em Módulos.`:
-    MODULES.length ? 'Escolha um módulo para começar. Seu progresso aparecerá aqui à medida que estudar.' : 'Demonstração em preparação. Identidade e progresso separados; os módulos serão disponibilizados nas próximas fases.';
+    MODULES.length ? 'Catálogo demonstrativo temporário. Os conteúdos administrativos serão migrados nas próximas fases.' : 'Conteúdo administrativo em preparação. Identidade e progresso separados; os módulos serão disponibilizados nas próximas fases.';
   mainElement.innerHTML=`<section aria-labelledby="pageTitle" id="dashboard-focus">
     <h1 class="page-title" id="pageTitle">Seu painel de estudos</h1>
     <p class="page-subtitle">${esc(copy)}</p>
@@ -117,7 +117,7 @@ export function renderDashboard(mainElement,state) {
       </div>
     </section>
     <section style="margin:20px 0;border-top:1px solid var(--border,#e2e8f0);padding-top:14px" aria-label="Verificação estrutural do Dashboard">
-      <details><summary style="cursor:pointer">Verificação do Dashboard — ESTUDO-DEMO</summary>
+      <details><summary style="cursor:pointer">Verificação do Dashboard — ADM-DIR</summary>
         <p>Teste estrutural de leitura, sem alterações no progresso.</p>
         <button type="button" class="btn" id="dashboard-audit">Verificar estrutura</button>
         <button type="button" class="btn" id="dashboard-audit-download" disabled>Baixar relatório TXT</button>
@@ -138,7 +138,7 @@ export function renderDashboard(mainElement,state) {
   down?.addEventListener('click',()=>{
     if(!report)return;
     const url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='estudo-demo-verificacao-dashboard.txt';
+    const a=document.createElement('a');a.href=url;a.download='adm-dir-verificacao-dashboard.txt';
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

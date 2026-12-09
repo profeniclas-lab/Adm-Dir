@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — validação de envelopes de backup, sem escrita. */
+/** ADM-DIR — validação de envelopes de backup, sem escrita. */
 import { STORAGE_KEY } from './storage.js';
 import { APP_ID, STATE_SCHEMA_VERSION } from './state.js';
 import { inspectProgressIdentity } from './progress-identity.js';
@@ -45,7 +45,7 @@ export function validateProgressBackup(value) {
   if(!isDate(value.createdAt))errors.push('Data de criação inválida.');
   if(!isObject(value.state))errors.push('O estado pedagógico não é um objeto válido.');
   const state=isObject(value.state)?value.state:{};
-  if(state.appId!==APP_ID)errors.push('Identidade do estado incompatível com ESTUDO-DEMO.');
+  if(state.appId!==APP_ID)errors.push('Identidade do estado incompatível com ADM-DIR.');
   if(value.schemaVersion!==STATE_SCHEMA_VERSION||state.schemaVersion!==STATE_SCHEMA_VERSION||value.schemaVersion!==state.schemaVersion)errors.push(`Esquema incompatível: exigida versão ${STATE_SCHEMA_VERSION}.`);
   for(const field of ['progress','navigation','preferences','metadata'])if(!isObject(state[field]))errors.push(`Seção ${field} ausente ou inválida.`);
   const p=isObject(state.progress)?state.progress:{};

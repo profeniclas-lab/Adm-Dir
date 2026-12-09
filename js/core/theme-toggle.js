@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — preferência visual isolada, sem alterar estado pedagógico. */
+/** ADM-DIR — preferência visual isolada, sem alterar estado pedagógico. */
 import { THEME_KEY } from '../config/identity.js';
 (function () {
   'use strict';
@@ -33,7 +33,7 @@ import { THEME_KEY } from '../config/identity.js';
     try {
       window.localStorage.setItem(THEME_KEY, next);
     } catch (error) {
-      console.warn('[ESTUDO-DEMO] Não foi possível salvar a preferência visual.', error);
+      console.warn('[ADM-DIR] Não foi possível salvar a preferência visual.', error);
     }
     refreshThemeControls();
   }

@@ -10,12 +10,12 @@ export { STORAGE_KEY };
 export function loadState() {
   try {
     const status = inspectStoredProgress();
-    if (!status.ok) { console.error("[ESTUDO-DEMO] Progresso protegido:", status.message); return createInitialState(); }
+    if (!status.ok) { console.error("[ADM-DIR] Progresso protegido:", status.message); return createInitialState(); }
     const raw = window.localStorage.getItem(STORAGE_KEY);
     establishProgressBaseline(raw);
     return status.code === "empty" ? createInitialState() : normalizeState(status.state);
   } catch (error) {
-    console.error("[ESTUDO-DEMO] Falha ao carregar progresso:", error);
+    console.error("[ADM-DIR] Falha ao carregar progresso:", error);
     return createInitialState();
   }
 }
@@ -39,7 +39,7 @@ export function saveState(state) {
     acknowledgeProgressWrite(serialized);
     return { ok: true };
   } catch (error) {
-    console.error("[ESTUDO-DEMO] Falha ao salvar progresso:", error);
+    console.error("[ADM-DIR] Falha ao salvar progresso:", error);
     return { ok: false, error };
   }
 }

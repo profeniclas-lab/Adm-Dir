@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — testes em armazenamento simulado; progresso real somente leitura. */
+/** ADM-DIR — testes em armazenamento simulado; progresso real somente leitura. */
 import { STORAGE_KEY } from './storage.js';
 import { createInitialState, normalizeState } from './state.js';
 import { inspectStoredProgress, validateStateForSaving } from './storage-safety.js';
@@ -64,7 +64,7 @@ export function runStorageRoundtripTests(realStorage = window.localStorage) {
   return { ok: checks.every(c => c.passed), checks, realStorageReadOnly: true };
 }
 export function formatStorageRoundtripTests(report) {
-  return ['ESTUDO-DEMO | TESTES DE CARREGAMENTO E SALVAMENTO',
+  return ['ADM-DIR | TESTES DE CARREGAMENTO E SALVAMENTO',
     'Escritas apenas em Map simulado; armazenamento real consultado sem modificações.', '',
     ...report.checks.map(c => `${c.passed ? 'OK' : 'FALHA'} — ${c.name}${c.detail ? ': ' + c.detail : ''}`), '',
     report.ok ? 'Verificações concluídas sem falhas.' : 'Há verificações pendentes ou falhas. Preserve backups.',

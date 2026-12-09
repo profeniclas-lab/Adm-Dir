@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — reinício simples por decisão explícita, sem upload obrigatório.
+/** ADM-DIR — reinício simples por decisão explícita, sem upload obrigatório.
  * Opera sobre a versão mais recente do navegador, nunca sobre snapshot antigo.
  */
 import { STORAGE_KEY } from './storage.js';
@@ -88,7 +88,7 @@ export function inspectResetReadOnly(storage=window.localStorage) {
     }
     add('Nenhum arquivo de backup é obrigatório',true);
   } catch(e) {add('Leitura dos dados existentes',false);}
-  return {version:'DEMO-B',date:new Date().toISOString(),checks,ok:checks.every(x=>x.passed),readOnly:true};
+  return {version:'ADM-DIR-B',date:new Date().toISOString(),checks,ok:checks.every(x=>x.passed),readOnly:true};
 }
 export function installResetUI(main) {
   const card=main.querySelector('#settings-reset');
@@ -122,14 +122,14 @@ export function installResetUI(main) {
   let report='';const output=card.querySelector('#reset-audit-result');const download=card.querySelector('#reset-audit-download');
   card.querySelector('#reset-audit').addEventListener('click',()=>{
     const r=inspectResetReadOnly();
-    report=['ESTUDO-DEMO | VERIFICAÇÃO DE REINÍCIO',r.date,
+    report=['ADM-DIR | VERIFICAÇÃO DE REINÍCIO',r.date,
       ...r.checks.map(x=>(x.passed?'OK':'FALHA')+' — '+x.name),'Somente leitura.'].join('\n');
     output.textContent=report;download.disabled=false;
   });
   download.addEventListener('click',()=>{
     if(!report)return;
     const blob=new Blob([report],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=url;a.download='estudo-demo-verificacao-reinicio.txt';document.body.appendChild(a);
+    a.href=url;a.download='adm-dir-verificacao-reinicio.txt';document.body.appendChild(a);
     try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

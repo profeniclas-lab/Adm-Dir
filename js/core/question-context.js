@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — texto-base por ID e blocos com elementos visuais na ordem original. */
+/** ADM-DIR — texto-base por ID e blocos com elementos visuais na ordem original. */
 import { getTextoBase } from '../data/textos-base.js';
 import { renderQuestionMedia } from './question-media.js';
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

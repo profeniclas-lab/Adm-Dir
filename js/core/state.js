@@ -24,7 +24,7 @@ export function createInitialState() {
 export function normalizeState(candidate) {
   const initial = createInitialState();
   if (!candidate || typeof candidate !== "object" || Array.isArray(candidate)) return initial;
-  // Falha fechada: jamais transforma estado de outro aplicativo em Demonstração.
+  // Falha fechada: jamais transforma estado de outro aplicativo em ADM-DIR.
   if (candidate.schemaVersion !== STATE_SCHEMA_VERSION || candidate.appId !== APP_ID || !inspectProgressIdentity(candidate).ok) return initial;
   return {
     ...initial, ...candidate,

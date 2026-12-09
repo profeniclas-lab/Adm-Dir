@@ -1,4 +1,4 @@
-/** Configuração exclusiva ESTUDO-DEMO. Fase B: conexão bloqueada por padrão. */
+/** Configuração exclusiva ADM-DIR. Fase B: conexão bloqueada por padrão. */
 import { APP_ID, APP_NAME } from './identity.js';
 export const DRIVE_OAUTH_CONFIG = Object.freeze({
   enabled: false,

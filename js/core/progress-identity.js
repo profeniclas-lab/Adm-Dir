@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO: inspeção somente leitura. Não interpreta texto livre como ID. */
+/** ADM-DIR: inspeção somente leitura. Não interpreta texto livre como ID. */
 import { APP_ID, CONTENT_AREA } from '../config/identity.js';
 const object = value => value !== null && typeof value === 'object';
 const MAX_NODES = 500000, MAX_DEPTH = 64, MAX_ISSUES = 12;
@@ -10,7 +10,7 @@ const ID_ARRAYS = /(?:^ids$|Ids$|^questions$|^reviewQueue$)/i;
 const ID_MAPS = new Set(['modules','diagnostics','exercises','lessons','flashcards','questionHistory','reviewSchedule','reviewAttempts']);
 const sentinel = value => value == null || value==='' || ['todos','todas','sem-modulo','sem-subtopico'].includes(value);
 const badIdentifier = value => typeof value === 'string' && value.trim().split(/[:|/]/).some(part => {
-  if (/^(?:pt-estudo|info-estudo|adm-estudo|dir-adm|mat-raclog-estudo)$/i.test(part)) return true;
+  if (/^(?:pt-estudo|info-estudo|adm-estudo|dir-adm|mat-raclog-estudo|dir-constitucional|estudo-demo)$/i.test(part)) return true;
   if (/^Q-/i.test(part)) return !QUESTION.test(part);
   if (/^DEMO-/i.test(part)) return !MODULE.test(part)&&!TOPIC.test(part);
   if (/^(?:SIM)-\d+$/.test(part)) return false;

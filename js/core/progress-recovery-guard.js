@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — recuperação isolada, sem importar dados administrativos. */
+/** ADM-DIR — recuperação isolada, sem importar dados administrativos. */
 import { STORAGE_KEY } from './storage.js';
 import { APP_ID, STATE_SCHEMA_VERSION } from './state.js';
 import { BACKUP_FORMAT, validateProgressBackup } from './progress-backup-validator.js';

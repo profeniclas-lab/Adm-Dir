@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — manutenção e testes: funções existentes, sem escrita no progresso. */
+/** ADM-DIR — manutenção e testes: funções existentes, sem escrita no progresso. */
 import { renderIntegrationReportButton } from '../core/integration-report.js';
 import { renderPedagogicalFlowTestsButton } from '../core/pedagogical-flow-tests.js';
 import { renderStorageRoundtripTestsButton } from '../core/storage-roundtrip-tests.js';
@@ -22,7 +22,7 @@ export function maintenanceChecks(root) {
     ['Dashboard sem testes técnicos', !document.querySelector('#dashboard-technical-tools')],
     ['Menu Configurações presente', !!document.querySelector('[data-nav="configuracoes"]')]
   ];
-  return {version:'DEMO-B',generatedAt:new Date().toISOString(),checks:checks.map(([name,passed])=>({name,passed:!!passed})),ok:checks.every(x=>x[1])};
+  return {version:'ADM-DIR-B',generatedAt:new Date().toISOString(),checks:checks.map(([name,passed])=>({name,passed:!!passed})),ok:checks.every(x=>x[1])};
 }
 function consistencyLines() {
   try {
@@ -43,7 +43,7 @@ function consistencyLines() {
   } catch (error) { return [`Não foi possível concluir a verificação de consistência: ${String(error?.message || error)}`]; }
 }
 export function formatMaintenanceReport(report) {
-  return ['ESTUDO-DEMO — RELATÓRIO DE MANUTENÇÃO', 'Gerado em: '+report.generatedAt,
+  return ['ADM-DIR — RELATÓRIO DE MANUTENÇÃO', 'Gerado em: '+report.generatedAt,
     'VERIFICAÇÃO ESTRUTURAL: '+(report.ok?'APROVADA':'COM FALHAS'),
     ...report.checks.map(c=>`${c.passed?'OK':'FALHA'} — ${c.name}`),
     '', 'CONSISTÊNCIA DOS REGISTROS (SOMENTE LEITURA)',...consistencyLines(),
@@ -81,7 +81,7 @@ export function installMaintenanceUI(main) {
   download.addEventListener('click',()=>{
     if(!report)return;
     const url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='estudo-demo-manutencao.txt';
+    const a=document.createElement('a');a.href=url;a.download='adm-dir-manutencao.txt';
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

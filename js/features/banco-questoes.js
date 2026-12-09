@@ -1,5 +1,5 @@
 /**
- * ESTUDO-DEMO — Banco de Questões.
+ * ADM-DIR — Banco de Questões.
  * Filtros, alternativas, gabaritos e histórico preservados; nomes de formatos corrigidos.
  */
 import { MODULES, AREAS } from '../data/modules.js';

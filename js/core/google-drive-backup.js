@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — Google Drive manual (GIS / drive.file), separado do ADM-ESTUDO.
+/** ADM-DIR — Google Drive manual (GIS / drive.file), separado do ADM-ESTUDO.
  * Token somente em memória. Não mescla dispositivos; confirma e verifica cada gravação.
  */
 import { DRIVE_OAUTH_CONFIG } from '../config/google-drive-oauth.js';
@@ -68,7 +68,7 @@ async function call(url,{method='GET',body,headers={},format='json'}={}){
   if(!response.ok){let detail='';try{detail=(await response.json()).error?.message||'';}catch{}throw Error(`Google Drive HTTP ${response.status}: ${detail}`);}
   return format==='text'?response.text():response.json();
 }
-// Consulta exclusivamente nomes reservados do ESTUDO-DEMO; nenhum
+// Consulta exclusivamente nomes reservados do ADM-DIR; nenhum
 // conteúdo de item sem marcador é lido. Colisão de nomes bloqueia a operação.
 const FILE_FIELDS='id,name,mimeType,parents,version,modifiedTime,size,appProperties,trashed';
 export function isOwnedDriveItem(item,name,mime,parent=null) {
@@ -81,7 +81,7 @@ export function selectOwnedDriveItem(data,name,mime,parent=null) {
     throw Error('Itens ambíguos no Google Drive; operação bloqueada.');
   const item=data.files[0];
   if(item&&!isOwnedDriveItem(item,name,mime,parent))
-    throw Error('Item sem identidade exclusiva do ESTUDO-DEMO; operação bloqueada.');
+    throw Error('Item sem identidade exclusiva do ADM-DIR; operação bloqueada.');
   return item||null;
 }
 export function driveLookupQuery(name,parent=null,mime=null) {
@@ -120,22 +120,22 @@ function parseRemote(raw){
   return {payload,summary:checked.summary};
 }
 async function createRemote(folderId,serialized){
-  const boundary=`estudoDemo${Date.now()}${Math.random().toString(16).slice(2)}`;
-  const meta={name:DRIVE_OAUTH_CONFIG.fileName,mimeType:FILE_MIME,parents:[folderId],appProperties:DRIVE_OAUTH_CONFIG.appProperties,description:'Backup manual ESTUDO-DEMO — Demonstração'};
+  const boundary=`admDir${Date.now()}${Math.random().toString(16).slice(2)}`;
+  const meta={name:DRIVE_OAUTH_CONFIG.fileName,mimeType:FILE_MIME,parents:[folderId],appProperties:DRIVE_OAUTH_CONFIG.appProperties,description:'Backup manual ADM-DIR — Administração e Direito Administrativo'};
   const body=new Blob([`--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(meta)}\r\n`,
     `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n`,serialized,`\r\n--${boundary}--`]);
   return call(UPLOAD+'?uploadType=multipart&fields='+FILE_FIELDS,{method:'POST',headers:{'Content-Type':`multipart/related; boundary=${boundary}`},body});
 }
 const metadata=id=>call(`${API}/${encodeURIComponent(id)}?fields=${FILE_FIELDS}`);
 async function archiveRemote(id){
-  const name=`ESTUDO-DEMO-progresso-anterior-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
+  const name=`ADM-DIR-progresso-anterior-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
   return call(`${API}/${encodeURIComponent(id)}/copy?fields=id,name`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,appProperties:DRIVE_OAUTH_CONFIG.appProperties})});
 }
 async function saveOnDrive(ask,show){
   if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
   const local=readLocalBackup();const {folder,file}=await locate();
   if(!file){
-    if(!ask('Criar o primeiro backup do ESTUDO-DEMO no Google Drive?'))return 'Envio cancelado.';
+    if(!ask('Criar o primeiro backup do ADM-DIR no Google Drive?'))return 'Envio cancelado.';
     if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado durante o envio.');
     const destination=folder||await findFolder(true);
     const created=await createRemote(destination.id,local.serialized);
@@ -147,7 +147,7 @@ async function saveOnDrive(ask,show){
   const old=parseRemote(await remoteText(file));
   if(samePedagogicalProgress(local.payload,old.payload))return 'O progresso pedagógico já está salvo no Drive. Nenhuma gravação necessária.';
   show('Comparando versões do progresso local e remoto…');
-  if(!ask(`Substituir backup do ESTUDO-DEMO no Drive (${dateText(file.modifiedTime)}) pelo deste aparelho? Será feita uma cópia remota anterior. Não haverá mesclagem.`))return 'Envio cancelado.';
+  if(!ask(`Substituir backup do ADM-DIR no Drive (${dateText(file.modifiedTime)}) pelo deste aparelho? Será feita uma cópia remota anterior. Não haverá mesclagem.`))return 'Envio cancelado.';
   if(!ask('CONFIRMAÇÃO FINAL: arquivar o backup anterior e substituir pelo progresso atual?'))return 'Envio cancelado.';
   if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado. Operação cancelada.');
   const before=await metadata(file.id);
@@ -158,18 +158,18 @@ async function saveOnDrive(ask,show){
   await call(`${UPLOAD}/${encodeURIComponent(file.id)}?uploadType=media&fields=id,name,version,modifiedTime`,{method:'PATCH',headers:{'Content-Type':'application/json'},body:local.serialized});
   const verified=parseRemote(await remoteText(file));
   if(!samePedagogicalProgress(verified.payload,local.payload))throw Error('Atualização realizada mas conteúdo não confere; preserve os backups.');
-  return 'Backup ESTUDO-DEMO atualizado e verificado. A versão anterior foi arquivada.';
+  return 'Backup ADM-DIR atualizado e verificado. A versão anterior foi arquivada.';
 }
 async function restoreFromDrive(ask){
   if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
-  const {file}=await locate();if(!file)throw Error('Nenhum backup ESTUDO-DEMO encontrado no Drive.');
+  const {file}=await locate();if(!file)throw Error('Nenhum backup ADM-DIR encontrado no Drive.');
   const raw=await remoteText(file);const checked=parseRemote(raw);
   const local=inspectStoredProgress();if(!local.ok)throw Error('Restauração bloqueada: '+local.message);
   const before=window.localStorage.getItem(STORAGE_KEY);
   const prepared=await prepareProgressRestore(new File([raw],DRIVE_OAUTH_CONFIG.fileName,{type:FILE_MIME}));
   if(!prepared.ok)throw Error('Restauração bloqueada: '+prepared.message);
   const summary=checked.summary;
-  if(!ask(`Restaurar backup ESTUDO-DEMO de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
+  if(!ask(`Restaurar backup ADM-DIR de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
   if(!ask('CONFIRMAÇÃO FINAL: a restauração solicitará download do estado anterior. Continuar?'))return 'Restauração cancelada.';
   if(window.localStorage.getItem(STORAGE_KEY)!==before)throw Error('Progresso local alterado; restauração cancelada.');
   const result=restoreProgressBackup(prepared,true);if(!result.ok)throw Error(result.message);
@@ -219,7 +219,7 @@ export function installDriveBackupUI(root){
     }catch(e){operationBusy=false;show(readableError(e));update();}
   });
   save.addEventListener('click',()=>run(()=>saveOnDrive(window.confirm.bind(window),show),'Validando progresso local…'));
-  restore.addEventListener('click',()=>run(()=>restoreFromDrive(window.confirm.bind(window)),'Consultando backup ESTUDO-DEMO…'));
+  restore.addEventListener('click',()=>run(()=>restoreFromDrive(window.confirm.bind(window)),'Consultando backup ADM-DIR…'));
   disconnect.addEventListener('click',()=>{if(operationBusy)return;
     if(token&&window.google?.accounts?.oauth2?.revoke)try{window.google.accounts.oauth2.revoke(token,()=>{});}catch{}
     token=null;expiresAt=0;show('Conta desconectada. Progresso e backups preservados.');update();});

@@ -31,7 +31,7 @@ if (storageSafety.ok) refreshUnifiedReviewQueue(state);
 else showStorageSafetyWarning(storageSafety);
 const mainElement = document.getElementById("main");
 const catalogErrors = validateCatalog();
-if (catalogErrors.length) console.error("[ESTUDO-DEMO] Catálogo inválido:", catalogErrors);
+if (catalogErrors.length) console.error("[ADM-DIR] Catálogo inválido:", catalogErrors);
 let activeView = 'module';
 let lessonSubtopicId = null;
 let lessonAnswerShown = false;
@@ -54,7 +54,7 @@ function renderCurrentPage() {
   if (!mainElement) return;
   // Converte antigas rotas sem página e recupera rotas desconhecidas sem afetar o progresso.
   state.navigation.currentRoute = normalizeRoute(state.navigation.currentRoute);
-  document.title = `ESTUDO-DEMO — ${getRouteTitle(state.navigation.currentRoute)}`;
+  document.title = `ADM-DIR — ${getRouteTitle(state.navigation.currentRoute)}`;
   setActiveNavigation(state.navigation.currentRoute);
   if (catalogErrors.length) {
     mainElement.textContent = "Erro de validação no catálogo. Consulte o console do navegador.";
@@ -277,4 +277,4 @@ document.addEventListener('click', event => {
 setupNavigation({ onNavigate: navigateTo });
 initBackupControls();
 renderCurrentPage();
-console.info('[ESTUDO-DEMO] Navegação, flashcards, Jornada e backup em Configurações disponíveis.');
+console.info('[ADM-DIR] Navegação, flashcards, Jornada e backup em Configurações disponíveis.');

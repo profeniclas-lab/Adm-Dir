@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — auditoria integrada. Progresso real somente leitura; simulações em memória.
+/** ADM-DIR — auditoria integrada. Progresso real somente leitura; simulações em memória.
  * Mantém os contratos runPhase22Audit, formatPhase22Audit e installPhase22AuditUI.
  */
 import { STORAGE_KEY } from '../core/storage.js';
@@ -96,7 +96,7 @@ export function runPhase22Audit(settingsRoot){
       const s={progress:{questionHistory:{QA:{lastAnswer:1,assessment:'chute'},QB:{lastAnswer:1,assessment:'seguro'}}}};
       const r=questionPerformance(qs,s);return r.answered===2&&r.correct===2&&r.guessedCorrect===1&&r.secureCorrect===1;
     });
-    add('Backup ESTUDO-DEMO válido e versão incompatível rejeitada',()=>{
+    add('Backup ADM-DIR válido e versão incompatível rejeitada',()=>{
       const s=createInitialState();const b={format:BACKUP_FORMAT,backupVersion:1,
         createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:s.schemaVersion,state:s};
       return validateProgressBackup(b).valid&&!validateProgressBackup({...b,backupVersion:42}).valid;
@@ -149,7 +149,7 @@ export function runPhase22Audit(settingsRoot){
     add('Auditoria não escreveu progresso real',()=>storageReadable&&window.localStorage.getItem(STORAGE_KEY)===beforeRaw);
   });
   const failed=checks.filter(x=>!x.passed).length;
-  return {version:'DEMO-B',generatedAt:new Date().toISOString(),readOnly:true,
+  return {version:'ADM-DIR-B',generatedAt:new Date().toISOString(),readOnly:true,
     total:checks.length,passed:checks.length-failed,failed,ok:failed===0,groups,
     manualPending:[
       'Exportar e validar um backup JSON real antes de atualizar',
@@ -163,7 +163,7 @@ export function runPhase22Audit(settingsRoot){
     ],homologated:false};
 }
 export function formatPhase22Audit(r){
-  const lines=[`ESTUDO-DEMO — AUDITORIA INTEGRADA ${r.version}`,`Gerado em ${r.generatedAt}`,
+  const lines=[`ADM-DIR — AUDITORIA INTEGRADA ${r.version}`,`Gerado em ${r.generatedAt}`,
     `AUTO: ${r.ok?'APROVADAS':'COM FALHAS'} (${r.passed}/${r.total})`,
     'Somente leitura do progresso real; cenários destrutivos isolados em memória.',''];
   for(const g of r.groups){lines.push('=== '+g.name.toUpperCase()+' ===');
@@ -176,7 +176,7 @@ export function installPhase22AuditUI(main){
   const anchor=main.querySelector('#settings-maintenance');if(!anchor)return;
   const section=document.createElement('section');section.id='settings-final-audit';section.className='settings-card';
   section.style.cssText='background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:10px;padding:18px;margin:12px 0';
-  section.innerHTML=`<h2 style="font-size:17px;margin:0 0 8px">✅ Auditoria integrada — ESTUDO-DEMO</h2>
+  section.innerHTML=`<h2 style="font-size:17px;margin:0 0 8px">✅ Auditoria integrada — ADM-DIR</h2>
     <p>Verifica critérios de aproveitamento, integridade e reinício com testes isolados. Não modifica seu progresso.</p>
     <button type="button" class="btn btn-primary" id="f22-final-run">Executar auditoria integrada</button>
     <button type="button" class="btn" id="f22-final-download" disabled>Baixar relatório TXT</button>
@@ -191,7 +191,7 @@ export function installPhase22AuditUI(main){
   download.addEventListener('click',()=>{
     if(!report)return;
     const url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='estudo-demo-auditoria-integrada.txt';
+    const a=document.createElement('a');a.href=url;a.download='adm-dir-auditoria-integrada.txt';
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

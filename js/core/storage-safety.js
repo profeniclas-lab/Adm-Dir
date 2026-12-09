@@ -1,4 +1,4 @@
-/** ESTUDO-DEMO — validação não destrutiva e isolamento de identidade. */
+/** ADM-DIR — validação não destrutiva e isolamento de identidade. */
 import { STORAGE_KEY } from './storage.js';
 import { STATE_SCHEMA_VERSION, APP_ID } from './state.js';
 import { inspectProgressIdentity } from './progress-identity.js';

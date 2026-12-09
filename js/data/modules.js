@@ -1,6 +1,6 @@
-/** ESTUDO-DEMO — Fase C: matriz curricular; publicação depende de módulos completos. */
-import { CONTENT_AREA, APP_SUBTITLE } from '../config/identity.js';
-export const AREAS = Object.freeze({ [CONTENT_AREA]: APP_SUBTITLE });
+/** ADM-DIR — Fase C: matriz curricular; publicação depende de módulos completos. */
+import { CONTENT_AREA } from '../config/identity.js';
+export const AREAS = Object.freeze({ [CONTENT_AREA]: "Demonstração (temporária)" });
 const catalog = [
   {
     "id": "DEMO-01",
