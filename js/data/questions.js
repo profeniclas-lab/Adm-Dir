@@ -1,4 +1,4 @@
-// Fase E — somente questões autorais; questões reais serão incluídas em lotes futuros.
+// Questões autorais preservadas e lotes reais adicionados separadamente.
 import { ADM_01_QUESTIONS } from "./administracao/adm-01-questions.js";
 import { ADM_02_QUESTIONS } from "./administracao/adm-02-questions.js";
 import { ADM_03_QUESTIONS } from "./administracao/adm-03-questions.js";
@@ -26,6 +26,7 @@ import { DA_24_QUESTIONS } from "./administracao/da-24-questions.js";
 import { DA_25_QUESTIONS } from "./administracao/da-25-questions.js";
 import { DA_26_QUESTIONS } from "./administracao/da-26-questions.js";
 import { DA_27_QUESTIONS } from "./administracao/da-27-questions.js";
+import { REAL_LOTE_01 } from "./administracao/questoes-reais-lote01.js";
 export const QUESTIONS = [
   ...ADM_01_QUESTIONS,
   ...ADM_02_QUESTIONS,
@@ -54,5 +55,6 @@ export const QUESTIONS = [
   ...DA_25_QUESTIONS,
   ...DA_26_QUESTIONS,
   ...DA_27_QUESTIONS,
+  ...REAL_LOTE_01,
 ];
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);

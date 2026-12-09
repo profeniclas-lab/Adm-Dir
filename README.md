@@ -151,3 +151,9 @@ Não abra index.html diretamente por file://; use HTTP (por exemplo GitHub Pages
 `node tests/fase-f.test.mjs` — autorização e backup Drive usando serviço simulado, sem acessar a conta Google.
 
 Testes automatizados não substituem a homologação visual em navegador real ou a conexão OAuth real.
+
+### Questões reais — lote 01
+
+- 53 itens de UFT/COPESE e UFAC/Instituto ACCESS (2026), com gabaritos provisório e preliminar informados nos TXT; 810 questões no banco.
+- Os 757 registros autorais permanecem inalterados. Reais separados em `js/data/administracao/questoes-reais-lote01.js`.
+- Não foram adicionados novos módulos; itens sem enquadramento curricular foram separados para avaliação.

@@ -357,7 +357,7 @@ function renderAnswer(main, session) {
         ${q.subtopicId ? `<span>${esc(q.subtopicId)}</span>` : ''}
         ${q.type ? `<span>${esc(types[q.type] || q.type)}</span>` : ''}
         ${q.difficulty ? `<span>${esc(difficultyLabels[q.difficulty] || q.difficulty)}</span>` : ''}</div>
-      ${isReal(q) ? `<p class="qb-question-help"><strong>Prova:</strong> ${esc(q.prova||'Cargo não informado')} · ${esc(q.orgao||'Órgão não informado')}${q.numeroQuestao?` · Questão ${esc(q.numeroQuestao)}`:''}</p>`:''}
+      ${isReal(q) ? `<p class="qb-question-help"><strong>Prova:</strong> ${esc(q.prova||'Cargo não informado')} · ${esc(q.orgao||'Órgão não informado')}${q.numeroQuestao?` · Questão ${esc(q.numeroQuestao)}`:''}${q.situacaoGabarito?' · Gabarito '+esc(q.situacaoGabarito.toLowerCase()):''}</p>`:''}
       ${renderQuestionContext(q,esc)}
       <h1 id="qb-session-title" class="qb-question-title">${esc(q.stem)}</h1>
       ${renderQuestionMedia(q,esc)}

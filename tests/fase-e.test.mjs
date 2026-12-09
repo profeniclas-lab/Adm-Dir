@@ -12,11 +12,12 @@ import {startBankSession,updateBankFilter,answerBankQuestion,assessBankQuestion,
 import {startSimulado,answerSimulado,finishSimulado,renderSimulados} from '../js/features/simulados.js';
 const lookup=new Map(QUESTIONS.map(q=>[q.id,q]));
 const main={innerHTML:''};
-assert.equal(lookup.size,757);assert.equal(QUESTIONS.length,757);
+assert.equal(lookup.size,QUESTIONS.length);
+const authorials=QUESTIONS.filter(q=>q.tipo==="AUTORAL");assert.equal(authorials.length,757);
 assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,584);
 assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_REFERENCIADA').length,173);
-assert.ok(QUESTIONS.every(q=>q.tipo==='AUTORAL'&&!q.id.startsWith('Q-REAL-')));
-const hash=createHash('sha256').update(JSON.stringify([...QUESTIONS].sort((a,b)=>a.id.localeCompare(b.id)))).digest('hex');
+assert.ok(authorials.every(q=>q.tipo==='AUTORAL'&&!q.id.startsWith('Q-REAL-')));
+const hash=createHash('sha256').update(JSON.stringify([...authorials].sort((a,b)=>a.id.localeCompare(b.id)))).digest('hex');
 assert.equal(hash,'b0e482cbd31cdcbc1eb1bcdc5343e95a29f262bd0820e96133a9347629295dab');
 const checkState=s=>{
   const v=JSON.parse(JSON.stringify(s));
@@ -24,7 +25,7 @@ const checkState=s=>{
   assert.ok(validateProgressBackup({format:BACKUP_FORMAT,storageKey:STORAGE_KEY,schemaVersion:STATE_SCHEMA_VERSION,backupVersion:1,createdAt:new Date().toISOString(),state:v}).valid);
 };
 for(const m of MODULES){
- const pool=questionsForModule(m.id),s=createInitialState();
+ const pool=questionsForModule(m.id).filter(q=>q.tipo==="AUTORAL"),s=createInitialState();
  for(const t of m.subtopics){
   const qs=pool.filter(q=>q.subtopicId===t.id);
   assert.ok(qs.filter(q=>q.difficulty==='media').length>=2&&qs.filter(q=>q.difficulty==='media'&&q.type==='ce').length>=1&&qs.filter(q=>q.difficulty==='dificil').length>=2);
@@ -41,7 +42,7 @@ for(const m of MODULES){
  }
  assert.equal(exerciseSummary(s,m.id).finished,true);checkState(s);
 }
-const all=createInitialState();assert.ok(updateBankFilter(all,'origem','real'));assert.equal(startBankSession(all),false);
+const all=createInitialState();assert.ok(updateBankFilter(all,'origem','real'));assert.equal(startBankSession(all),true);assert.equal(all.progress.questionBank.session.ids.length,QUESTIONS.length-757);closeBankSession(all);
 assert.ok(updateBankFilter(all,'origem','autoral'));assert.ok(updateBankFilter(all,'situation','nao-respondidas'));assert.ok(startBankSession(all));
 assert.equal(all.progress.questionBank.session.ids.length,757);closeBankSession(all);
 for(const [area,count] of [['ADM',343],['AP',39],['DA',375]]){
@@ -73,4 +74,4 @@ for(const q of QUESTIONS){
 for(const id of ['Q-F25-L99-NAO-EXISTE','Q-POR-01-001','Q-CONST-01-001']){
  const s=createInitialState();s.progress.questionHistory[id]={lastAnswer:0};assert.equal(validateStateForSaving(s),false);
 }
-console.log('Fase E: 757 autorais (0 reais), hash integral, 146 subtópicos, 27 exercícios concluídos, banco/filtros/autoavaliação, 4 simulados de 20 questões e 757 IDs aceitos em backups. Isolamento mantido.');
+console.log('Fase E: 757 autorais preservadas, hash integral, 146 subtópicos, 27 exercícios concluídos, banco/filtros/autoavaliação, 4 simulados de 20 questões e IDs aceitos em backups. Isolamento mantido.');

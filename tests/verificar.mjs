@@ -7,7 +7,7 @@ const {QUESTIONS}=await import('../js/data/questions.js');
 const {runIntegrationReport}=await import('../js/core/integration-report.js');
 assert.deepEqual(validateCatalog(),[]);
 assert.equal(MODULES.length,27);
-assert.equal(QUESTIONS.length,757); // Fase E
+assert.equal(QUESTIONS.filter(q=>q.tipo==="AUTORAL").length,757); // Fase E
 const r=runIntegrationReport();
 assert.equal(r.summary.failed,0,JSON.stringify(r));
 assert.equal(r.summary.pending,0,JSON.stringify(r));

@@ -21,7 +21,7 @@ import {loadState,saveState} from '../js/core/storage.js';
 import {buildDriveBackup,configured} from '../js/core/google-drive-backup.js';
 const main={innerHTML:'',querySelector:()=>null,querySelectorAll:()=>[]};
 const fresh=createInitialState();assert.ok(configured());
-renderQuestionBank(main,fresh);assert.match(main.innerHTML,/757 questões nesta sessão/);assert.doesNotMatch(main.innerHTML,/questãoões/);
+renderQuestionBank(main,fresh);assert.match(main.innerHTML,new RegExp(QUESTIONS.length+" questões nesta sessão"));assert.doesNotMatch(main.innerHTML,/questãoões/);
 renderFlashcards(main,fresh);for(const [key,label] of [['area','Área'],['module','Módulo'],['mode','Situação']])assert.ok(main.innerHTML.includes(label+'<select data-flash-filter="'+key+'"'));
 const qMap=new Map(QUESTIONS.map(q=>[q.id,q]));
 const mem=new Map([['admEstudo.v2.state','preservar'],['dirConstitucional.v1.state','preservar']]);

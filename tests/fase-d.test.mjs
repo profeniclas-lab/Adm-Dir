@@ -20,7 +20,7 @@ assert.equal(MODULES.length,27);
 assert.deepEqual(Object.keys(AREAS),['ADM','AP','DA']);
 assert.equal(Object.keys(LESSONS).length,146);
 assert.equal(Object.values(DIAGNOSTICS).flat().length,146);
-assert.equal(QUESTIONS.length,757);
+assert.equal(QUESTIONS.filter(q=>q.tipo==="AUTORAL").length,757);
 const state=createInitialState();
 const main={innerHTML:''};
 for(const m of MODULES){
