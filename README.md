@@ -12,7 +12,7 @@ O repositório original Dir-Adm permanece como fonte do conteúdo e do progresso
 | C | Catálogo e suporte às áreas ADM, AP, DA | Concluída |
 | D | Migração de módulos, diagnósticos e aulas | Concluída |
 | E | Migração exclusiva de questões autorais | Concluída |
-| F | Google Drive dedicado | Pendente |
+| F | Google Drive dedicado | Código preparado e testado; OAuth real pendente |
 | G | Conversão segura do progresso anterior | Pendente |
 | H | Homologação final | Pendente |
 
@@ -23,7 +23,7 @@ A identidade é `adm-dir` (nome visual ADM-DIR).
 - Tema: `admDir.ui.theme`.
 - Recuperação: `admDir.v1.state.preRestoreRecovery`.
 - Formato de backup: `adm-dir-progress-backup`.
-- Google Drive: pasta ADM-DIR, arquivo ADM-DIR-progresso.json e propriedade appId=adm-dir; conexão desativada até a Fase F.
+- Google Drive: pasta ADM-DIR, arquivo ADM-DIR-progresso.json e propriedade appId=adm-dir; conexão condicionada à configuração do Client ID público exclusivo na Fase F.
 - Nenhuma leitura, conversão ou exclusão automática do progresso de ESTUDO-DEMO, Dir-Adm, DIR-CONSTITUCIONAL ou outros aplicativos.
 - A migração do progresso anterior será tratada somente na Fase G.
 
@@ -93,6 +93,37 @@ O ZIP foi construído sobre a instalação remota da Fase B (commit fc111145ad39
 | DA-27 — Intervenção do Estado na Propriedade | 21 | 10 | 11 |
 | **Total** | **757** | **436** | **321** |
 
+## Fase F — Google Drive manual e exclusivo
+
+O motor está pronto e a conexão fica bloqueada enquanto `clientId` estiver vazio ou inválido. Não foi criada nem utilizada nenhuma credencial real nesta fase.
+
+### Configuração no Google Cloud (uma única vez)
+
+1. Abra https://console.cloud.google.com/ e crie um projeto exclusivo (recomendado: ADM-DIR), sem excluir os projetos anteriores.
+2. Habilite a Google Drive API: https://console.cloud.google.com/apis/library/drive.googleapis.com
+3. No Google Auth Platform, configure Branding (nome ADM-DIR, e-mails próprios), Audience (External para uso pessoal; caso esteja em modo de teste, adicione sua conta como usuário de teste), e Data Access. Solicite apenas `https://www.googleapis.com/auth/drive.file`.
+4. Em Clients, crie um cliente do tipo Web application, nome ADM-DIR Web. Em Authorized JavaScript origins, inclua exatamente `https://profeniclas-lab.github.io` (sem caminho /Adm-Dir/ e sem barra final). Não é preciso cadastrar URI de redirecionamento para este fluxo de token em pop-up.
+5. Copie apenas o Client ID público terminado em `.apps.googleusercontent.com` (nunca o Client Secret).
+6. Edite `js/config/google-drive-oauth.js` no GitHub: substitua o valor vazio de `clientId` pelo Client ID público. Mantenha `enabled: true`. Confirme o commit e aguarde a atualização do Pages.
+7. Abra https://profeniclas-lab.github.io/Adm-Dir/ e vá a Configurações. Use Conectar conta Google, conceda apenas o acesso solicitado e salve pelo botão. O app deve poder criar o backup depois de existir progresso local salvo.
+
+Documentação oficial:
+- https://developers.google.com/identity/oauth2/web/guides/get-google-api-clientid
+- https://developers.google.com/workspace/guides/configure-oauth-consent
+- https://developers.google.com/workspace/drive/api/guides/api-specific-auth
+- https://developers.google.com/identity/oauth2/web/guides/use-token-model
+
+### Segurança e uso
+
+- Nome da pasta: ADM-DIR; arquivo principal: ADM-DIR-progresso.json; propriedade privada appId=adm-dir. O Drive só é acessado depois de autorização e clique explícito; não há mesclagem, sincronização automática ou Firebase.
+- O token permanece apenas em memória e expira. Conectar novamente quando necessário. Não armazenar tokens, Client Secret ou senhas no GitHub.
+- O app consulta somente os nomes reservados e confere identidade do arquivo e pasta; bloqueia colisões identificáveis e backups estranhos. O escopo drive.file limita arquivos visíveis ao app; não concede acesso geral ao Drive.
+- Primeiro envio exige confirmação. Atualização exige confirmação dupla, cópia remota anterior na pasta do app e validação após envio. Se o progresso não mudou, não grava novamente. Detecta mudanças de versão remota/local antes de gravar; não é uma transação distribuída atômica, portanto nunca envie simultaneamente em dois dispositivos.
+- Restauração exige confirmação dupla, verificação de compatibilidade, proteção e download do progresso anterior quando existente. A restauração substitui, não combina, os dados.
+- Antes de fazer teste real, exporte o JSON local e use um perfil de navegador separado. No primeiro aparelho, estude um módulo, salve e verifique a pasta/arquivo no Drive. No segundo, conecte a mesma conta e restaure, conferindo atividade e pontuação. Não use os dados principais para testar restauração.
+- O teste `node tests/fase-f.test.mjs` usa uma API e um OAuth fictícios, sem conexão ao Google: valida consentimento, criação, atualização, cópia anterior, conflito, cancelamento, restauração, identidade, expiração HTTP 401 e desconexão. As 62 verificações integradas e os testes B–E permanecem ativos.
+- Pendente: fornecer o Client ID público, habilitar o projeto no Google Cloud e testar login real e Drive entre aparelhos. Fase G (migração de progresso de Dir-Adm anterior) ainda não foi realizada.
+
 ## Organização
 
 - index.html, style.css, css/: interface e estilos.
@@ -119,5 +150,7 @@ Não abra index.html diretamente por file://; use HTTP (por exemplo GitHub Pages
 `node tests/fase-d.test.mjs` — fidelidade de todos os textos, renderização em memória, diagnóstico, aula, pontos, flashcards por área, arquivo de progresso demonstrativo e persistência.
 
 `node tests/fase-e.test.mjs` — integridade das questões e compatibilidade dos fluxos com os IDs originais.
+
+`node tests/fase-f.test.mjs` — autorização e backup Drive usando serviço simulado, sem acessar a conta Google.
 
 Testes automatizados não substituem a homologação visual em navegador real ou a conexão OAuth real.

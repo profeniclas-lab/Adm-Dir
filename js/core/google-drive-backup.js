@@ -65,7 +65,7 @@ async function call(url,{method='GET',body,headers={},format='json'}={}){
   if(!authorized())throw Error('Sessão Google expirada. Conecte novamente.');
   let response;try{response=await fetch(url,{method,body,headers:{Authorization:`Bearer ${token}`,...headers},cache:'no-store'});}
   catch{throw Error('Falha de conexão com Drive; nada foi alterado localmente.');}
-  if(!response.ok){let detail='';try{detail=(await response.json()).error?.message||'';}catch{}throw Error(`Google Drive HTTP ${response.status}: ${detail}`);}
+  if(!response.ok){if(response.status===401){token=null;expiresAt=0;}let detail='';try{detail=(await response.json()).error?.message||'';}catch{}throw Error(`Google Drive HTTP ${response.status}: ${detail}`);}
   return format==='text'?response.text():response.json();
 }
 // Consulta exclusivamente nomes reservados do ADM-DIR; nenhum
@@ -127,9 +127,11 @@ async function createRemote(folderId,serialized){
   return call(UPLOAD+'?uploadType=multipart&fields='+FILE_FIELDS,{method:'POST',headers:{'Content-Type':`multipart/related; boundary=${boundary}`},body});
 }
 const metadata=id=>call(`${API}/${encodeURIComponent(id)}?fields=${FILE_FIELDS}`);
-async function archiveRemote(id){
+async function archiveRemote(id,folderId){
   const name=`ADM-DIR-progresso-anterior-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
-  return call(`${API}/${encodeURIComponent(id)}/copy?fields=id,name`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,appProperties:DRIVE_OAUTH_CONFIG.appProperties})});
+  const copy=await call(`${API}/${encodeURIComponent(id)}/copy?fields=${FILE_FIELDS}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,parents:[folderId],appProperties:DRIVE_OAUTH_CONFIG.appProperties})});
+  if(!isOwnedDriveItem(copy,name,FILE_MIME,folderId)||copy.id===id)throw Error('Cópia remota anterior não confirmada; arquivo principal preservado.');
+  return copy;
 }
 async function saveOnDrive(ask,show){
   if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
@@ -138,6 +140,8 @@ async function saveOnDrive(ask,show){
     if(!ask('Criar o primeiro backup do ADM-DIR no Google Drive?'))return 'Envio cancelado.';
     if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado durante o envio.');
     const destination=folder||await findFolder(true);
+    if(await findNamed(DRIVE_OAUTH_CONFIG.fileName,destination.id,FILE_MIME))throw Error('Outro dispositivo já criou o primeiro backup; consulte o Drive antes de continuar.');
+    if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado durante o envio.');
     const created=await createRemote(destination.id,local.serialized);
     if(!isOwnedDriveItem(created,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME,destination.id))throw Error('Arquivo criado sem identidade ou pasta confirmada.');
     const remote=parseRemote(await remoteText(created));
@@ -152,7 +156,7 @@ async function saveOnDrive(ask,show){
   if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado. Operação cancelada.');
   const before=await metadata(file.id);
   if(!isOwnedDriveItem(before,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME,folder.id)||String(before.version)!==String(file.version))throw Error('Arquivo remoto modificado por outro dispositivo.');
-  await archiveRemote(file.id);
+  await archiveRemote(file.id,folder.id);
   const latest=await metadata(file.id);
   if(!isOwnedDriveItem(latest,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME,folder.id)||String(latest.version)!==String(file.version)||window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Alteração concorrente detectada. Arquivo principal preservado.');
   await call(`${UPLOAD}/${encodeURIComponent(file.id)}?uploadType=media&fields=id,name,version,modifiedTime`,{method:'PATCH',headers:{'Content-Type':'application/json'},body:local.serialized});
@@ -171,6 +175,8 @@ async function restoreFromDrive(ask){
   const summary=checked.summary;
   if(!ask(`Restaurar backup ADM-DIR de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
   if(!ask('CONFIRMAÇÃO FINAL: a restauração solicitará download do estado anterior. Continuar?'))return 'Restauração cancelada.';
+  const latest=await metadata(file.id);
+  if(!isOwnedDriveItem(latest,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME)||String(latest.version)!==String(file.version))throw Error('Backup remoto alterado durante a confirmação; restauração cancelada.');
   if(window.localStorage.getItem(STORAGE_KEY)!==before)throw Error('Progresso local alterado; restauração cancelada.');
   const result=restoreProgressBackup(prepared,true);if(!result.ok)throw Error(result.message);
   window.alert(result.message+'\nConfira a cópia anterior após o recarregamento.');window.location.reload();
@@ -180,9 +186,9 @@ export function renderDriveBackupPanel(){
   const ready=configured();
   return `<section class="settings-card drive-settings" id="settings-drive-direct" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px;margin:12px 0;min-width:0">
   <h2 style="font-size:17px;margin:0 0 8px">☁️ Google Drive — Salvar e restaurar diretamente</h2>
-  <p style="font-size:14px">Após configuração exclusiva, conecte sua conta e escolha quando enviar ou recuperar seu progresso. Não há sincronização automática.</p>
+  <p style="font-size:14px">Conecte sua conta e escolha quando enviar ou recuperar seu progresso. Não há sincronização automática.</p>
   <p style="font-size:13px;color:var(--text-muted)">Pasta: <strong>${esc(DRIVE_OAUTH_CONFIG.folderName)}</strong> · Arquivo: <strong>${esc(DRIVE_OAUTH_CONFIG.fileName)}</strong>. A autorização usa o escopo drive.file.</p>
-  ${!ready?'<div class="notice">Conexão desativada nesta fase. É necessário configurar um Client ID OAuth público exclusivo e homologar antes de ativar.</div>':''}
+  ${!ready?'<div class="notice">Conexão ainda não configurada. Insira o Client ID OAuth público do ADM-DIR em js/config/google-drive-oauth.js e publique o arquivo.</div>':''}
   <div style="display:flex;flex-wrap:wrap;gap:9px;margin:14px 0">
   <button type="button" class="btn btn-primary" data-drive-connect="1" disabled>Conectar conta Google</button>
   <button type="button" class="btn" data-drive-save="1" disabled>Salvar no Google Drive</button>
@@ -211,9 +217,17 @@ export function installDriveBackupUI(root){
     if(operationBusy||!configured()||!window.google?.accounts?.oauth2?.initTokenClient)return;
     operationBusy=true;update();show('Abra a janela Google e autorize o acesso a arquivos do aplicativo.');
     try{
-      window.google.accounts.oauth2.initTokenClient({client_id:DRIVE_OAUTH_CONFIG.clientId,scope:SCOPE,
-        callback:response=>{if(response?.access_token&&!response.error){token=response.access_token;expiresAt=Date.now()+Math.max(60,Number(response.expires_in)||3600)*1000;show('Conta autorizada. Utilize os botões para salvar ou restaurar.');}
-          else show('Autorização não concluída: '+(response?.error||'consentimento negado'));operationBusy=false;update();},
+      window.google.accounts.oauth2.initTokenClient({client_id:DRIVE_OAUTH_CONFIG.clientId,scope:SCOPE,include_granted_scopes:false,
+        callback:response=>{
+          const granted=response?.access_token&&!response.error&&window.google.accounts.oauth2.hasGrantedAllScopes(response,SCOPE);
+          if(granted&&Number(response.expires_in)>30){
+            token=response.access_token;expiresAt=Date.now()+Number(response.expires_in)*1000;
+            show('Conta autorizada. Utilize os botões para salvar ou restaurar.');
+          }else{
+            token=null;expiresAt=0;show('Autorização não concluída: '+(response?.error||'permissão drive.file não concedida ou token expirado'));
+          }
+          operationBusy=false;update();
+        },
         error_callback:response=>{operationBusy=false;show('Falha no login Google: '+(response?.type||'erro'));update();}
       }).requestAccessToken({prompt:'select_account'});
     }catch(e){operationBusy=false;show(readableError(e));update();}
