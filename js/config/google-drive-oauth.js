@@ -1,8 +1,8 @@
-/** Configuração exclusiva ADM-DIR. Fase F: habilitação depende de um Client ID válido. */
+/** OAuth Web público compartilhado entre os aplicativos de estudo; backups separados por identidade. */
 import { APP_ID, APP_NAME } from './identity.js';
 export const DRIVE_OAUTH_CONFIG = Object.freeze({
-  enabled: true, // Sem Client ID válido, a conexão continua bloqueada.
-  clientId: '', // Cole somente o Client ID público Web do projeto ADM-DIR; nunca o Client Secret.
+  enabled: true,
+  clientId: '790773011179-asqekk0d7v06vusutktnp8pvdonl06m4.apps.googleusercontent.com', // Credencial pública existente; nunca inserir segredo ou token.
   folderName: APP_NAME,
   fileName: APP_NAME + '-progresso.json',
   appProperties: Object.freeze({ appId: APP_ID })

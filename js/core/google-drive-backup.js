@@ -50,7 +50,7 @@ function readableError(error){
   return message;
 }
 function loadGIS(){
-  if(!configured())return Promise.reject(Error('Google Drive desativado até configuração exclusiva.'));
+  if(!configured())return Promise.reject(Error('Google Drive desativado até configuração OAuth.'));
   if(typeof window.google?.accounts?.oauth2?.initTokenClient==='function')return Promise.resolve();
   if(gisLoading)return gisLoading;
   gisLoading=new Promise((resolve,reject)=>{
@@ -61,7 +61,7 @@ function loadGIS(){
   }).catch(e=>{gisLoading=null;throw e;});return gisLoading;
 }
 async function call(url,{method='GET',body,headers={},format='json'}={}){
-  if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
+  if(!configured())throw Error('Google Drive desativado até configuração OAuth.');
   if(!authorized())throw Error('Sessão Google expirada. Conecte novamente.');
   let response;try{response=await fetch(url,{method,body,headers:{Authorization:`Bearer ${token}`,...headers},cache:'no-store'});}
   catch{throw Error('Falha de conexão com Drive; nada foi alterado localmente.');}
@@ -134,7 +134,7 @@ async function archiveRemote(id,folderId){
   return copy;
 }
 async function saveOnDrive(ask,show){
-  if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
+  if(!configured())throw Error('Google Drive desativado até configuração OAuth.');
   const local=readLocalBackup();const {folder,file}=await locate();
   if(!file){
     if(!ask('Criar o primeiro backup do ADM-DIR no Google Drive?'))return 'Envio cancelado.';
@@ -165,7 +165,7 @@ async function saveOnDrive(ask,show){
   return 'Backup ADM-DIR atualizado e verificado. A versão anterior foi arquivada.';
 }
 async function restoreFromDrive(ask){
-  if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
+  if(!configured())throw Error('Google Drive desativado até configuração OAuth.');
   const {file}=await locate();if(!file)throw Error('Nenhum backup ADM-DIR encontrado no Drive.');
   const raw=await remoteText(file);const checked=parseRemote(raw);
   const local=inspectStoredProgress();if(!local.ok)throw Error('Restauração bloqueada: '+local.message);
@@ -188,7 +188,7 @@ export function renderDriveBackupPanel(){
   <h2 style="font-size:17px;margin:0 0 8px">☁️ Google Drive — Salvar e restaurar diretamente</h2>
   <p style="font-size:14px">Conecte sua conta e escolha quando enviar ou recuperar seu progresso. Não há sincronização automática.</p>
   <p style="font-size:13px;color:var(--text-muted)">Pasta: <strong>${esc(DRIVE_OAUTH_CONFIG.folderName)}</strong> · Arquivo: <strong>${esc(DRIVE_OAUTH_CONFIG.fileName)}</strong>. A autorização usa o escopo drive.file.</p>
-  ${!ready?'<div class="notice">Conexão ainda não configurada. Insira o Client ID OAuth público do ADM-DIR em js/config/google-drive-oauth.js e publique o arquivo.</div>':''}
+  ${!ready?'<div class="notice">Conexão ainda não configurada. Insira o Client ID OAuth público compartilhado em js/config/google-drive-oauth.js e publique o arquivo.</div>':''}
   <div style="display:flex;flex-wrap:wrap;gap:9px;margin:14px 0">
   <button type="button" class="btn btn-primary" data-drive-connect="1" disabled>Conectar conta Google</button>
   <button type="button" class="btn" data-drive-save="1" disabled>Salvar no Google Drive</button>
@@ -207,7 +207,7 @@ export function installDriveBackupUI(root){
     save.disabled=operationBusy||!authorized();restore.disabled=operationBusy||!authorized();disconnect.disabled=operationBusy||!token;
   };
   const run=async(task,title)=>{
-    if(operationBusy)return;if(!configured()){show('Google Drive desativado até configuração exclusiva.');return;}operationBusy=true;update();show(title);
+    if(operationBusy)return;if(!configured()){show('Google Drive desativado até configuração OAuth.');return;}operationBusy=true;update();show(title);
     try{show(await task());}catch(e){show('Operação não concluída: '+readableError(e));}
     finally{operationBusy=false;update();}
   };
@@ -235,6 +235,6 @@ export function installDriveBackupUI(root){
   save.addEventListener('click',()=>run(()=>saveOnDrive(window.confirm.bind(window),show),'Validando progresso local…'));
   restore.addEventListener('click',()=>run(()=>restoreFromDrive(window.confirm.bind(window)),'Consultando backup ADM-DIR…'));
   disconnect.addEventListener('click',()=>{if(operationBusy)return;
-    if(token&&window.google?.accounts?.oauth2?.revoke)try{window.google.accounts.oauth2.revoke(token,()=>{});}catch{}
-    token=null;expiresAt=0;show('Conta desconectada. Progresso e backups preservados.');update();});
+    // Credencial compartilhada: não revogar a autorização global dos demais apps.
+    token=null;expiresAt=0;show('Conta desconectada neste aplicativo. Progresso e backups preservados.');update();});
 }

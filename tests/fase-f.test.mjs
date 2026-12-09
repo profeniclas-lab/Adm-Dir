@@ -112,7 +112,7 @@ try {
  const good=main.raw;main.raw=JSON.stringify({...JSON.parse(good),format:'outro-app'});
  await click(restore,/outro aplicativo/);assert.equal(memory.get(STORAGE_KEY),saved);main.raw=good;
  unauthorized=true;await click(save,/Autorização Google expirada/);assert.equal(connect.disabled,false);assert.equal(save.disabled,true);
- await click(connect,/Conta autorizada/);await click(disconnect,/Conta desconectada/);assert.equal(tokenRevoked,true);assert.equal(save.disabled,true);
+ await click(connect,/Conta autorizada/);await click(disconnect,/Conta desconectada/);assert.equal(tokenRevoked,false);assert.equal(save.disabled,true);
  assert.equal(memory.get('admEstudo.v2.state'),'intacto');assert.equal(memory.get('dirConstitucional.v1.state'),'intacto');
  assert.ok(samePedagogicalProgress(buildDriveBackup(saved).payload,JSON.parse(good)));
  assert.throws(()=>buildDriveBackup(JSON.stringify({...createInitialState(),appId:'dir-constitucional'})));
