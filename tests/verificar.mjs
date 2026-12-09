@@ -7,11 +7,11 @@ const {QUESTIONS}=await import('../js/data/questions.js');
 const {runIntegrationReport}=await import('../js/core/integration-report.js');
 assert.deepEqual(validateCatalog(),[]);
 assert.equal(MODULES.length,27);
-assert.equal(QUESTIONS.length,0); // Fase E
+assert.equal(QUESTIONS.length,757); // Fase E
 const r=runIntegrationReport();
 assert.equal(r.summary.failed,0,JSON.stringify(r));
-assert.equal(r.summary.pending,1,JSON.stringify(r));
-assert.equal(r.summary.ok,4);
+assert.equal(r.summary.pending,0,JSON.stringify(r));
+assert.equal(r.summary.ok,5);
 const all=r.suites.flatMap(s=>s.checks);
 console.log('Suítes integradas:',r.summary.ok,'aprovadas,',r.summary.pending,'pendente; verificações:',all.filter(x=>x.status==='OK').length,'OK e',all.filter(x=>x.status==='IGNORADO').length,'aguardando questões.');
 for(const c of all.filter(x=>x.status==='IGNORADO'))console.log('Pendente (Fase E):',c.name);

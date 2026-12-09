@@ -47,8 +47,8 @@ for(const id of ['ADM-01','AP-13','DA-15']){
  assert.equal(simulationScope(pool,'modulo:'+id).length,1);
  const filters=createInitialState();
  assert.equal(updateBankFilter(filters,'area',area),true);
- assert.equal(startBankSession(filters),false);
- assert.equal(startSimulado(filters,area,5).ok,false);
+ assert.equal(startBankSession(filters),true);
+ assert.equal(startSimulado(filters,area,5).ok,true);
  assert.equal(changeFlashFilter(filters,'area',area),true);
 }
 s.progress.reviewQueue=[{questionId:'Q-REAL-AP-13-001',moduleId:'AP-13'}];

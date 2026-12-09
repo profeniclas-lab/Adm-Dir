@@ -20,7 +20,7 @@ assert.equal(MODULES.length,27);
 assert.deepEqual(Object.keys(AREAS),['ADM','AP','DA']);
 assert.equal(Object.keys(LESSONS).length,146);
 assert.equal(Object.values(DIAGNOSTICS).flat().length,146);
-assert.equal(QUESTIONS.length,0);
+assert.equal(QUESTIONS.length,757);
 const state=createInitialState();
 const main={innerHTML:''};
 for(const m of MODULES){
@@ -45,7 +45,7 @@ for(const m of MODULES){
  assert.equal(moduleAchievement(state,m).earnedWeightedPoints,50);
  renderModuleDetail(main,m.id,state);
  assert.ok(main.innerHTML.includes('Rever diagnóstico')&&main.innerHTML.includes('Rever aula'));
- assert.ok(!main.innerHTML.includes('data-action="exercise-open"'));
+ assert.ok(main.innerHTML.includes('data-action="exercise-open"'));
 }
 assert.ok(validateStateForSaving(state));
 for(const [area,count] of [['ADM',67],['AP',9],['DA',70]]){

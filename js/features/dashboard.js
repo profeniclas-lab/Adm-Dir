@@ -87,7 +87,7 @@ export function renderDashboard(mainElement,state) {
   const nextDue=s.scheduled.filter(x=>Date.parse(x.dueAt)>Date.now()).sort((a,b)=>Date.parse(a.dueAt)-Date.parse(b.dueAt))[0];
   const copy=s.active.length?
     `Você iniciou ${s.active.length} módulo(s). Os módulos concluídos saem das pendências, mas continuam disponíveis em Módulos.`:
-    MODULES.length ? 'Escolha um módulo para estudar o diagnóstico e as aulas. As questões serão migradas na Fase E.' : 'Conteúdo administrativo em preparação. Identidade e progresso separados; os módulos serão disponibilizados nas próximas fases.';
+    MODULES.length ? 'Escolha um módulo para estudar o diagnóstico, as aulas e os exercícios. O banco de questões autorais também está disponível.' : 'Conteúdo administrativo em preparação. Identidade e progresso separados; os módulos serão disponibilizados nas próximas fases.';
   mainElement.innerHTML=`<section aria-labelledby="pageTitle" id="dashboard-focus">
     <h1 class="page-title" id="pageTitle">Seu painel de estudos</h1>
     <p class="page-subtitle">${esc(copy)}</p>

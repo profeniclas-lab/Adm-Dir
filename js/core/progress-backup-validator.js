@@ -2,6 +2,8 @@
 import { STORAGE_KEY } from './storage.js';
 import { APP_ID, STATE_SCHEMA_VERSION } from './state.js';
 import { inspectProgressIdentity } from './progress-identity.js';
+import { QUESTIONS } from '../data/questions.js';
+const questionModules = new Map(QUESTIONS.map(q=>[q.id,q.moduleId]));
 
 import { BACKUP_FORMAT } from '../config/identity.js';
 export { BACKUP_FORMAT };
@@ -15,7 +17,7 @@ export function summarizeRecordedActivity(progress) {
   const modules = new Set();
   const include = id => {if (typeof id === 'string' && /^(?:ADM|AP|DA|DEMO)-\d+$/.test(id)) modules.add(id);};
   const fromTopic = id => {const match=/^((?:ADM|AP|DA|DEMO)-\d+)-\d+$/.exec(String(id));if(match)include(match[1]);};
-  const fromQuestion = id => {const match=/^Q-(?:REAL-)?((?:ADM|AP|DA|DEMO)-\d+)-/.exec(String(id));if(match)include(match[1]);};
+  const fromQuestion = id => {if(questionModules.has(id)){include(questionModules.get(id));return;}const match=/^Q-(?:REAL-)?((?:ADM|AP|DA|DEMO)-\d+)-/.exec(String(id));if(match)include(match[1]);};
   for(const id of Object.keys(isObject(p.modules)?p.modules:{}))include(id);
   for(const [id,diag] of Object.entries(isObject(p.diagnostics)?p.diagnostics:{}))if(Object.keys(isObject(diag?.answers)?diag.answers:{}).length)include(id);
   for(const [id,lesson] of Object.entries(isObject(p.lessons)?p.lessons:{}))if(lesson&&(lesson.completed===true||lesson.rating!==undefined))fromTopic(id);

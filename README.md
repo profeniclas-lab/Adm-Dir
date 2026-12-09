@@ -11,7 +11,7 @@ O repositório original Dir-Adm permanece como fonte do conteúdo e do progresso
 | B | Identidade e isolamento | Concluída |
 | C | Catálogo e suporte às áreas ADM, AP, DA | Concluída |
 | D | Migração de módulos, diagnósticos e aulas | Concluída |
-| E | Migração de questões autorais e reais | Pendente |
+| E | Migração exclusiva de questões autorais | Concluída |
 | F | Google Drive dedicado | Pendente |
 | G | Conversão segura do progresso anterior | Pendente |
 | H | Homologação final | Pendente |
@@ -41,12 +41,57 @@ O catálogo manteve os identificadores e os metadados provisórios da Fase C. O 
 
 - Fonte: Dir-Adm, branch nova-arquitetura, commit 3790500f772aad3f8c263b68e8e2dfd8bab7c465. Os arquivos ativos js/data/diagnostics.js e js/data/lessons.js foram conferidos com os respectivos hashes Git (904477ea26e4574d6b3e2ee897ea5d156383341f e 160bcdb6f1c3dc85743fc0116637dab0edda0caf).
 - Os 146 cartões e 146 aulas, cobrindo 100% dos 146 subtópicos, foram migrados sem reescrever seu conteúdo. Em js/data/administracao/ há dois arquivos por módulo, total de 54. Os agregadores mantêm as interfaces esperadas pelo motor.
-- Os 27 módulos agora estão disponíveis para diagnóstico e aulas. Exercícios, banco de questões e simulados aguardam Fase E; nenhuma questão demonstrativa será publicada como conteúdo real.
+- Os 27 módulos agora estão disponíveis para diagnóstico e aulas. Exercícios, banco de questões e simulados foram liberados na Fase E; nenhuma questão demonstrativa integra o catálogo ativo.
 - O DEMO não integra mais o catálogo, agregadores ou filtros. Os arquivos antigos permanecem no repositório, inativos, para permitir atualização sem exclusões manuais. Ao carregar um estado exclusivamente demonstrativo anterior, o motor preserva uma cópia integral em metadata.phaseDDemoArchive antes de iniciar a aprendizagem real; a leitura não grava dados. Um estado que já contém IDs administrativos não é reinicializado automaticamente. O Dir-Adm original não é lido nem modificado; sua migração continua na Fase G.
 - Não foi realizada revisão jurídica ou atualização de mérito do conteúdo original. Os metadados de objetivo, base legal, pré-requisitos e condicional continuam provisórios, a revisar posteriormente.
 
 ### Instalação do pacote C+D
 O ZIP foi construído sobre a instalação remota da Fase B (commit fc111145ad39d064d49f1676ed2ba768deeb0e58) e inclui também os arquivos alterados na Fase C. Extraia e envie os arquivos ao Adm-Dir, preservando as pastas. Funciona tanto sobre a Fase B quanto sobre a Fase C; não exige exclusão de arquivos.
+
+## Fase E — migração exclusiva de questões autorais
+
+- Fonte: Dir-Adm, branch nova-arquitetura, árvore 3790500f772aad3f8c263b68e8e2dfd8bab7c465. Foram verificados os hashes Git dos seis arquivos de questões e a ordem ativa de importação.
+- 584 questões do catálogo base e 173 autorais referenciadas (53 + 51 + 23 + 46 dos lotes F25-L04/L06/L08/L09). Os lotes explicitamente informam não reproduzir questões das bancas. A classificação é a declarada pelo código de origem, não uma auditoria de similaridade externa. Nenhuma questão real, simulado oficial, texto-base ou imagem de questões reais foi importado.
+- Revisão F23-L02 consolidada: 54 registros revisados, sendo 36 com o mesmo ID e 18 com ID versionado (-R2), conforme catálogo ativo de uma instalação sem sessão velha. Os 18 legacyQuestionId foram preservados para a futura Fase G.
+- Preservados todos os campos originais de 757 registros, inclusive respostas, alternativas na ordem original, explicações, referências temáticas, revisões e identificadores. Acrescentada classificação explícita AUTORAL / AUTORAL_INEDITA aos 584 registros sem classificação.
+- Os 27 arquivos de questões ficam em js/data/administracao/. O agregador js/data/questions.js importa todos. Nenhum dado demonstrativo ativo; nenhum arquivo da arquitetura antiga foi copiado.
+- Compatibilidade: validador de progresso reconhece os 120 IDs históricos fora do padrão por módulo somente quando presentes no catálogo. O resumo de backup identifica o módulo de cada questão por consulta ao catálogo. Identidade, chave e isolamento permanecem inalterados.
+- Todos os 146 subtópicos têm pelo menos duas questões médias (uma C/E) e duas difíceis. Mantido o motor existente: todas as médias do módulo e seis difíceis sorteadas. Não foram criadas novas questões nem revisados os gabaritos.
+- As cinco suítes integradas totalizam 62 verificações aprovadas e zero pendências. Testes de Fases B/C/D e E também aprovados. Fase E verifica os 757 registros por hash, os 27 fluxos completos de exercício, filtros, autoavaliação, simulados de 20 por área e todas as áreas, e os 757 IDs em backups. Testado em Node, não em navegador real.
+- Questões reais deverão entrar em novos lotes, exclusivamente com os gabaritos originais. O filtro Reais retorna zero até essa inclusão.
+- Instalação: sobre a Fase C+D já instalada, extraia o ZIP e envie os arquivos à raiz do Adm-Dir preservando as pastas. Não apague outros arquivos. Não substitua o repositório Dir-Adm.
+
+
+| Módulo | Autorais | Médias | Difíceis |
+|---|---:|---:|---:|
+| ADM-01 — Fundamentos de Administração | 33 | 19 | 14 |
+| ADM-02 — Processo Administrativo | 30 | 17 | 13 |
+| ADM-03 — Planejamento | 29 | 17 | 12 |
+| ADM-04 — Organização | 28 | 15 | 13 |
+| ADM-05 — Direção, liderança e motivação | 34 | 22 | 12 |
+| ADM-06 — Controle e avaliação | 22 | 11 | 11 |
+| ADM-07 — Gestão de Pessoas | 34 | 22 | 12 |
+| ADM-08 — Comunicação e comportamento organizacional | 31 | 20 | 11 |
+| ADM-09 — Gestão da Qualidade | 24 | 14 | 10 |
+| ADM-10 — Administração de Materiais e Patrimônio | 30 | 17 | 13 |
+| ADM-11 — Gestão de Processos | 25 | 14 | 11 |
+| ADM-12 — Atendimento ao Público e Relações Interpessoais | 23 | 13 | 10 |
+| AP-13 — Conceitos Fundamentais de Administração Pública | 18 | 10 | 8 |
+| AP-14 — Modelos de Administração Pública | 21 | 11 | 10 |
+| DA-15 — Princípios da Administração Pública | 31 | 17 | 14 |
+| DA-16 — Organização da Administração Pública | 35 | 23 | 12 |
+| DA-17 — Agentes Públicos | 46 | 32 | 14 |
+| DA-18 — Poderes da Administração Pública | 27 | 17 | 10 |
+| DA-19 — Atos Administrativos | 28 | 14 | 14 |
+| DA-20 — Serviços Públicos | 26 | 16 | 10 |
+| DA-21 — Licitações e Contratos Administrativos | 43 | 25 | 18 |
+| DA-22 — Responsabilidade Civil do Estado | 21 | 10 | 11 |
+| DA-23 — Controle da Administração Pública | 22 | 11 | 11 |
+| DA-24 — Improbidade Administrativa | 26 | 13 | 13 |
+| DA-25 — Processo Administrativo | 32 | 17 | 15 |
+| DA-26 — Bens Públicos | 17 | 9 | 8 |
+| DA-27 — Intervenção do Estado na Propriedade | 21 | 10 | 11 |
+| **Total** | **757** | **436** | **321** |
 
 ## Organização
 
@@ -66,11 +111,13 @@ Não abra index.html diretamente por file://; use HTTP (por exemplo GitHub Pages
 
 ## Validação
 
-`node tests/verificar.mjs` — cinco suítes integradas, quatro aprovadas e uma parcialmente pendente até a inclusão das questões (58 verificações OK, quatro ignoradas por ausência de banco).
+`node tests/verificar.mjs` — cinco suítes integradas; todas devem ser aprovadas sem pendências.
 `node tests/fase-b.test.mjs` — identidade, isolamento de chaves, backup, recuperação, configuração Drive e rótulos da interface.
 
 `node tests/fase-c.test.mjs` — catálogo original, validação multiárea, escopo de simulado, filtros, resumo e isolamento do backup.
 
 `node tests/fase-d.test.mjs` — fidelidade de todos os textos, renderização em memória, diagnóstico, aula, pontos, flashcards por área, arquivo de progresso demonstrativo e persistência.
+
+`node tests/fase-e.test.mjs` — integridade das questões e compatibilidade dos fluxos com os IDs originais.
 
 Testes automatizados não substituem a homologação visual em navegador real ou a conexão OAuth real.

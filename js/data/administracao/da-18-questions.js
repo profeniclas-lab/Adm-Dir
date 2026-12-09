@@ -1,0 +1,908 @@
+// Fase E — questões autorais migradas do Dir-Adm. IDs e conteúdo preservados.
+export const DA_18_QUESTIONS = [
+  {
+    "id": "Q-DA-18-001-01",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-001",
+    "topic": "Poder hierárquico",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada.",
+    "options": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+      "Incorreto marcar ERRADO. Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas."
+    ],
+    "explanation": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+    "concept": "Poder hierárquico",
+    "trap": "Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Uma chefia redistribui tarefas entre unidades subordinadas dentro de suas competências.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-001-02",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-001",
+    "topic": "Poder hierárquico",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Assinale a alternativa CORRETA sobre poder hierárquico.",
+    "options": [
+      "Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação.",
+      "A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+      "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada.",
+      "A vinculação de uma autarquia ao ente instituidor cria subordinação hierárquica integral entre seus agentes."
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação. Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada.",
+      "Incorreta: A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+      "Correta: Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada.",
+      "Incorreta: A vinculação de uma autarquia ao ente instituidor cria subordinação hierárquica integral entre seus agentes. Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas."
+    ],
+    "explanation": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+    "concept": "Poder hierárquico",
+    "trap": "Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Uma chefia redistribui tarefas entre unidades subordinadas dentro de suas competências.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-001-03",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-001",
+    "topic": "Poder hierárquico",
+    "type": "sequencia",
+    "difficulty": "dificil",
+    "stem": "Julgue V ou F:\nI. Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada.\nII. Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação.\nIII. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.\nIV. A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.\nMarque a sequência correta.",
+    "options": [
+      "V – V – F – F",
+      "F – F – V – V",
+      "F – V – F – V",
+      "V – F – F – V",
+      "V – F – V – F"
+    ],
+    "answer": 4,
+    "optionComments": [
+      "Incorreta: I e III verdadeiras, II e IV falsas. Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação. A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação. A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação. A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação. A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+      "Correta: I e III verdadeiras, II e IV falsas. Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas."
+    ],
+    "explanation": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+    "concept": "Poder hierárquico",
+    "trap": "Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Uma chefia redistribui tarefas entre unidades subordinadas dentro de suas competências.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-001-04",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-001",
+    "topic": "Poder hierárquico",
+    "type": "exceto",
+    "difficulty": "dificil",
+    "stem": "Todas as afirmações são corretas, EXCETO:",
+    "options": [
+      "Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+      "A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+      "A interpretação exige atenção ao regime jurídico e aos limites aplicáveis.",
+      "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Verdadeira: Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+      "É a exceção: A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+      "Verdadeira: as regras dependem do contexto e dos limites.",
+      "Verdadeira: Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada."
+    ],
+    "explanation": "Poder hierárquico organiza, coordena e distribui funções dentro de estrutura administrativa hierarquizada. Delegação e avocação de competências obedecem a limites legais e não são irrestritas.",
+    "concept": "Poder hierárquico",
+    "trap": "Existe hierarquia direta entre administração central e qualquer autarquia apenas por vinculação.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Uma chefia redistribui tarefas entre unidades subordinadas dentro de suas competências.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A hierarquia autoriza superior a ordenar prática de ato manifestamente ilegal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-002-01",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-002",
+    "topic": "Poder disciplinar",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+    "options": [
+      "ERRADO",
+      "CERTO"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto marcar ERRADO: Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais.",
+      "Incorreto: Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais."
+    ],
+    "explanation": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+    "concept": "Poder disciplinar",
+    "trap": "Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "A administração instaura procedimento adequado para apurar possível infração funcional.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-002-02",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-002",
+    "topic": "Poder disciplinar",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Assinale a alternativa CORRETA sobre poder disciplinar.",
+    "options": [
+      "Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+      "A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+      "A aplicação de sanção disciplinar dispensa a identificação da infração e a observância do procedimento legal.",
+      "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais."
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais.",
+      "Incorreta: A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+      "Incorreta: A aplicação de sanção disciplinar dispensa a identificação da infração e a observância do procedimento legal. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+      "Correta: Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais."
+    ],
+    "explanation": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+    "concept": "Poder disciplinar",
+    "trap": "Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "A administração instaura procedimento adequado para apurar possível infração funcional.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-002-03",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-002",
+    "topic": "Poder disciplinar",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere as proposições:\nI. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais.\nII. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.\nIII. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.\nQuais estão corretas?",
+    "options": [
+      "Somente II e III",
+      "I, II e III",
+      "Somente III",
+      "Somente I e III",
+      "Somente I"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Falsa: II está incorreta. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+      "Falsa: II está incorreta. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+      "Incompleta: I também está correta. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais.",
+      "Correta: I e III são verdadeiras. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+      "Incompleta: III também está correta. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes."
+    ],
+    "explanation": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+    "concept": "Poder disciplinar",
+    "trap": "Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "A administração instaura procedimento adequado para apurar possível infração funcional.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-002-04",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-002",
+    "topic": "Poder disciplinar",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe V (verdadeira) e F (falsa):\nI. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais.\nII. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.\nIII. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.\nIV. A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.\nQual sequência está correta?",
+    "options": [
+      "F – V – F – V",
+      "V – F – V – F",
+      "F – F – V – V",
+      "V – V – F – F",
+      "V – F – F – V"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II e IV são falsas. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+      "Correta: I e III verdadeiras; II e IV falsas. Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+      "Incorreta: II e IV são falsas. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+      "Incorreta: II e IV são falsas. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+      "Incorreta: II e IV são falsas. Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração. A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa."
+    ],
+    "explanation": "Poder disciplinar permite apurar e sancionar infrações funcionais ou de pessoas submetidas a vínculo especial, nos termos legais. A aplicação de sanção exige respeito ao devido processo e às garantias pertinentes.",
+    "concept": "Poder disciplinar",
+    "trap": "Poder disciplinar permite punir qualquer cidadão sem vínculo especial com a administração.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "A administração instaura procedimento adequado para apurar possível infração funcional.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: A chefia pode aplicar qualquer penalidade sem apuração ou possibilidade de defesa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-003-01",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-003",
+    "topic": "Poder regulamentar e normativo",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+    "options": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+      "Incorreto marcar ERRADO. Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos."
+    ],
+    "explanation": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+    "concept": "Poder regulamentar e normativo",
+    "trap": "Regulamento executivo pode contrariar livremente a lei que pretende executar.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Um decreto detalha procedimentos de execução de lei sem inovar contra seu conteúdo.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-003-02",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-003",
+    "topic": "Poder regulamentar e normativo",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Assinale a alternativa CORRETA sobre poder regulamentar e normativo.",
+    "options": [
+      "Regulamento executivo pode contrariar livremente a lei que pretende executar.",
+      "Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+      "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+      "Um regulamento de execução pode inovar livremente na ordem jurídica, mesmo sem fundamento legal."
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Regulamento executivo pode contrariar livremente a lei que pretende executar. Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+      "Incorreta: Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+      "Correta: Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+      "Incorreta: Um regulamento de execução pode inovar livremente na ordem jurídica, mesmo sem fundamento legal. Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos."
+    ],
+    "explanation": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+    "concept": "Poder regulamentar e normativo",
+    "trap": "Regulamento executivo pode contrariar livremente a lei que pretende executar.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Um decreto detalha procedimentos de execução de lei sem inovar contra seu conteúdo.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-003-03",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-003",
+    "topic": "Poder regulamentar e normativo",
+    "type": "sequencia",
+    "difficulty": "dificil",
+    "stem": "Julgue V ou F:\nI. Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.\nII. Regulamento executivo pode contrariar livremente a lei que pretende executar.\nIII. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.\nIV. Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.\nMarque a sequência correta.",
+    "options": [
+      "V – F – V – F",
+      "V – F – F – V",
+      "V – V – F – F",
+      "F – F – V – V",
+      "F – V – F – V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I e III verdadeiras, II e IV falsas. Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Regulamento executivo pode contrariar livremente a lei que pretende executar. Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Regulamento executivo pode contrariar livremente a lei que pretende executar. Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Regulamento executivo pode contrariar livremente a lei que pretende executar. Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Regulamento executivo pode contrariar livremente a lei que pretende executar. Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa."
+    ],
+    "explanation": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+    "concept": "Poder regulamentar e normativo",
+    "trap": "Regulamento executivo pode contrariar livremente a lei que pretende executar.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Um decreto detalha procedimentos de execução de lei sem inovar contra seu conteúdo.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-003-04",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-003",
+    "topic": "Poder regulamentar e normativo",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Em um caso prático sobre poder regulamentar e normativo, qual afirmação está INCORRETA?",
+    "options": [
+      "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+      "O enquadramento depende dos requisitos jurídicos aplicáveis.",
+      "Regulamento executivo pode contrariar livremente a lei que pretende executar.",
+      "Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos."
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Verdadeira: Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+      "Verdadeira: é necessário observar as normas aplicáveis.",
+      "Incorreta, portanto é a resposta: Regulamento executivo pode contrariar livremente a lei que pretende executar. Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais.",
+      "Verdadeira: Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos."
+    ],
+    "explanation": "Poder regulamentar permite editar atos gerais para fiel execução da lei nos limites constitucionais. Há hipóteses constitucionais específicas de decretos autônomos, com limites expressos.",
+    "concept": "Poder regulamentar e normativo",
+    "trap": "Regulamento executivo pode contrariar livremente a lei que pretende executar.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Um decreto detalha procedimentos de execução de lei sem inovar contra seu conteúdo.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Qualquer autoridade administrativa pode criar crimes e tributos por instrução normativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-004-01",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-004",
+    "topic": "Poder de polícia",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+    "options": [
+      "ERRADO",
+      "CERTO"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto marcar ERRADO: Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal. Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+      "Incorreto: Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal. Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos."
+    ],
+    "explanation": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+    "concept": "Poder de polícia",
+    "trap": "Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscalização sanitária verifica requisitos de funcionamento de estabelecimento conforme a lei.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-004-02",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-004",
+    "topic": "Poder de polícia",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Assinale a alternativa CORRETA sobre poder de polícia.",
+    "options": [
+      "Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese.",
+      "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+      "Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+      "A polícia administrativa só pode atuar depois da ocorrência do dano, sendo vedadas medidas preventivas."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+      "Correta: Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+      "Incorreta: Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal. Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+      "Incorreta: A polícia administrativa só pode atuar depois da ocorrência do dano, sendo vedadas medidas preventivas. Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle."
+    ],
+    "explanation": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+    "concept": "Poder de polícia",
+    "trap": "Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscalização sanitária verifica requisitos de funcionamento de estabelecimento conforme a lei.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-004-03",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-004",
+    "topic": "Poder de polícia",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere as proposições:\nI. Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.\nII. Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.\nIII. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.\nQuais estão corretas?",
+    "options": [
+      "Somente I e III",
+      "I, II e III",
+      "Somente II e III",
+      "Somente III",
+      "Somente I"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I e III são verdadeiras. Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+      "Falsa: II está incorreta. Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+      "Falsa: II está incorreta. Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+      "Incompleta: I também está correta. Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+      "Incompleta: III também está correta. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle."
+    ],
+    "explanation": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+    "concept": "Poder de polícia",
+    "trap": "Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscalização sanitária verifica requisitos de funcionamento de estabelecimento conforme a lei.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-004-04",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-004",
+    "topic": "Poder de polícia",
+    "type": "exceto",
+    "difficulty": "dificil",
+    "stem": "Todas as afirmações são corretas, EXCETO:",
+    "options": [
+      "A interpretação exige atenção ao regime jurídico e aos limites aplicáveis.",
+      "Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese.",
+      "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+      "Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Verdadeira: as regras dependem do contexto e dos limites.",
+      "É a exceção: Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+      "Verdadeira: Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos.",
+      "Verdadeira: Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle."
+    ],
+    "explanation": "Poder de polícia condiciona ou restringe atividades e direitos individuais em benefício de interesses coletivos juridicamente protegidos. Seu exercício está sujeito a legalidade, finalidade, proporcionalidade e controle.",
+    "concept": "Poder de polícia",
+    "trap": "Poder de polícia é idêntico à atividade de polícia judiciária de investigação criminal.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscalização sanitária verifica requisitos de funcionamento de estabelecimento conforme a lei.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Toda medida de polícia administrativa exige prévia ordem judicial em qualquer hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-005-01",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-005",
+    "topic": "Abuso de poder: excesso e desvio de finalidade",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Excesso de poder ocorre quando agente extrapola limites de competência.",
+    "options": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+      "Incorreto marcar ERRADO. Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei."
+    ],
+    "explanation": "Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+    "concept": "Abuso de poder: excesso e desvio de finalidade",
+    "trap": "Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscal competente aplica sanção para perseguir desafeto: a finalidade desviada compromete o ato.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-005-02",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-005",
+    "topic": "Abuso de poder: excesso e desvio de finalidade",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Assinale a alternativa CORRETA sobre abuso de poder: excesso e desvio de finalidade.",
+    "options": [
+      "Excesso de poder ocorre quando agente extrapola limites de competência.",
+      "O desvio de finalidade é válido sempre que o agente possua competência formal para praticar o ato.",
+      "Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+      "Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência."
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Excesso de poder ocorre quando agente extrapola limites de competência.",
+      "Incorreta: O desvio de finalidade é válido sempre que o agente possua competência formal para praticar o ato. Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+      "Incorreta: Se o agente é competente, qualquer finalidade pessoal torna o ato válido. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+      "Incorreta: Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Excesso de poder ocorre quando agente extrapola limites de competência."
+    ],
+    "explanation": "Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+    "concept": "Abuso de poder: excesso e desvio de finalidade",
+    "trap": "Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscal competente aplica sanção para perseguir desafeto: a finalidade desviada compromete o ato.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-005-03",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-005",
+    "topic": "Abuso de poder: excesso e desvio de finalidade",
+    "type": "sequencia",
+    "difficulty": "dificil",
+    "stem": "Julgue V ou F:\nI. Excesso de poder ocorre quando agente extrapola limites de competência.\nII. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência.\nIII. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.\nIV. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.\nMarque a sequência correta.",
+    "options": [
+      "V – F – F – V",
+      "F – F – V – V",
+      "V – F – V – F",
+      "V – V – F – F",
+      "F – V – F – V"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: I e III verdadeiras, II e IV falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+      "Correta: I e III verdadeiras, II e IV falsas. Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+      "Incorreta: I e III verdadeiras, II e IV falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido."
+    ],
+    "explanation": "Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+    "concept": "Abuso de poder: excesso e desvio de finalidade",
+    "trap": "Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscal competente aplica sanção para perseguir desafeto: a finalidade desviada compromete o ato.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-DA-18-005-04",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-005",
+    "topic": "Abuso de poder: excesso e desvio de finalidade",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe V (verdadeira) e F (falsa):\nI. Excesso de poder ocorre quando agente extrapola limites de competência.\nII. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência.\nIII. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.\nIV. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.\nQual sequência está correta?",
+    "options": [
+      "V – F – V – F",
+      "V – V – F – F",
+      "F – F – V – V",
+      "V – F – F – V",
+      "F – V – F – V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I e III verdadeiras; II e IV falsas. Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+      "Incorreta: II e IV são falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+      "Incorreta: II e IV são falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+      "Incorreta: II e IV são falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+      "Incorreta: II e IV são falsas. Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência. Se o agente é competente, qualquer finalidade pessoal torna o ato válido."
+    ],
+    "explanation": "Excesso de poder ocorre quando agente extrapola limites de competência. Desvio de finalidade ocorre quando competência é exercida para fim diverso do previsto em lei.",
+    "concept": "Abuso de poder: excesso e desvio de finalidade",
+    "trap": "Desvio de finalidade significa exclusivamente ultrapassar o limite territorial da competência.",
+    "examTip": "Compare afirmações absolutas com os limites constitucionais e legais.",
+    "newExample": "Fiscal competente aplica sanção para perseguir desafeto: a finalidade desviada compromete o ato.",
+    "challenge": "Explique por que a seguinte afirmação é falsa: Se o agente é competente, qualquer finalidade pessoal torna o ato válido.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-F25-L06-IFRN-038",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-001",
+    "topic": "Poder hierárquico na Administração",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma chefia distribui atividades entre subordinados, fiscaliza sua execução e revisa orientação interna de sua unidade. Qual poder administrativo se relaciona principalmente a essas ações?",
+    "options": [
+      "Poder regulamentar, por meio do qual chefias editam normas gerais para criar atribuições funcionais novas.",
+      "Poder disciplinar, que fundamenta a coordenação de tarefas regulares independentemente de infrações.",
+      "Poder hierárquico, que organiza relações de subordinação, coordenação e fiscalização internas.",
+      "Poder de polícia, utilizado na distribuição de tarefas de servidores como manifestação do controle estatal."
+    ],
+    "answer": 2,
+    "explanation": "A doutrina identifica no poder hierárquico atribuições de distribuição, coordenação e fiscalização interna.",
+    "concept": "Poder hierárquico",
+    "trap": "Avalie o alcance de cada alternativa; erros sutis costumam confundir conceitos relacionados.",
+    "examTip": "Encontre o fundamento conceitual ou legal e explique por que as demais alternativas falham.",
+    "newExample": "Chefia revisa rotinas e delega tarefas dentro das competências do órgão.",
+    "challenge": "Qual diferença conceitual permite eliminar a alternativa incorreta mais plausível?",
+    "optionComments": [
+      "Incorreta: A atribuição de novas competências funcionais depende da lei; o poder regulamentar não permite criá-las livremente.",
+      "Incorreta: Poder disciplinar trata de apuração de infrações e sanções, não substitui organização hierárquica.",
+      "Correta: Hierarquia sustenta distribuição interna de competências e supervisão das tarefas.",
+      "Incorreta: Poder de polícia limita direitos e atividades privadas em nome do interesse público, em contexto distinto."
+    ],
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_REFERENCIADA",
+    "pedagogicalRevision": "F25-L06",
+    "banca": "Questão autoral",
+    "bancaReferencia": "FUNCERN",
+    "fonte": {
+      "natureza": "referencia_tematica",
+      "idOriginal": "IFRN-ED2023-Q38",
+      "instituicao": "Instituto Federal do Rio Grande do Norte",
+      "banca": "FUNCERN",
+      "cargo": "Assistente em Administração",
+      "anoEditalOuProvaReferencia": 2023,
+      "numeroQuestaoOriginal": 38,
+      "paginaPdfOriginal": 13,
+      "arquivoOriginal": "funcern-2024-if-rn-assistente-em-administracao-prova.pdf",
+      "gabaritoDocumentoOriginal": "C",
+      "situacaoGabaritoOriginal": "Gabarito Oficial Definitivo no PDF enviado; questão 36 anulada e fora desta lista",
+      "observacao": "Exercício novo e autoral sobre o conteúdo cobrado. Não transcreve enunciado nem alternativas oficiais."
+    }
+  },
+  {
+    "id": "Q-F25-L09-LISTA2-045",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-004",
+    "topic": "Poder de polícia administrativa",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Após fiscalização sanitária fundamentada, uma autoridade interdita temporariamente um comércio que oferece risco concreto à saúde coletiva. Essa medida expressa predominantemente:",
+    "options": [
+      "Poder de polícia administrativa, ao condicionar atividade privada para proteção do interesse coletivo.",
+      "Poder disciplinar, usado sempre para punir qualquer pessoa por conduta contrária a normas públicas.",
+      "Poder hierárquico, decorrente da subordinação do comerciante aos agentes sanitários municipais.",
+      "Poder jurisdicional, pois a interdição de estabelecimentos exige prévia sentença em qualquer hipótese."
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A Administração fiscaliza e restringe direitos ou atividades privadas dentro dos limites legais.",
+      "Incorreta: Disciplina incide sobre sujeitos em vínculo especial com a Administração; a interdição protege a coletividade.",
+      "Incorreta: O comerciante não integra a hierarquia funcional da autoridade fiscalizadora.",
+      "Incorreta: A Administração dispõe de medidas de polícia dentro dos requisitos legais e do devido processo aplicável."
+    ],
+    "explanation": "Poder de polícia limita ou condiciona direitos e atividades particulares para preservar interesses coletivos.",
+    "concept": "Poder de polícia administrativa",
+    "trap": "Analise o requisito específico que diferencia conceitos próximos; desconfie de equivalências e generalizações sem fundamento.",
+    "examTip": "Resolva pelo conteúdo e, na correção, explique por que cada distrator parece plausível, mas é incorreto.",
+    "newExample": "Em uma unidade pública diferente, a aplicação do conceito de poder de polícia administrativa exige examinar as mesmas condições do caso apresentado.",
+    "challenge": "Justifique a opção correta e refute tecnicamente o distrator que considera mais próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_REFERENCIADA",
+    "pedagogicalRevision": "F25-L09",
+    "banca": "Questão autoral",
+    "bancaReferencia": "RHMAIS",
+    "fonte": {
+      "natureza": "referencia_tematica",
+      "arquivoOriginal": "questões 2.txt",
+      "numeroItemLista": 45,
+      "anoReferencia": 2025,
+      "bancaReferencia": "RHMAIS",
+      "provaReferencia": "RHMAIS - Câmara de Senador Pompeu - Ouvidor - 2025",
+      "idOriginal": "Q4247466",
+      "statusGabaritoOriginal": "Sem gabarito oficial anexado; questão autoral tem resposta independente",
+      "nota": "Exercício novo: não reproduz o enunciado ou as alternativas da prova de referência."
+    }
+  },
+  {
+    "id": "Q-F25-L09-LISTA2-052",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-004",
+    "topic": "Fiscalização sanitária e poder de polícia",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma vigilância sanitária apreende produtos impróprios após inspeção, fundamentando a providência na legislação de proteção ao consumidor e à saúde. O ato exemplifica:",
+    "options": [
+      "Poder regulamentar, consistente em criar normas abstratas por delegação legislativa.",
+      "Poder disciplinar, aplicável a qualquer comerciante por infração funcional de servidor.",
+      "Poder hierárquico, pois a fiscalização estabelece subordinação entre particular e Administração.",
+      "Poder de polícia administrativa, ao restringir atividade particular para prevenir risco coletivo."
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A atuação concreta de fiscalização não é necessariamente edição de regulamento geral.",
+      "Incorreta: A repressão disciplinar pressupõe vínculo funcional ou relação especial, não mera atividade comercial.",
+      "Incorreta: Fiscalização sobre particulares não instaura relação hierárquica funcional.",
+      "Correta: A Administração usa seu poder de polícia para proteção sanitária, dentro dos limites legais."
+    ],
+    "explanation": "A inspeção e a apreensão sanitária são medidas de polícia administrativa voltadas ao interesse coletivo.",
+    "concept": "Fiscalização sanitária e poder de polícia",
+    "trap": "Analise o requisito específico que diferencia conceitos próximos; desconfie de equivalências e generalizações sem fundamento.",
+    "examTip": "Resolva pelo conteúdo e, na correção, explique por que cada distrator parece plausível, mas é incorreto.",
+    "newExample": "Em uma unidade pública diferente, a aplicação do conceito de fiscalização sanitária e poder de polícia exige examinar as mesmas condições do caso apresentado.",
+    "challenge": "Justifique a opção correta e refute tecnicamente o distrator que considera mais próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_REFERENCIADA",
+    "pedagogicalRevision": "F25-L09",
+    "banca": "Questão autoral",
+    "bancaReferencia": "Objetiva Concursos",
+    "fonte": {
+      "natureza": "referencia_tematica",
+      "arquivoOriginal": "questões 2.txt",
+      "numeroItemLista": 52,
+      "anoReferencia": 2024,
+      "bancaReferencia": "Objetiva Concursos",
+      "provaReferencia": "Objetiva Concursos - Prefeitura de Castro - Agente Administrativo - 2024",
+      "idOriginal": "Q3851643",
+      "statusGabaritoOriginal": "Sem gabarito oficial anexado; questão autoral tem resposta independente",
+      "nota": "Exercício novo: não reproduz o enunciado ou as alternativas da prova de referência."
+    }
+  },
+  {
+    "id": "Q-F25-L09-LISTA2-054",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-005",
+    "topic": "Discricionariedade e limites legais",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma autoridade pode escolher, entre duas providências legalmente admitidas, a mais adequada ao interesse público. Depois de escolher, deve demonstrar os motivos e respeitar a finalidade legal. Que descrição é correta?",
+    "options": [
+      "Poder vinculado, porque todas as opções legalmente possíveis possuem o mesmo conteúdo obrigatório.",
+      "Discricionariedade administrativa, exercida dentro da competência, finalidade e motivação exigíveis.",
+      "Arbitrariedade administrativa, pois qualquer preferência da autoridade prevalece sobre a lei.",
+      "Desvio de finalidade, pois toda escolha entre alternativas legais desrespeita a finalidade do ato."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O ato vinculado deixa pouco ou nenhum espaço de opção sobre o conteúdo definido na norma.",
+      "Correta: Conveniência e oportunidade cabem dentro da moldura legal e estão sujeitas a controle.",
+      "Incorreta: Discricionariedade não autoriza decisões arbitrárias ou afastamento dos princípios.",
+      "Incorreta: Escolher meios lícitos para fim público não configura, por si só, desvio de finalidade."
+    ],
+    "explanation": "Discricionariedade distingue-se de arbitrariedade: é escolha legal e motivável, não liberdade sem limites.",
+    "concept": "Discricionariedade e limites legais",
+    "trap": "Analise o requisito específico que diferencia conceitos próximos; desconfie de equivalências e generalizações sem fundamento.",
+    "examTip": "Resolva pelo conteúdo e, na correção, explique por que cada distrator parece plausível, mas é incorreto.",
+    "newExample": "Em uma unidade pública diferente, a aplicação do conceito de discricionariedade e limites legais exige examinar as mesmas condições do caso apresentado.",
+    "challenge": "Justifique a opção correta e refute tecnicamente o distrator que considera mais próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_REFERENCIADA",
+    "pedagogicalRevision": "F25-L09",
+    "banca": "Questão autoral",
+    "bancaReferencia": "Centro de Treinamento e Desenvolvimento - CETREDE",
+    "fonte": {
+      "natureza": "referencia_tematica",
+      "arquivoOriginal": "questões 2.txt",
+      "numeroItemLista": 54,
+      "anoReferencia": 2024,
+      "bancaReferencia": "Centro de Treinamento e Desenvolvimento - CETREDE",
+      "provaReferencia": "CETREDE - Câmara de Mombaça - Assistente de Administração - 2024",
+      "idOriginal": "Q3313865",
+      "statusGabaritoOriginal": "Sem gabarito oficial anexado; questão autoral tem resposta independente",
+      "nota": "Exercício novo: não reproduz o enunciado ou as alternativas da prova de referência."
+    }
+  },
+  {
+    "id": "Q-F25-L09-LISTA2-056",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-005",
+    "topic": "Excesso de poder e desvio de finalidade",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um agente com competência para fiscalizar utiliza a fiscalização exclusivamente para retaliar um desafeto pessoal. Qual vício predomina?",
+    "options": [
+      "Excesso de poder, pois o vício necessariamente decorre de ausência total de competência formal.",
+      "Incompetência relativa, porque toda medida fiscalizatória exige substituição do agente competente.",
+      "Desvio de finalidade, porque uma competência legítima foi exercida para objetivo pessoal.",
+      "Convalidação automática, porque a existência de competência torna irrelevante a finalidade."
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Excesso de poder ocorre quando o agente ultrapassa seus limites de competência; o caso envolve finalidade.",
+      "Incorreta: Incompetência não é a questão central: a autoridade possui atribuição fiscalizatória.",
+      "Correta: O fim pessoal contraria a finalidade pública vinculante da competência.",
+      "Incorreta: Desvio de finalidade é vício grave que não se sana automaticamente pela competência."
+    ],
+    "explanation": "Desvio de finalidade ocorre quando o ato persegue fim diverso do previsto no ordenamento, mesmo por agente competente.",
+    "concept": "Excesso de poder e desvio de finalidade",
+    "trap": "Analise o requisito específico que diferencia conceitos próximos; desconfie de equivalências e generalizações sem fundamento.",
+    "examTip": "Resolva pelo conteúdo e, na correção, explique por que cada distrator parece plausível, mas é incorreto.",
+    "newExample": "Em uma unidade pública diferente, a aplicação do conceito de excesso de poder e desvio de finalidade exige examinar as mesmas condições do caso apresentado.",
+    "challenge": "Justifique a opção correta e refute tecnicamente o distrator que considera mais próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_REFERENCIADA",
+    "pedagogicalRevision": "F25-L09",
+    "banca": "Questão autoral",
+    "bancaReferencia": "Objetiva Concursos",
+    "fonte": {
+      "natureza": "referencia_tematica",
+      "arquivoOriginal": "questões 2.txt",
+      "numeroItemLista": 56,
+      "anoReferencia": 2024,
+      "bancaReferencia": "Objetiva Concursos",
+      "provaReferencia": "Objetiva Concursos - Prefeitura de Gentil - Agente Administrativo - 2024",
+      "idOriginal": "Q3449457",
+      "statusGabaritoOriginal": "Sem gabarito oficial anexado; questão autoral tem resposta independente",
+      "nota": "Exercício novo: não reproduz o enunciado ou as alternativas da prova de referência."
+    }
+  },
+  {
+    "id": "Q-F25-L09-LISTA2-058",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-002",
+    "topic": "Poder disciplinar sobre servidores",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma comissão apura infração funcional de servidor e, após procedimento com defesa, a autoridade competente aplica sanção prevista em lei. Qual poder administrativo é exercido?",
+    "options": [
+      "Disciplinar, por apurar e sancionar infrações cometidas no âmbito de vínculo funcional especial.",
+      "De polícia, porque toda sanção aplicada pelo Estado a qualquer pessoa tem natureza policial.",
+      "Regulamentar, porque a sanção consiste na edição de norma geral sobre o comportamento social.",
+      "Judicial, porque a aplicação administrativa de penalidade exige sempre sentença anterior."
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Poder disciplinar alcança relações funcionais e outros vínculos especiais reconhecidos em lei.",
+      "Incorreta: Poder de polícia regula atividades e direitos privados em favor da coletividade; não é sinônimo de sanção funcional.",
+      "Incorreta: Poder regulamentar produz normas complementares, não a sanção individual descrita.",
+      "Incorreta: Sanções administrativas podem ser impostas pela autoridade competente com respeito ao devido processo."
+    ],
+    "explanation": "Poder disciplinar permite a apuração e aplicação de sanções administrativas no âmbito de relações especiais.",
+    "concept": "Poder disciplinar sobre servidores",
+    "trap": "Analise o requisito específico que diferencia conceitos próximos; desconfie de equivalências e generalizações sem fundamento.",
+    "examTip": "Resolva pelo conteúdo e, na correção, explique por que cada distrator parece plausível, mas é incorreto.",
+    "newExample": "Em uma unidade pública diferente, a aplicação do conceito de poder disciplinar sobre servidores exige examinar as mesmas condições do caso apresentado.",
+    "challenge": "Justifique a opção correta e refute tecnicamente o distrator que considera mais próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_REFERENCIADA",
+    "pedagogicalRevision": "F25-L09",
+    "banca": "Questão autoral",
+    "bancaReferencia": "Instituto de Desenvolvimento e Capacitação - IDCAP",
+    "fonte": {
+      "natureza": "referencia_tematica",
+      "arquivoOriginal": "questões 2.txt",
+      "numeroItemLista": 58,
+      "anoReferencia": 2024,
+      "bancaReferencia": "Instituto de Desenvolvimento e Capacitação - IDCAP",
+      "provaReferencia": "IDCAP - UNEB - Técnico Universitário - 2024",
+      "idOriginal": "Q3521918",
+      "statusGabaritoOriginal": "Sem gabarito oficial anexado; questão autoral tem resposta independente",
+      "nota": "Exercício novo: não reproduz o enunciado ou as alternativas da prova de referência."
+    }
+  },
+  {
+    "id": "Q-F25-L09-LISTA2-061",
+    "moduleId": "DA-18",
+    "subtopicId": "DA-18-005",
+    "topic": "Convalidação de excesso e desvio de poder",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma autoridade competente pratica ato perseguindo interesse particular em vez da finalidade legal. Posteriormente, outro gestor pretende saná-lo por simples ratificação. Qual análise está correta?",
+    "options": [
+      "O desvio de finalidade é sanável sempre que outro agente com maior hierarquia ratificar o ato.",
+      "A finalidade desviada torna o ato inválido e não é corrigida por mera ratificação posterior.",
+      "O desvio equivale à incompetência relativa e se convalida em qualquer circunstância.",
+      "A legalidade do ato depende apenas de forma e objeto, independentemente dos motivos e da finalidade."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Ratificação não altera retroativamente a finalidade ilegítima do ato praticado.",
+      "Correta: Desvio de finalidade compromete elemento essencial do ato e não é convalidado por ratificação simples.",
+      "Incorreta: A teoria diferencia vícios de competência convalidáveis de vícios de finalidade.",
+      "Incorreta: Motivo e finalidade integram a legalidade do ato administrativo."
+    ],
+    "explanation": "O desvio de finalidade é vício, em regra, insanável; já certos vícios de competência podem ser convalidados.",
+    "concept": "Convalidação de excesso e desvio de poder",
+    "trap": "Analise o requisito específico que diferencia conceitos próximos; desconfie de equivalências e generalizações sem fundamento.",
+    "examTip": "Resolva pelo conteúdo e, na correção, explique por que cada distrator parece plausível, mas é incorreto.",
+    "newExample": "Em uma unidade pública diferente, a aplicação do conceito de convalidação de excesso e desvio de poder exige examinar as mesmas condições do caso apresentado.",
+    "challenge": "Justifique a opção correta e refute tecnicamente o distrator que considera mais próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_REFERENCIADA",
+    "pedagogicalRevision": "F25-L09",
+    "banca": "Questão autoral",
+    "bancaReferencia": "Instituto de Desenvolvimento e Capacitação - IDCAP",
+    "fonte": {
+      "natureza": "referencia_tematica",
+      "arquivoOriginal": "questões 2.txt",
+      "numeroItemLista": 61,
+      "anoReferencia": 2024,
+      "bancaReferencia": "Instituto de Desenvolvimento e Capacitação - IDCAP",
+      "provaReferencia": "IDCAP - INOVA Capixaba - Técnico de Enfermagem - Área: Cirúrgica - 2024",
+      "idOriginal": "Q3355556",
+      "statusGabaritoOriginal": "Sem gabarito oficial anexado; questão autoral tem resposta independente",
+      "nota": "Exercício novo: não reproduz o enunciado ou as alternativas da prova de referência."
+    }
+  }
+];
