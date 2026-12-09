@@ -13,8 +13,8 @@ O repositório original Dir-Adm permanece como fonte do conteúdo e do progresso
 | D | Migração de módulos, diagnósticos e aulas | Concluída |
 | E | Migração exclusiva de questões autorais | Concluída |
 | F | Google Drive com OAuth compartilhado e backup exclusivo | Configurado; homologação real pendente |
-| G | Conversão segura do progresso anterior | Pendente |
-| H | Homologação final | Pendente |
+| G | Conversão segura do progresso anterior | Dispensada pelo usuário |
+| H | Homologação final | Auditoria aprovada; teste Google Drive real pendente |
 
 ## Fase B — isolamento
 
@@ -25,7 +25,7 @@ A identidade é `adm-dir` (nome visual ADM-DIR).
 - Formato de backup: `adm-dir-progress-backup`.
 - Google Drive: pasta ADM-DIR, arquivo ADM-DIR-progresso.json e propriedade appId=adm-dir; conexão configurada com o Client ID público compartilhado na Fase F.
 - Nenhuma leitura, conversão ou exclusão automática do progresso de ESTUDO-DEMO, Dir-Adm, DIR-CONSTITUCIONAL ou outros aplicativos.
-- A migração do progresso anterior será tratada somente na Fase G.
+- A migração do progresso anterior foi dispensada pelo usuário.
 
 ## Fase C — catálogo e suporte multiárea
 
@@ -42,7 +42,7 @@ O catálogo manteve os identificadores e os metadados provisórios da Fase C. O 
 - Fonte: Dir-Adm, branch nova-arquitetura, commit 3790500f772aad3f8c263b68e8e2dfd8bab7c465. Os arquivos ativos js/data/diagnostics.js e js/data/lessons.js foram conferidos com os respectivos hashes Git (904477ea26e4574d6b3e2ee897ea5d156383341f e 160bcdb6f1c3dc85743fc0116637dab0edda0caf).
 - Os 146 cartões e 146 aulas, cobrindo 100% dos 146 subtópicos, foram migrados sem reescrever seu conteúdo. Em js/data/administracao/ há dois arquivos por módulo, total de 54. Os agregadores mantêm as interfaces esperadas pelo motor.
 - Os 27 módulos agora estão disponíveis para diagnóstico e aulas. Exercícios, banco de questões e simulados foram liberados na Fase E; nenhuma questão demonstrativa integra o catálogo ativo.
-- O DEMO não integra mais o catálogo, agregadores ou filtros. Os arquivos antigos permanecem no repositório, inativos, para permitir atualização sem exclusões manuais. Ao carregar um estado exclusivamente demonstrativo anterior, o motor preserva uma cópia integral em metadata.phaseDDemoArchive antes de iniciar a aprendizagem real; a leitura não grava dados. Um estado que já contém IDs administrativos não é reinicializado automaticamente. O Dir-Adm original não é lido nem modificado; sua migração continua na Fase G.
+- O DEMO não integra mais o catálogo, agregadores ou filtros. Os arquivos antigos permanecem no repositório, inativos, para permitir atualização sem exclusões manuais. Ao carregar um estado exclusivamente demonstrativo anterior, o motor preserva uma cópia integral em metadata.phaseDDemoArchive antes de iniciar a aprendizagem real; a leitura não grava dados. Um estado que já contém IDs administrativos não é reinicializado automaticamente. O Dir-Adm original não é lido nem modificado; a migração do progresso foi dispensada pelo usuário.
 - Não foi realizada revisão jurídica ou atualização de mérito do conteúdo original. Os metadados de objetivo, base legal, pré-requisitos e condicional continuam provisórios, a revisar posteriormente.
 
 ### Instalação do pacote C+D
@@ -52,7 +52,7 @@ O ZIP foi construído sobre a instalação remota da Fase B (commit fc111145ad39
 
 - Fonte: Dir-Adm, branch nova-arquitetura, árvore 3790500f772aad3f8c263b68e8e2dfd8bab7c465. Foram verificados os hashes Git dos seis arquivos de questões e a ordem ativa de importação.
 - 584 questões do catálogo base e 173 autorais referenciadas (53 + 51 + 23 + 46 dos lotes F25-L04/L06/L08/L09). Os lotes explicitamente informam não reproduzir questões das bancas. A classificação é a declarada pelo código de origem, não uma auditoria de similaridade externa. Nenhuma questão real, simulado oficial, texto-base ou imagem de questões reais foi importado.
-- Revisão F23-L02 consolidada: 54 registros revisados, sendo 36 com o mesmo ID e 18 com ID versionado (-R2), conforme catálogo ativo de uma instalação sem sessão velha. Os 18 legacyQuestionId foram preservados para a futura Fase G.
+- Revisão F23-L02 consolidada: 54 registros revisados, sendo 36 com o mesmo ID e 18 com ID versionado (-R2), conforme catálogo ativo de uma instalação sem sessão velha. Os 18 legacyQuestionId foram preservados como referência histórica; não se realizará migração de progresso nesta entrega.
 - Preservados todos os campos originais de 757 registros, inclusive respostas, alternativas na ordem original, explicações, referências temáticas, revisões e identificadores. Acrescentada classificação explícita AUTORAL / AUTORAL_INEDITA aos 584 registros sem classificação.
 - Os 27 arquivos de questões ficam em js/data/administracao/. O agregador js/data/questions.js importa todos. Nenhum dado demonstrativo ativo; nenhum arquivo da arquitetura antiga foi copiado.
 - Compatibilidade: validador de progresso reconhece os 120 IDs históricos fora do padrão por módulo somente quando presentes no catálogo. O resumo de backup identifica o módulo de cada questão por consulta ao catálogo. Identidade, chave e isolamento permanecem inalterados.
@@ -110,7 +110,16 @@ O botão Desconectar apenas descarta o token em memória desta sessão, sem revo
 - Restauração exige confirmação dupla, verificação de compatibilidade, proteção e download do progresso anterior quando existente. A restauração substitui, não combina, os dados.
 - Antes de fazer teste real, exporte o JSON local e use um perfil de navegador separado. No primeiro aparelho, estude um módulo, salve e verifique a pasta/arquivo no Drive. No segundo, conecte a mesma conta e restaure, conferindo atividade e pontuação. Não use os dados principais para testar restauração.
 - O teste `node tests/fase-f.test.mjs` usa uma API e um OAuth fictícios, sem conexão ao Google: valida consentimento, criação, atualização, cópia anterior, conflito, cancelamento, restauração, identidade, expiração HTTP 401 e desconexão. As 62 verificações integradas e os testes B–E permanecem ativos.
-- Pendente: testar login real e Drive entre aparelhos; o projeto Google Cloud existente deve continuar ativo e a origem autorizada. Fase G (migração de progresso de Dir-Adm anterior) ainda não foi realizada.
+- Pendente: testar login real e Drive entre aparelhos; o projeto Google Cloud existente deve continuar ativo e a origem autorizada. Fase G dispensada pelo usuário; sem importação do histórico do Dir-Adm.
+
+## Fase H — homologação final
+
+- Versão-base conferida arquivo por arquivo com o GitHub: 179 arquivos publicados, commit 654d83ad7c64fd90be0245f56798c22ffaf9ed4e. GitHub Pages: publicação bem-sucedida.
+- Navegador: dashboard inicial, catálogo (27 módulos), banco (757 autorais, zero reais), flashcards (146), simulados (343 ADM, 39 AP, 375 DA) e configurações visualizados. Conexão OAuth apresentou "Pronto para conectar sua conta Google". Auditoria integrada executada no navegador: 27/27 verificações aprovadas; não escreveu progresso real.
+- Testes Node: cinco suítes integradas, 62 verificações aprovadas, B–F e H. A API Google Drive foi simulada nos testes; não houve autorização real ou alteração de arquivos na conta do usuário.
+- Correções observadas: plural de questão na tela do banco, rótulos Área / Módulo / Situação dos filtros de flashcards, rótulos de auditoria e documentação da fase final.
+- Sem alteração de questões, aulas, diagnósticos, IDs, chaves de progresso ou credencial compartilhada. Fase G dispensada; nenhum histórico do app antigo foi importado. Questões reais entrarão em etapa independente, com gabaritos originais.
+- Ainda resta validação real de salvar e restaurar Google Drive em dois perfis/dispositivos e testes de recarga/conflitos em ambiente isolado. Não declare homologação OAuth real apenas com testes simulados. Antes de restaurar, exporte e preserve a cópia local; jamais faça testes de exclusão no progresso principal.
 
 ## Organização
 

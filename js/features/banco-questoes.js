@@ -280,8 +280,8 @@ function renderFilters(main, state, data, all) {
     </section>
     <section class="qb-start-panel" aria-label="Iniciar sessão">
       <div><span class="qb-eyebrow">PRONTO PARA PRATICAR?</span>
-        <h2>${planned ? `${planned} questão${planned === 1 ? '' : 'ões'} nesta sessão` : 'Nenhuma questão encontrada'}</h2>
-        <p>${planned ? `Encontradas ${available.length} questão(ões) com estes filtros.`
+        <h2>${planned ? `${planned} ${planned === 1 ? 'questão' : 'questões'} nesta sessão` : 'Nenhuma questão encontrada'}</h2>
+        <p>${planned ? `${available.length === 1 ? 'Encontrada 1 questão' : 'Encontradas '+available.length+' questões'} com estes filtros.`
           : 'Experimente outra área, dificuldade ou situação.'}</p></div>
       <button type="button" class="btn btn-primary qb-start-button" data-action="bank-start"
         ${planned ? '' : 'disabled'}>Iniciar prática <span aria-hidden="true">→</span></button>

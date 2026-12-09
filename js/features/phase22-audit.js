@@ -149,7 +149,7 @@ export function runPhase22Audit(settingsRoot){
     add('Auditoria não escreveu progresso real',()=>storageReadable&&window.localStorage.getItem(STORAGE_KEY)===beforeRaw);
   });
   const failed=checks.filter(x=>!x.passed).length;
-  return {version:'ADM-DIR-E',generatedAt:new Date().toISOString(),readOnly:true,
+  return {version:'ADM-DIR-H',generatedAt:new Date().toISOString(),readOnly:true,
     total:checks.length,passed:checks.length-failed,failed,ok:failed===0,groups,
     manualPending:[
       'Exportar e validar um backup JSON real antes de atualizar',

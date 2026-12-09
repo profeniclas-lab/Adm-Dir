@@ -30,7 +30,7 @@ function selected(state){
  .filter(c=>f.mode==='todos'||(f.mode==='pendentes' ? !state.progress.flashcards[c.id] : f.mode==='revisar' ? !!state.progress.flashcards[c.id] && Date.parse(state.progress.flashcards[c.id].dueAt||'')<=Date.now() : f.mode==='dificeis' ? ['duvida','nao'].includes(state.progress.flashcards[c.id]?.rating):true));
 }
 function select(name,value,options){
- return `<label style="display:block;flex:1;min-width:160px">${esc(name)}<select data-flash-filter="${esc(name)}" style="display:block;width:100%;padding:9px;margin-top:5px">${options.map(([v,l])=>`<option value="${esc(v)}" ${value===v?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`;
+ return `<label style="display:block;flex:1;min-width:160px">${esc(({area:"Área",module:"Módulo",mode:"Situação"})[name]||name)}<select data-flash-filter="${esc(name)}" style="display:block;width:100%;padding:9px;margin-top:5px">${options.map(([v,l])=>`<option value="${esc(v)}" ${value===v?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`;
 }
 export function renderFlashcards(main,state){
  const s=ensure(state),all=cards(),filtered=selected(state),session=s.session;
