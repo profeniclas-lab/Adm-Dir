@@ -176,3 +176,10 @@ Testes automatizados não substituem a homologação visual em navegador real ou
 - Gabaritos de FAFIPA e UNIFAE informados como definitivos no TXT; UNIFAP sem indicação documental de fase. Nenhum PDF de prova ou gabarito original foi conferido.
 - Questões anuladas e casos de dúvida jurídica foram excluídos do banco ativo. Ver `relatorios/LOTE-03-TRIAGEM.csv` e `relatorios/LOTE-03-PENDENCIAS.md`.
 - Validação: `node tests/questoes-reais-lote03-estrutura.test.mjs`; integração: `node tests/questoes-reais-lote03.test.mjs`, `node tests/questoes-reais-lote02.test.mjs` e `node tests/verificar.mjs`.
+
+### Questões reais — lote 04
+
+- 39 itens de CEFET-MG, CRA-MG e UFAM (2026), de 125 registros triados. Total previsto: 949 questões (192 reais e 757 autorais).
+- CEFET-MG e CRA-MG: situação do gabarito não informada; UFAM: definitivo segundo o TXT. Sem revisão visual dos PDFs.
+- Pendências e exclusões documentadas em `relatorios/LOTE-04-PENDENCIAS.md` e `relatorios/LOTE-04-TRIAGEM.csv`.
+- Teste estrutural: `node tests/questoes-reais-lote04-estrutura.test.mjs`; teste integrado: `node tests/questoes-reais-lote04.test.mjs`. Executar integração antes de publicar.
