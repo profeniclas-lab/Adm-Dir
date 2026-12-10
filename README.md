@@ -1,4 +1,5 @@
 # ADM-DIR — Administração e Direito Administrativo
+# https://profeniclas-lab.github.io/Adm-Dir/
 
 Novo aplicativo individual para concursos, baseado na cópia técnica enxuta de DIR-CONSTITUCIONAL (branch nova-arquitetura, commit bc237b63bf9395f895f97fb29dd69a03bbc3e745).
 O repositório original Dir-Adm permanece como fonte do conteúdo e do progresso a migrar, sem alterações.
