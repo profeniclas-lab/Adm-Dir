@@ -1,0 +1,126 @@
+﻿concurso;numero;disciplina;gabarito;situacao_documental;pagina;status;subtopico;motivo
+UFMG;1;Língua Portuguesa;D;DEFINITIVO;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;2;Língua Portuguesa;C;DEFINITIVO;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;3;Língua Portuguesa;B;DEFINITIVO;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;4;Língua Portuguesa;D;DEFINITIVO;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;5;Língua Portuguesa;A;DEFINITIVO;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;6;Língua Portuguesa;C;DEFINITIVO;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;7;Língua Portuguesa;A;DEFINITIVO;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;8;Língua Portuguesa;B;DEFINITIVO;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;9;Língua Portuguesa;ANULADA;DEFINITIVO;8;ANULADA;;Anulação no gabarito documental.
+UFMG;10;Língua Portuguesa;B;DEFINITIVO;8;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;11;Língua Portuguesa;A;DEFINITIVO;8;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;12;Legislação;C;DEFINITIVO;9;SELECIONADA;DA-17-004;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;13;Legislação;B;DEFINITIVO;9;SELECIONADA;DA-17-003;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;14;Legislação;B;DEFINITIVO;9;SELECIONADA;DA-17-004;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;15;Legislação;A;DEFINITIVO;10;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;16;Conhecimentos Específicos do Cargo;C;DEFINITIVO;11;SELECIONADA;DA-16-006;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;17;Conhecimentos Específicos do Cargo;D;DEFINITIVO;11;SELECIONADA;DA-23-001;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;18;Conhecimentos Específicos do Cargo;A;DEFINITIVO;12;SELECIONADA;DA-24-002;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;19;Conhecimentos Específicos do Cargo;D;DEFINITIVO;12;SELECIONADA;AP-13-004;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;20;Conhecimentos Específicos do Cargo;C;DEFINITIVO;13;SELECIONADA;DA-17-003;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;21;Conhecimentos Específicos do Cargo;C;DEFINITIVO;13;PENDENTE;;A ausência de exposição dos fatos e fundamentos jurídicos é vício de motivação, que não se confunde necessariamente com inexistência do motivo. Gabarito C. Conferir prova e resposta aos recursos.
+UFMG;22;Conhecimentos Específicos do Cargo;A;DEFINITIVO;14;SELECIONADA;DA-15-004;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;23;Conhecimentos Específicos do Cargo;D;DEFINITIVO;14;PENDENTE;;O comando mistura critérios de classificação de material permanente (durabilidade etc.) com estados de conservação/ociosos. D descreve bem irrecuperável, não categoria irregular. Conferir referência normativa e recursos.
+UFMG;24;Conhecimentos Específicos do Cargo;B;DEFINITIVO;15;PENDENTE;;"A afirmativa II traz definição incompleta de concorrência (omite obras e serviços comuns e especiais de engenharia). O gabarito B trata II como falsa; a omissão pode gerar interpretação ambígua. Conferir justificativa da banca."
+UFMG;25;Conhecimentos Específicos do Cargo;A;DEFINITIVO;15;SELECIONADA;DA-21-002;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;26;Conhecimentos Específicos do Cargo;C;DEFINITIVO;15;SELECIONADA;ADM-10-002;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;27;Conhecimentos Específicos do Cargo;A;DEFINITIVO;16;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;28;Conhecimentos Específicos do Cargo;D;DEFINITIVO;16;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;29;Conhecimentos Específicos do Cargo;C;DEFINITIVO;17;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;30;Conhecimentos Específicos do Cargo;A;DEFINITIVO;17;SELECIONADA;ADM-12-001;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;31;Conhecimentos Específicos do Cargo;B;DEFINITIVO;17;SELECIONADA;ADM-12-002;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;32;Conhecimentos Específicos do Cargo;C;DEFINITIVO;18;SELECIONADA;ADM-12-004;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;33;Conhecimentos Específicos do Cargo;D;DEFINITIVO;18;SELECIONADA;ADM-12-005;"Revisão conceitual concordante; revisão visual pendente."
+UFMG;34;Conhecimentos Específicos do Cargo;D;DEFINITIVO;19;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+UFMG;35;Conhecimentos Específicos do Cargo;A;DEFINITIVO;19;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;1;Língua Portuguesa;E;DEFINITIVO;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;2;Língua Portuguesa;B;DEFINITIVO;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;3;Língua Portuguesa;A;DEFINITIVO;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;4;Língua Portuguesa;D;DEFINITIVO;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;5;Língua Portuguesa;C;DEFINITIVO;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;6;Língua Portuguesa;E;DEFINITIVO;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;7;Língua Portuguesa;B;DEFINITIVO;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;8;Língua Portuguesa;B;DEFINITIVO;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;9;Língua Portuguesa;D;DEFINITIVO;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;10;Língua Portuguesa;A;DEFINITIVO;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;11;Raciocínio Lógico;D;DEFINITIVO;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;12;Raciocínio Lógico;C;DEFINITIVO;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;13;Raciocínio Lógico;C;DEFINITIVO;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;14;Raciocínio Lógico;A;DEFINITIVO;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;15;Raciocínio Lógico;D;DEFINITIVO;8;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;16;Informática;E;DEFINITIVO;9;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;17;Informática;B;DEFINITIVO;9;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;18;Informática;C;DEFINITIVO;9;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;19;Informática;A;DEFINITIVO;10;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;20;Informática;D;DEFINITIVO;10;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;21;Legislação;C;DEFINITIVO;11;PENDENTE;;"A exclusão de improbidade por divergência jurisprudencial foi restringida pelo STF nas ADIs 7156 e 7236 (Informativo 1225, 24/08/2026). A jurisprudência não pacificada, por si, não garante exclusão automática; o enunciado não esclarece os requisitos. Preservar gabarito C histórico e solicitar análise temporal e fundamentação."
+IFES;22;Legislação;E;DEFINITIVO;11;SELECIONADA;DA-15-003;"Revisão conceitual concordante; revisão visual pendente."
+IFES;23;Legislação;A;DEFINITIVO;11;SELECIONADA;DA-17-003;"Revisão conceitual concordante; revisão visual pendente."
+IFES;24;Legislação;C;DEFINITIVO;12;SELECIONADA;DA-15-002;"Revisão conceitual concordante; revisão visual pendente."
+IFES;25;Legislação;B;DEFINITIVO;12;SELECIONADA;DA-17-006;"Revisão conceitual concordante; revisão visual pendente."
+IFES;26;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;13;SELECIONADA;AP-14-002;"Revisão conceitual concordante; revisão visual pendente."
+IFES;27;Assistente em Administração - Conhecimentos Específicos;A;DEFINITIVO;13;PENDENTE;;"Alternativa A diz literalmente que a adoção da administração pública começou na Inglaterra, sem qualificar como gerencial; afirmação histórica imprecisa. Conferir PDF e fundamentação."
+IFES;28;Assistente em Administração - Conhecimentos Específicos;B;DEFINITIVO;13;SELECIONADA;DA-15-002;"Revisão conceitual concordante; revisão visual pendente."
+IFES;29;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;13;SELECIONADA;DA-15-002;"Revisão conceitual concordante; revisão visual pendente."
+IFES;30;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;14;SELECIONADA;DA-18-003;"Revisão conceitual concordante; revisão visual pendente."
+IFES;31;Assistente em Administração - Conhecimentos Específicos;B;DEFINITIVO;14;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;32;Assistente em Administração - Conhecimentos Específicos;A;DEFINITIVO;14;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;33;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;14;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;34;Assistente em Administração - Conhecimentos Específicos;D;DEFINITIVO;15;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;35;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;15;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;36;Assistente em Administração - Conhecimentos Específicos;B;DEFINITIVO;15;SELECIONADA;ADM-07-006;"Revisão conceitual concordante; revisão visual pendente."
+IFES;37;Assistente em Administração - Conhecimentos Específicos;E;DEFINITIVO;15;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;38;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;16;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;39;Assistente em Administração - Conhecimentos Específicos;E;DEFINITIVO;16;SELECIONADA;ADM-01-003;"Revisão conceitual concordante; revisão visual pendente."
+IFES;40;Assistente em Administração - Conhecimentos Específicos;A;DEFINITIVO;16;SELECIONADA;ADM-01-001;"Revisão conceitual concordante; revisão visual pendente."
+IFES;41;Assistente em Administração - Conhecimentos Específicos;A;DEFINITIVO;17;SELECIONADA;ADM-01-004;"Revisão conceitual concordante; revisão visual pendente."
+IFES;42;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;17;SELECIONADA;ADM-07-005;"Revisão conceitual concordante; revisão visual pendente."
+IFES;43;Assistente em Administração - Conhecimentos Específicos;E;DEFINITIVO;17;SELECIONADA;ADM-07-006;"Revisão conceitual concordante; revisão visual pendente."
+IFES;44;Assistente em Administração - Conhecimentos Específicos;B;DEFINITIVO;18;SELECIONADA;ADM-07-001;"Revisão conceitual concordante; revisão visual pendente."
+IFES;45;Assistente em Administração - Conhecimentos Específicos;D;DEFINITIVO;18;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+IFES;46;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;18;SELECIONADA;ADM-05-005;"Revisão conceitual concordante; revisão visual pendente."
+IFES;47;Assistente em Administração - Conhecimentos Específicos;B;DEFINITIVO;19;SELECIONADA;ADM-04-006;"Revisão conceitual concordante; revisão visual pendente."
+IFES;48;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;19;SELECIONADA;ADM-08-002;"Revisão conceitual concordante; revisão visual pendente."
+IFES;49;Assistente em Administração - Conhecimentos Específicos;C;DEFINITIVO;20;PENDENTE;;"A primeira assertiva classifica SICONFI, SIAFI e e-SIC como sistemas de controle interno digital, embora tenham funções distintas; a terceira também exige leitura cuidadosa para não afastar controles legais. Conferir referência de Nogueira (2025) e recursos."
+IFES;50;Assistente em Administração - Conhecimentos Específicos;ANULADA;DEFINITIVO;21;ANULADA;;Anulação no gabarito documental.
+MIRASSOL;1;"Não informado; classificação para o repositório: Português";A;PRELIMINAR;3;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;2;"Não informado; classificação para o repositório: Português";C;PRELIMINAR;3;SELECIONADA;ADM-08-001;"Revisão conceitual concordante; espaçamento OCR Oreceptor corrigido; revisão visual pendente."
+MIRASSOL;3;"Não informado; classificação para o repositório: Português";A;PRELIMINAR;3;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;4;"Não informado; classificação para o repositório: Português";D;PRELIMINAR;3;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;5;"Não informado; classificação para o repositório: Português";B;PRELIMINAR;3;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;6;"Não informado; classificação para o repositório: Português";C;PRELIMINAR;3, 4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;7;"Não informado; classificação para o repositório: Português";A;PRELIMINAR;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;8;"Não informado; classificação para o repositório: Português";D;PRELIMINAR;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;9;"Não informado; classificação para o repositório: Português";B;PRELIMINAR;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;10;"Não informado; classificação para o repositório: Português";C;PRELIMINAR;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;11;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";B;PRELIMINAR;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;12;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";A;PRELIMINAR;4;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;13;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";B;PRELIMINAR;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;14;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";C;PRELIMINAR;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;15;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";D;PRELIMINAR;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;16;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";B;PRELIMINAR;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;17;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";D;PRELIMINAR;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;18;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";C;PRELIMINAR;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;19;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";A;PRELIMINAR;5;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;20;"Não informado; classificação para o repositório: Matemática e raciocínio lógico";D;PRELIMINAR;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;21;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;6;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;22;"Não informado; classificação para o repositório: Direito administrativo";B;PRELIMINAR;6;SELECIONADA;DA-16-004;"Revisão conceitual concordante; revisão visual pendente."
+MIRASSOL;23;"Não informado; classificação para o repositório: Direito administrativo";C;PRELIMINAR;6;SELECIONADA;DA-23-003;"Revisão conceitual concordante; revisão visual pendente."
+MIRASSOL;24;"Não informado; classificação para o repositório: Direito administrativo";B;PRELIMINAR;6;SELECIONADA;DA-15-003;"Revisão conceitual concordante; revisão visual pendente."
+MIRASSOL;25;"Não informado; classificação para o repositório: Direito administrativo";B;PRELIMINAR;6;SELECIONADA;DA-16-004;"Revisão conceitual concordante; revisão visual pendente."
+MIRASSOL;26;"Não informado; classificação para o repositório: Direito administrativo";C;PRELIMINAR;6;SELECIONADA;DA-23-001;"Revisão conceitual concordante; revisão visual pendente."
+MIRASSOL;27;"Não informado; classificação para o repositório: Direito administrativo";C;PRELIMINAR;6;PENDENTE;;A atividade típica de Estado é característica usual das autarquias, mas não é critério exclusivo que as distingue de todas as fundações públicas de direito público. Conferir gabarito definitivo e fundamentação.
+MIRASSOL;28;"Não informado; classificação para o repositório: Informática";B;PRELIMINAR;6, 7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;29;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;30;"Não informado; classificação para o repositório: Informática";B;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;31;"Não informado; classificação para o repositório: Direito administrativo";B;PRELIMINAR;7;SELECIONADA;AP-13-002;"Revisão conceitual concordante; revisão visual pendente."
+MIRASSOL;32;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;33;"Não informado; classificação para o repositório: Informática";B;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;34;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;35;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;36;"Não informado; classificação para o repositório: Informática";B;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;37;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;7;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;38;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;8;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;39;"Não informado; classificação para o repositório: Informática";C;PRELIMINAR;8;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
+MIRASSOL;40;"Não informado; classificação para o repositório: Informática";B;PRELIMINAR;8;FORA_ESCOPO;;Assunto sem correspondência direta com o catálogo ADM-DIR.
