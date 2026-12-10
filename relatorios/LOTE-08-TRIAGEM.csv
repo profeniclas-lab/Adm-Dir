@@ -1,0 +1,161 @@
+﻿concurso;numero;disciplina;gabarito_txt;gabarito_conferido;situacao_documental;pagina;status;subtopico;motivo
+IFPB;1;Português;E;E;NÃO INFORMADO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;2;Português;C;C;NÃO INFORMADO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;3;Português;C;C;NÃO INFORMADO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;4;Português;A;A;NÃO INFORMADO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;5;Português;A;A;NÃO INFORMADO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;6;Português;C;C;NÃO INFORMADO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;7;Português;A;A;NÃO INFORMADO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;8;Português;C;C;NÃO INFORMADO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;9;Português;D;D;NÃO INFORMADO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;10;Português;D;D;NÃO INFORMADO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFPB;11;Informática;B;B;NÃO INFORMADO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;12;Informática;A;A;NÃO INFORMADO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;13;Informática;E;E;NÃO INFORMADO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;14;Informática;B;B;NÃO INFORMADO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;15;Informática;C;C;NÃO INFORMADO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;16;Informática;D;D;NÃO INFORMADO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;17;Informática;D;D;NÃO INFORMADO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;18;Informática;C;C;NÃO INFORMADO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;19;Informática;A;A;NÃO INFORMADO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;20;Informática;A;A;NÃO INFORMADO;7, 8;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFPB;21;Legislação;B;B;NÃO INFORMADO;8;PENDENTE;;"O comando cita Lei 12.257/2011 (correta: 12.527/2011) e não afirma que o órgão não possui a informação; apenas informa impossibilidade de acesso imediato. O art. 11, §1º, prevê alternativas de resposta em até 20 dias. B é situação possível, não consequência necessária. Conferir PDF e fundamentação da banca."
+IFPB;22;Legislação;D;D;NÃO INFORMADO;8;SELECIONADA;DA-17-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;23;Legislação;E;E;NÃO INFORMADO;8;FORA_ESCOPO;;Requisitos para eleição de reitor, legislação educacional institucional.
+IFPB;24;Legislação;B;B;NÃO INFORMADO;9;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+IFPB;25;Legislação;C;C;NÃO INFORMADO;9;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+IFPB;26;Legislação;D;D;NÃO INFORMADO;10;SELECIONADA;DA-24-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;27;Legislação;C;C;NÃO INFORMADO;10;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+IFPB;28;Legislação;B;B;NÃO INFORMADO;11;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+IFPB;29;Legislação;D;D;NÃO INFORMADO;11;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+IFPB;30;Legislação;E;E;NÃO INFORMADO;11, 12;SELECIONADA;DA-17-004;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;31;Redação oficial;E;E;NÃO INFORMADO;12;FORA_ESCOPO;;Ortografia e redação oficial.
+IFPB;32;Administração e conhecimentos específicos;B;B;NÃO INFORMADO;12;SELECIONADA;DA-21-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;33;Administração e conhecimentos específicos;B;B;NÃO INFORMADO;12;PENDENTE;;O enunciado remete a gráfico do lote econômico de compra, não anexado nesta conversa (figuras/IFPB_questao_33.png). A alternativa B é conceitualmente compatível com o modelo clássico, mas é necessário recuperar a figura da página 12 antes de publicar.
+IFPB;34;Administração e conhecimentos específicos;C;C;NÃO INFORMADO;13;SELECIONADA;ADM-01-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;35;Administração e conhecimentos específicos;B;B;NÃO INFORMADO;13;FORA_ESCOPO;;Contabilidade patrimonial, fora do catálogo.
+IFPB;36;Administração e conhecimentos específicos;A;A;NÃO INFORMADO;13;FORA_ESCOPO;;"Testes psicológicos específicos; catálogo não abrange psicometria."
+IFPB;37;Administração e conhecimentos específicos;C;C;NÃO INFORMADO;14;SELECIONADA;ADM-05-005;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;38;Administração e conhecimentos específicos;E;E;NÃO INFORMADO;14;SELECIONADA;ADM-05-003;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;39;Administração e conhecimentos específicos;D;D;NÃO INFORMADO;15;SELECIONADA;ADM-04-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;40;Administração e conhecimentos específicos;D;B;NÃO INFORMADO;15;FORA_ESCOPO;;"RREO e orçamento público; fora do catálogo. TXT D, gabarito oficial B (correção documental registrada)."
+IFPB;41;Administração e conhecimentos específicos;C;C;NÃO INFORMADO;15;SELECIONADA;ADM-01-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;42;Administração e conhecimentos específicos;C;C;NÃO INFORMADO;16;SELECIONADA;ADM-07-001;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;43;Administração e conhecimentos específicos;A;A;NÃO INFORMADO;16;FORA_ESCOPO;;"Remuneração trabalhista e adicionais; fora do catálogo de Administração e Direito Administrativo."
+IFPB;44;Administração e conhecimentos específicos;D;D;NÃO INFORMADO;16;SELECIONADA;ADM-07-004;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;45;Administração e conhecimentos específicos;C;C;NÃO INFORMADO;17;SELECIONADA;ADM-05-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;46;Administração e conhecimentos específicos;A;X;NÃO INFORMADO;17;ANULADA;;"Gabarito oficial IFPB, prova 1, p. 2, marca X; TXT informava A."
+IFPB;47;Administração e conhecimentos específicos;A;A;NÃO INFORMADO;18;SELECIONADA;ADM-05-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;48;Administração e conhecimentos específicos;B;B;NÃO INFORMADO;18;SELECIONADA;ADM-08-005;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFPB;49;Administração e conhecimentos específicos;A;A;NÃO INFORMADO;19;FORA_ESCOPO;;Tipologias documentais e redação oficial.
+IFPB;50;Administração e conhecimentos específicos;B;B;NÃO INFORMADO;19;FORA_ESCOPO;;Arquivologia, teoria das três idades.
+IFSP;1;Português;C;C;DEFINITIVO;2;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;2;Português;A;A;DEFINITIVO;2;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;3;Português;D;D;DEFINITIVO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;4;Português;C;C;DEFINITIVO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;5;Português;B;B;DEFINITIVO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;6;Português;B;B;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;7;Português;D;D;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;8;Português;A;A;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+IFSP;9;Legislação;D;D;DEFINITIVO;4, 5;SELECIONADA;DA-21-004;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;10;Legislação;A;A;DEFINITIVO;5;SELECIONADA;ADM-07-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;11;Legislação;ANULADA;ANULADA;DEFINITIVO;5;ANULADA;;Anulação no gabarito documental.
+IFSP;12;Legislação;C;C;DEFINITIVO;5;SELECIONADA;DA-17-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;13;Legislação;D;D;DEFINITIVO;6;SELECIONADA;DA-17-004;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;14;Legislação;B;B;DEFINITIVO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+IFSP;15;Legislação;B;B;DEFINITIVO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+IFSP;16;Matemática e raciocínio lógico;C;C;DEFINITIVO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+IFSP;17;Matemática e raciocínio lógico;A;A;DEFINITIVO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+IFSP;18;Matemática e raciocínio lógico;B;B;DEFINITIVO;6, 7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+IFSP;19;Matemática e raciocínio lógico;A;A;DEFINITIVO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+IFSP;20;Matemática e raciocínio lógico;D;D;DEFINITIVO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+IFSP;21;Informática;A;A;DEFINITIVO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFSP;22;Informática;C;C;DEFINITIVO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFSP;23;Informática;B;B;DEFINITIVO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFSP;24;Informática;D;D;DEFINITIVO;8;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFSP;25;Informática;D;D;DEFINITIVO;8;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+IFSP;26;Administração e conhecimentos específicos;D;D;DEFINITIVO;8;FORA_ESCOPO;;Assentamento Funcional Digital/arquivologia específica.
+IFSP;27;Administração e conhecimentos específicos;A;A;DEFINITIVO;8, 9;SELECIONADA;DA-17-003;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;28;Administração e conhecimentos específicos;D;D;DEFINITIVO;9;PENDENTE;;"A alternativa D exige lista somente com nome e inscrição e trata anonimização de RG/CPF como regra categórica. LAI e LGPD não fixam universalmente esse formato; mascaramento de identificadores não é necessariamente anonimização. Conferir fundamento da banca e orientação aplicável ao concurso."
+IFSP;29;Administração e conhecimentos específicos;B;B;DEFINITIVO;9;FORA_ESCOPO;;Regulamento interno do PGD do IFSP.
+IFSP;30;Administração e conhecimentos específicos;C;C;DEFINITIVO;9;FORA_ESCOPO;;Regulamento interno do PGD do IFSP.
+IFSP;31;Administração e conhecimentos específicos;A;A;DEFINITIVO;9;FORA_ESCOPO;;Execução orçamentária e financeira.
+IFSP;32;Administração e conhecimentos específicos;C;C;DEFINITIVO;10;PENDENTE;;Quadro de Marchiori (2010, p. 261) com colunas, palavras e linhas intercaladas na extração. A letra C parece coerente com o cenário, mas o quadro original precisa ser recuperado.
+IFSP;33;Administração e conhecimentos específicos;D;D;DEFINITIVO;10;SELECIONADA;DA-18-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;34;Administração e conhecimentos específicos;B;B;DEFINITIVO;11;SELECIONADA;ADM-05-006;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;35;Administração e conhecimentos específicos;A;A;DEFINITIVO;11;SELECIONADA;DA-15-003;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;36;Administração e conhecimentos específicos;B;B;DEFINITIVO;11;PENDENTE;;A afirmativa II termina com trecho estranho sobre transparência, aparentemente extraído de questão vizinha. O gabarito B é compatível com os arts. 11 e 12 da Lei 14.133/2021, mas conferir o PDF original para restaurar a afirmativa sem invenção.
+IFSP;37;Administração e conhecimentos específicos;B;B;DEFINITIVO;11;FORA_ESCOPO;;Arquivologia.
+IFSP;38;Administração e conhecimentos específicos;C;C;DEFINITIVO;12;SELECIONADA;DA-18-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes. Referência do comando ao art. 127 mantida; resposta no art. 130, § 2º."
+IFSP;39;Administração e conhecimentos específicos;A;A;DEFINITIVO;12;FORA_ESCOPO;;Conceitos específicos de LGPD, sem subtópico próprio.
+IFSP;40;Administração e conhecimentos específicos;B;B;DEFINITIVO;12;SELECIONADA;ADM-03-003;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;41;Administração e conhecimentos específicos;C;C;DEFINITIVO;12;SELECIONADA;DA-16-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;42;Administração e conhecimentos específicos;D;D;DEFINITIVO;13;SELECIONADA;DA-25-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;43;Administração e conhecimentos específicos;A;A;DEFINITIVO;13;SELECIONADA;DA-21-004;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;44;Administração e conhecimentos específicos;C;C;DEFINITIVO;13;SELECIONADA;DA-17-004;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;45;Administração e conhecimentos específicos;C;C;DEFINITIVO;13;FORA_ESCOPO;;Arquivologia.
+IFSP;46;Administração e conhecimentos específicos;C;C;DEFINITIVO;13;FORA_ESCOPO;;Limites fiscais da despesa com pessoal (LRF).
+IFSP;47;Administração e conhecimentos específicos;A;A;DEFINITIVO;14;SELECIONADA;ADM-12-001;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;48;Administração e conhecimentos específicos;C;C;DEFINITIVO;14;SELECIONADA;DA-15-003;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;49;Administração e conhecimentos específicos;B;B;DEFINITIVO;14;SELECIONADA;ADM-07-005;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+IFSP;50;Administração e conhecimentos específicos;D;D;DEFINITIVO;14, 15;FORA_ESCOPO;;"Sistemas informatizados específicos de gestão de pessoal e estrutura ministerial; fora do catálogo."
+MANAUS;1;Português;C;C;DEFINITIVO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;2;Português;B;B;DEFINITIVO;3;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;3;Português;C;C;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;4;Português;D;D;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;5;Português;D;D;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;6;Português;D;D;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;7;Português;D;D;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;8;Português;A;A;DEFINITIVO;4;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;9;Português;C;C;DEFINITIVO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;10;Português;D;D;DEFINITIVO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Português
+MANAUS;11;Matemática e raciocínio lógico;C;C;DEFINITIVO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;12;Matemática e raciocínio lógico;C;C;DEFINITIVO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;13;Matemática e raciocínio lógico;B;B;DEFINITIVO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;14;Matemática e raciocínio lógico;D;D;DEFINITIVO;5;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;15;Matemática e raciocínio lógico;A;A;DEFINITIVO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;16;Matemática e raciocínio lógico;D;D;DEFINITIVO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;17;Matemática e raciocínio lógico;A;A;DEFINITIVO;6;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;18;Matemática e raciocínio lógico;B;B;DEFINITIVO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;19;Matemática e raciocínio lógico;D;D;DEFINITIVO;7;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;20;Matemática e raciocínio lógico;C;C;DEFINITIVO;7, 8;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Matemática e raciocínio lógico
+MANAUS;21;Legislação;A;A;DEFINITIVO;8;SELECIONADA;DA-25-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;22;Legislação;A;A;DEFINITIVO;8;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+MANAUS;23;Legislação;ANULADA;ANULADA;DEFINITIVO;8;ANULADA;;Anulação no gabarito documental.
+MANAUS;24;Legislação;D;D;DEFINITIVO;8;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação
+MANAUS;25;Legislação;C;C;DEFINITIVO;9;PENDENTE;;O valor pode admitir dispensa (Lei 14.133/2021, art. 75, I, manutenção de veículos), mas o comando exige que a contratação DEVERÁ ser direta. A dispensa por valor é faculdade, sujeita aos demais requisitos, não obrigação automática. Confirmar justificativa da banca.
+MANAUS;26;Informática;D;D;DEFINITIVO;9;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+MANAUS;27;Informática;D;D;DEFINITIVO;9;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+MANAUS;28;Informática;C;C;DEFINITIVO;9;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+MANAUS;29;Informática;A;A;DEFINITIVO;9;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+MANAUS;30;Informática;A;A;DEFINITIVO;10;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Informática
+MANAUS;31;Legislação municipal;C;C;DEFINITIVO;10;SELECIONADA;DA-17-003;"Revisão conceitual concordante; hifens de quebra de linha normalizados; revisão visual e autorização de publicação pendentes."
+MANAUS;32;Legislação municipal;C;C;DEFINITIVO;10;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação municipal
+MANAUS;33;Legislação municipal;A;A;DEFINITIVO;10;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação municipal
+MANAUS;34;Legislação municipal;A;A;DEFINITIVO;11;SELECIONADA;DA-18-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;35;Legislação municipal;D;D;DEFINITIVO;11;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação municipal
+MANAUS;36;Legislação municipal;B;B;DEFINITIVO;11;SELECIONADA;DA-18-003;"Revisão conceitual concordante; hifens de quebra de linha normalizados; revisão visual e autorização de publicação pendentes."
+MANAUS;37;Legislação municipal;B;B;DEFINITIVO;11;SELECIONADA;DA-17-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;38;Legislação municipal;D;D;DEFINITIVO;12;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação municipal
+MANAUS;39;Legislação municipal;D;D;DEFINITIVO;12;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Legislação municipal
+MANAUS;40;Legislação municipal;C;C;DEFINITIVO;12, 13;SELECIONADA;DA-17-003;"Revisão conceitual concordante; hifens de quebra de linha normalizados; revisão visual e autorização de publicação pendentes."
+MANAUS;41;Administração e conhecimentos específicos;D;D;DEFINITIVO;13;SELECIONADA;DA-22-004;"Revisão conceitual concordante; hifens de quebra de linha normalizados; revisão visual e autorização de publicação pendentes."
+MANAUS;42;Administração e conhecimentos específicos;D;D;DEFINITIVO;13;SELECIONADA;DA-24-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;43;Administração e conhecimentos específicos;B;B;DEFINITIVO;13;SELECIONADA;DA-16-004;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;44;Administração e conhecimentos específicos;C;C;DEFINITIVO;13;SELECIONADA;DA-18-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;45;Administração e conhecimentos específicos;B;B;DEFINITIVO;14;SELECIONADA;DA-21-002;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;46;Administração e conhecimentos específicos;C;C;DEFINITIVO;14;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Administração e conhecimentos específicos
+MANAUS;47;Administração e conhecimentos específicos;D;D;DEFINITIVO;14;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Administração e conhecimentos específicos
+MANAUS;48;Administração e conhecimentos específicos;C;C;DEFINITIVO;14;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Administração e conhecimentos específicos
+MANAUS;49;Administração e conhecimentos específicos;D;D;DEFINITIVO;15;PENDENTE;;"A alternativa D apresenta a segurança da sociedade ou do Estado como única exceção ao acesso, sem considerar outras hipóteses legais de sigilo e privacidade. O art. 21, parágrafo único, da LAI veda restringir documentos sobre violações de direitos humanos por agentes públicos ou a mando de autoridades; o caso não explicita autoria estatal. Conferir fundamento antes de publicar."
+MANAUS;50;Administração e conhecimentos específicos;B;B;DEFINITIVO;15;FORA_ESCOPO;;Sem correspondência direta com o catálogo ADM-DIR: Administração e conhecimentos específicos
+MANAUS;51;Administração e conhecimentos específicos;B;B;DEFINITIVO;15;SELECIONADA;ADM-01-003;"Revisão conceitual concordante; hifens de quebra de linha normalizados; revisão visual e autorização de publicação pendentes."
+MANAUS;52;Administração e conhecimentos específicos;B;B;DEFINITIVO;16;SELECIONADA;ADM-08-005;"Revisão conceitual concordante; hifens de quebra de linha normalizados; revisão visual e autorização de publicação pendentes."
+MANAUS;53;Administração e conhecimentos específicos;B;B;DEFINITIVO;16;FORA_ESCOPO;;Conceitos específicos de governança, governabilidade e accountability sem subtópico próprio que cubra a questão inteira.
+MANAUS;54;Administração e conhecimentos específicos;D;D;DEFINITIVO;16;FORA_ESCOPO;;Inovação pública como tema específico (não cobra diretamente ferramenta ou modelo do catálogo).
+MANAUS;55;Administração e conhecimentos específicos;A;A;DEFINITIVO;17;SELECIONADA;AP-14-003;"Revisão conceitual concordante; revisão visual e autorização de publicação pendentes."
+MANAUS;56;Administração e conhecimentos específicos;B;B;DEFINITIVO;17;SELECIONADA;ADM-12-001;"Revisão conceitual concordante; hifens de quebra de linha normalizados; revisão visual e autorização de publicação pendentes."
+MANAUS;57;Administração e conhecimentos específicos;C;C;DEFINITIVO;17;FORA_ESCOPO;;Arquivologia.
+MANAUS;58;Redação oficial;B;B;DEFINITIVO;18;FORA_ESCOPO;;Redação oficial.
+MANAUS;59;Redação oficial;C;C;DEFINITIVO;18;FORA_ESCOPO;;Redação oficial.
+MANAUS;60;Redação oficial;B;B;DEFINITIVO;18;FORA_ESCOPO;;Redação oficial.
