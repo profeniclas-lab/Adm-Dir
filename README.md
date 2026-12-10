@@ -157,3 +157,13 @@ Testes automatizados não substituem a homologação visual em navegador real ou
 - 53 itens de UFT/COPESE e UFAC/Instituto ACCESS (2026), com gabaritos provisório e preliminar informados nos TXT; 810 questões no banco.
 - Os 757 registros autorais permanecem inalterados. Reais separados em `js/data/administracao/questoes-reais-lote01.js`.
 - Não foram adicionados novos módulos; itens sem enquadramento curricular foram separados para avaliação.
+
+
+### Questões reais — lote 02
+
+- 39 novos itens selecionados de CRA-PR, UFPR e IFPI, a partir de 200 registros triados.
+- Total previsto: 849 questões (757 autorais e 92 reais), preservados os 27 módulos.
+- A situação documental do gabarito é explicitada em cada registro: CRA-PR preliminar; UFPR marcado na prova sem situação comprovada; IFPI não identificado como definitivo. Não houve conferência direta dos PDFs.
+- CAU-SP: gabarito incompatível; nenhum item importado. CASAN: nenhum item aprovado nesta triagem.
+- Relatório e registro de triagem em `relatorios/`.
+- Validação estrutural: `node tests/questoes-reais-lote02-estrutura.test.mjs`; integração: `node tests/questoes-reais-lote02.test.mjs` e `node tests/verificar.mjs`. Executar a integração no repositório completo antes da publicação.
