@@ -51,7 +51,7 @@ assert.equal(REAL_LOTE_02.length,Object.keys(expected).length);
 assert.equal(REAL_LOTE_01.length,53);
 assert.equal(QUESTIONS.filter(q=>q.tipo==='AUTORAL').length,757);
 assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,QUESTIONS.length);
-assert.equal(QUESTIONS.length,810+REAL_LOTE_02.length);
+assert.ok(QUESTIONS.length>=810+REAL_LOTE_02.length); // Lotes posteriores são incrementais.
 for(const q of REAL_LOTE_02){
  assert.equal(q.tipo,'REAL'); assert.equal(q.origem,'REAL');
  assert.ok([4,5].includes(q.options.length));

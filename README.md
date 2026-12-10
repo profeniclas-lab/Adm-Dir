@@ -167,3 +167,12 @@ Testes automatizados não substituem a homologação visual em navegador real ou
 - CAU-SP: gabarito incompatível; nenhum item importado. CASAN: nenhum item aprovado nesta triagem.
 - Relatório e registro de triagem em `relatorios/`.
 - Validação estrutural: `node tests/questoes-reais-lote02-estrutura.test.mjs`; integração: `node tests/questoes-reais-lote02.test.mjs` e `node tests/verificar.mjs`. Executar a integração no repositório completo antes da publicação.
+
+
+### Questões reais — lote 03
+
+- 61 novos itens de FAFIPA, DEPSEC/UNIFAP e IPEFAE/UNIFAE, selecionados entre 160 registros da extração documental Lote 4.
+- Banco previsto: 910 questões (153 reais e 757 autorais). Os 27 módulos e os lotes anteriores permanecem inalterados.
+- Gabaritos de FAFIPA e UNIFAE informados como definitivos no TXT; UNIFAP sem indicação documental de fase. Nenhum PDF de prova ou gabarito original foi conferido.
+- Questões anuladas e casos de dúvida jurídica foram excluídos do banco ativo. Ver `relatorios/LOTE-03-TRIAGEM.csv` e `relatorios/LOTE-03-PENDENCIAS.md`.
+- Validação: `node tests/questoes-reais-lote03-estrutura.test.mjs`; integração: `node tests/questoes-reais-lote03.test.mjs`, `node tests/questoes-reais-lote02.test.mjs` e `node tests/verificar.mjs`.

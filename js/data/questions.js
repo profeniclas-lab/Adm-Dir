@@ -28,6 +28,7 @@ import { DA_26_QUESTIONS } from "./administracao/da-26-questions.js";
 import { DA_27_QUESTIONS } from "./administracao/da-27-questions.js";
 import { REAL_LOTE_01 } from "./administracao/questoes-reais-lote01.js";
 import { REAL_LOTE_02 } from "./administracao/questoes-reais-lote02.js";
+import { REAL_LOTE_03 } from "./administracao/questoes-reais-lote03.js";
 export const QUESTIONS = [
   ...ADM_01_QUESTIONS,
   ...ADM_02_QUESTIONS,
@@ -58,5 +59,6 @@ export const QUESTIONS = [
   ...DA_27_QUESTIONS,
   ...REAL_LOTE_01,
   ...REAL_LOTE_02,
+  ...REAL_LOTE_03,
 ];
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);
