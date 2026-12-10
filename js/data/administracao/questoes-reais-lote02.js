@@ -1,4 +1,4 @@
-// Lote 02 — questões transcritas dos TXT; ver relatório para limitações documentais.
+// Lote 02 — revisão pedagógica incremental; consulte relatorios/REVISAO-PEDAGOGICA.csv.
 export const REAL_LOTE_02 = [
   {
     "id": "Q-REAL-DA-15-CRA-PR-2026-022",
@@ -15,8 +15,8 @@ export const REAL_LOTE_02 = [
       "O órgão terá o prazo improrrogável de trinta dias para digitalizar o processo e encaminhar ao requerente, preferencialmente por e-mail, sendo vedada a cobrança de qualquer taxa, inclusive de valores de ressarcimento de custos de reprodução de cópias."
     ],
     "answer": 2,
-    "explanation": "A LAI prevê acesso imediato quando disponível; caso contrário, o prazo é de até 20 dias, prorrogável por 10 mediante justificativa expressa e ciência do requerente.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "A resposta deve ocorrer em até vinte dias, indicar forma, data e local de acesso ou fornecer a cópia; prorrogação por dez exige justificativa e ciência ao interessado. Contraste importante: O prazo de quinze mais quinze dias não é o da LAI: acesso imediato quando possível, ou resposta em até vinte dias prorrogáveis por dez, justificadamente. Referência de estudo: Lei 12.527/2011, art. 11, §§ 1º e 2º.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Memorize 20 + 10, não 15 + 15.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -36,7 +36,13 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Lei 12.527/2011, art. 11, §§ 1º e 2º"
+    "referenciaLegal": "Lei 12.527/2011, art. 11, §§ 1º e 2º",
+    "optionComments": [
+      "Não atende ao comando. O prazo de quinze mais quinze dias não é o da LAI: acesso imediato quando possível, ou resposta em até vinte dias prorrogáveis por dez, justificadamente.",
+      "Não atende ao comando. Contratos públicos são, em regra, informações de interesse coletivo; eventual segredo comercial precisa de fundamento específico e não impede acesso à parte não sigilosa.",
+      "Resposta do gabarito. A resposta deve ocorrer em até vinte dias, indicar forma, data e local de acesso ou fornecer a cópia; prorrogação por dez exige justificativa e ciência ao interessado.",
+      "Não atende ao comando. Não existe prazo improrrogável geral de trinta dias; busca e fornecimento são gratuitos, mas pode haver ressarcimento do custo de reprodução, ressalvadas hipóteses legais de isenção."
+    ]
   },
   {
     "id": "Q-REAL-DA-19-CRA-PR-2026-023",
@@ -53,8 +59,8 @@ export const REAL_LOTE_02 = [
       "A imperatividade é o atributo pelo qual os atos administrativos se impõem a terceiros, independentemente de sua concordância, criando obrigações ou impondo restrições; não estando presente, contudo, nos atos negociais, como licenças e autorizações."
     ],
     "answer": 3,
-    "explanation": "Imperatividade permite impor obrigações sem anuência. A presunção é relativa e a autoexecutoriedade não está presente em todos os atos; atos negociais não possuem imperatividade.",
-    "concept": "Atributos dos atos administrativos",
+    "explanation": "Imperatividade permite impor deveres independentemente da concordância do destinatário; atos negociais favoráveis, como licenças, não impõem obrigação unilateral da mesma natureza. Contraste importante: Presunção de legitimidade e veracidade é relativa, admitindo prova em contrário e controle judicial da legalidade, inclusive anulação.",
+    "concept": "Atributos dos atos incluem presunção relativa de legitimidade e veracidade, imperatividade, autoexecutoriedade nas hipóteses admitidas e tipicidade, conforme a espécie do ato.",
     "examTip": "Não confunda imperatividade com autoexecutoriedade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -73,7 +79,13 @@ export const REAL_LOTE_02 = [
       "pagina": "9",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Presunção de legitimidade e veracidade é relativa, admitindo prova em contrário e controle judicial da legalidade, inclusive anulação.",
+      "Não atende ao comando. Tipicidade exige correspondência a figura previamente prevista em lei. Na doutrina clássica cobrada, é atributo dos atos unilaterais, não dos contratos bilaterais.",
+      "Não atende ao comando. Autoexecutoriedade permite execução direta quando autorizada por lei ou diante de urgência, não está em todos os atos; cobrar multa coercitivamente, por exemplo, pode exigir via judicial.",
+      "Resposta do gabarito. Imperatividade permite impor deveres independentemente da concordância do destinatário; atos negociais favoráveis, como licenças, não impõem obrigação unilateral da mesma natureza."
+    ]
   },
   {
     "id": "Q-REAL-DA-16-CRA-PR-2026-024",
@@ -90,8 +102,8 @@ export const REAL_LOTE_02 = [
       "Descentralização por delegação (colaboração) e Concentração."
     ],
     "answer": 2,
-    "explanation": "A criação legal de autarquia transfere atribuições a outra pessoa jurídica (descentralização por outorga). A criação de unidade interna distribui competências na mesma pessoa jurídica (desconcentração).",
-    "concept": "Concentração e desconcentração",
+    "explanation": "A outorga legal atribui competência a entidade com personalidade própria; a desconcentração reparte competências entre órgãos internos sem criar pessoa jurídica. Contraste importante: A criação de autarquia é descentralização, pois surge pessoa jurídica distinta. A coordenadoria é unidade interna, não outorga a outra entidade.",
+    "concept": "Desconcentração distribui competências entre órgãos da mesma pessoa jurídica; concentração reúne atribuições. Não se confundem com descentralização, que envolve pessoas distintas.",
     "examTip": "Pessoa jurídica distinta: descentralização; órgão interno: desconcentração.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -110,7 +122,13 @@ export const REAL_LOTE_02 = [
       "pagina": "10",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. A criação de autarquia é descentralização, pois surge pessoa jurídica distinta. A coordenadoria é unidade interna, não outorga a outra entidade.",
+      "Não atende ao comando. Desconcentração distribui atribuições dentro da mesma pessoa jurídica; a criação dos conselhos não é isso. A portaria interna não delega serviço a pessoa distinta.",
+      "Resposta do gabarito. A outorga legal atribui competência a entidade com personalidade própria; a desconcentração reparte competências entre órgãos internos sem criar pessoa jurídica.",
+      "Não atende ao comando. Delegação por colaboração transfere execução a outra pessoa, normalmente mediante contrato ou ato; a criação legal de autarquia é outorga, e criar coordenadoria desconcentra atribuições."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-CRA-PR-2026-025",
@@ -127,8 +145,8 @@ export const REAL_LOTE_02 = [
       "Não responderá por ato de improbidade administrativa, pois a legislação atual exige a comprovação de dolo específico para a tipificação de qualquer conduta na LIA, não sendo punível a modalidade culposa; mas sem prejuízo do dever de ressarcimento ao erário e de sanções disciplinares."
     ],
     "answer": 3,
-    "explanation": "A negligência isolada não configura improbidade após a reforma da LIA, que exige conduta dolosa tipificada. Eventuais responsabilidades disciplinares e patrimoniais devem ser apuradas conforme seus requisitos próprios.",
-    "concept": "Dolo e responsabilização",
+    "explanation": "Sem vontade consciente de alcançar resultado ilícito, a negligência não configura improbidade. Sanções disciplinares e ressarcimento podem ser apurados separadamente conforme seus requisitos. Contraste importante: A reforma da LIA excluiu improbidade culposa; negligência pode gerar apuração disciplinar e reparação, mas não configura o art. 10 sem dolo. Referência de estudo: Lei 8.429/1992, art. 1º, §§ 1º–3º.",
+    "concept": "Dolo é a vontade livre e consciente de alcançar o resultado ilícito tipificado; mera voluntariedade, irregularidade ou culpa não bastam para configurar improbidade.",
     "examTip": "Ausência de improbidade não equivale a ausência de toda responsabilidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -148,7 +166,13 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Lei 8.429/1992, art. 1º, §§ 1º–3º"
+    "referenciaLegal": "Lei 8.429/1992, art. 1º, §§ 1º–3º",
+    "optionComments": [
+      "Não atende ao comando. A reforma da LIA excluiu improbidade culposa; negligência pode gerar apuração disciplinar e reparação, mas não configura o art. 10 sem dolo.",
+      "Não atende ao comando. Violação do dever de zelo não basta para improbidade; o art. 11 exige conduta dolosa tipificada e requisitos legais específicos.",
+      "Não atende ao comando. A LIA abrange agentes públicos em sentido amplo, inclusive servidores de cargos técnicos; o motivo da não incidência é a ausência de dolo, não o cargo.",
+      "Resposta do gabarito. Sem vontade consciente de alcançar resultado ilícito, a negligência não configura improbidade. Sanções disciplinares e ressarcimento podem ser apurados separadamente conforme seus requisitos."
+    ]
   },
   {
     "id": "Q-REAL-DA-17-CRA-PR-2026-038",
@@ -165,8 +189,8 @@ export const REAL_LOTE_02 = [
       "A dispensa de empregado concursado de empresa pública ou sociedade de economia mista deve ser formalmente motivada, com indicação de fundamento razoável, não sendo necessária a instauração de processo administrativo nem a caracterização de justa causa prevista na legislação trabalhista."
     ],
     "answer": 3,
-    "explanation": "O STF exige motivação formal e razoável da dispensa de empregados concursados de estatais, inclusive as concorrenciais, sem exigir processo administrativo ou justa causa trabalhista.",
-    "concept": "Regimes jurídicos e legislação aplicável",
+    "explanation": "A motivação deve indicar fundamento razoável, de forma expressa; não se exige justa causa da CLT nem instauração de PAD. Mera fórmula genérica não explicita a razão da dispensa. Contraste importante: O Tema 1022 do STF exige motivação formal, mas não impõe processo administrativo prévio nem contraditório como condição geral para essa dispensa. Referência de estudo: STF, Tema 1022.",
+    "concept": "Regimes jurídicos definem o vínculo e as condições de trabalho dos agentes públicos; servidores estatutários, empregados celetistas e temporários têm regras específicas.",
     "examTip": "Motivação não significa estabilidade nem justa causa.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -186,7 +210,13 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "STF, Tema 1022"
+    "referenciaLegal": "STF, Tema 1022",
+    "optionComments": [
+      "Não atende ao comando. O Tema 1022 do STF exige motivação formal, mas não impõe processo administrativo prévio nem contraditório como condição geral para essa dispensa.",
+      "Não atende ao comando. O vínculo celetista não elimina o dever de motivação dos desligamentos de empregados concursados de empresas estatais.",
+      "Não atende ao comando. A tese inclui empresas estatais que exploram atividade econômica em regime concorrencial, além das prestadoras de serviços públicos.",
+      "Resposta do gabarito. A motivação deve indicar fundamento razoável, de forma expressa; não se exige justa causa da CLT nem instauração de PAD. Mera fórmula genérica não explicita a razão da dispensa."
+    ]
   },
   {
     "id": "Q-REAL-DA-18-CRA-PR-2026-040",
@@ -203,8 +233,8 @@ export const REAL_LOTE_02 = [
       "Execute atividade econômica, possua controle público predominante e atue em igualdade de condições com particulares."
     ],
     "answer": 1,
-    "explanation": "A delegação legal do poder de polícia pode alcançar pessoa jurídica de direito privado da administração indireta, com capital majoritariamente público, que preste exclusivamente serviço público próprio do Estado em regime não concorrencial. B é a alternativa compatível, embora resumida.",
-    "concept": "Poder de polícia",
+    "explanation": "A opção reúne os elementos centrais; a tese ainda exige prestação exclusiva de serviço público de atuação própria do Estado e delegação por lei. Contraste importante: Interesse coletivo isolado não basta: a tese do Tema 532 exige delegação legal, capital majoritariamente público e serviço próprio do Estado em regime não concorrencial. Referência de estudo: STF, Tema 532.",
+    "concept": "Poder de polícia condiciona ou restringe direitos e atividades individuais em benefício do interesse coletivo, mediante competências e procedimentos legalmente definidos.",
     "examTip": "Tema 532 do STF: lei, capital majoritariamente público, serviço próprio do Estado e regime não concorrencial.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -224,7 +254,13 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "STF, Tema 532"
+    "referenciaLegal": "STF, Tema 532",
+    "optionComments": [
+      "Não atende ao comando. Interesse coletivo isolado não basta: a tese do Tema 532 exige delegação legal, capital majoritariamente público e serviço próprio do Estado em regime não concorrencial.",
+      "Resposta do gabarito. A opção reúne os elementos centrais; a tese ainda exige prestação exclusiva de serviço público de atuação própria do Estado e delegação por lei.",
+      "Não atende ao comando. A atuação concorrencial contraria a exigência fixada pelo STF para delegação de polícia a pessoa jurídica de direito privado da Administração indireta.",
+      "Não atende ao comando. Exploração de atividade econômica em concorrência com particulares não atende ao requisito de serviço público próprio do Estado prestado em regime não concorrencial."
+    ]
   },
   {
     "id": "Q-REAL-DA-20-CRA-PR-2026-042",
@@ -241,8 +277,8 @@ export const REAL_LOTE_02 = [
       "A iluminação pública constitui serviço público geral (uti universi), enquanto a utilização do terminal rodoviário caracteriza serviço público individual (uti singuli), por admitir a identificação de seus usuários."
     ],
     "answer": 3,
-    "explanation": "A iluminação pública beneficia a coletividade indistintamente (uti universi). O terminal admite identificação dos usuários (uti singuli).",
-    "concept": "Classificação e formas de prestação",
+    "explanation": "Iluminação pública é uti universi, de fruição geral e indivisível; terminal tarifado é uti singuli, com usuário e utilização identificáveis. Contraste importante: Prestação direta não define serviço individual: iluminação pública é indivisível e beneficia toda a coletividade.",
+    "concept": "Serviços uti universi são gerais e indivisíveis; uti singuli têm usuários individualizáveis. A prestação pode ser direta ou delegada nas hipóteses legais.",
     "examTip": "O critério é a individualização do usuário, não a relevância social.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -261,7 +297,13 @@ export const REAL_LOTE_02 = [
       "pagina": "15",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Prestação direta não define serviço individual: iluminação pública é indivisível e beneficia toda a coletividade.",
+      "Não atende ao comando. Embora ambos atendam interesse coletivo, o terminal admite identificar usuários individualmente, o que caracteriza serviço uti singuli.",
+      "Não atende ao comando. A classificação está invertida: iluminação pública não permite mensuração individual; o uso do terminal pode ser individualizado.",
+      "Resposta do gabarito. Iluminação pública é uti universi, de fruição geral e indivisível; terminal tarifado é uti singuli, com usuário e utilização identificáveis."
+    ]
   },
   {
     "id": "Q-REAL-ADM-04-CRA-PR-2026-043",
@@ -278,8 +320,8 @@ export const REAL_LOTE_02 = [
       "A interdependência do fluxo de trabalho busca otimizar o uso de recursos compartilhados; a interdependência social favorece o agrupamento de pessoas que executam atividades complementares ao longo do fluxo de trabalho; a interdependência de escala enfatiza a coordenação das atividades com base na especialização; e a interdependência no processo é definida conforme a sequência das operações."
     ],
     "answer": 1,
-    "explanation": "Fluxo agrupa pela sequência operacional; processo pela especialização e contatos; escala pelo compartilhamento eficiente de recursos; social pelas relações pessoais.",
-    "concept": "Departamentalização: critérios e tipos",
+    "explanation": "Fluxo agrupa operações sequenciais, processo agrupa especializações interdependentes, escala concentra recursos para ganhos de eficiência, e social considera relações entre pessoas. Contraste importante: Volume eficiente de operações relaciona-se à escala, não ao processo; a interdependência social se baseia nas relações pessoais e não apenas no trabalho em si.",
+    "concept": "Departamentalização agrupa atividades segundo critérios como função, produto, cliente, região ou processo; a escolha depende das interdependências e objetivos da organização.",
     "examTip": "Diferencie sequência de operações e economia de escala.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -298,7 +340,13 @@ export const REAL_LOTE_02 = [
       "pagina": "16",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Volume eficiente de operações relaciona-se à escala, não ao processo; a interdependência social se baseia nas relações pessoais e não apenas no trabalho em si.",
+      "Resposta do gabarito. Fluxo agrupa operações sequenciais, processo agrupa especializações interdependentes, escala concentra recursos para ganhos de eficiência, e social considera relações entre pessoas.",
+      "Não atende ao comando. Processo e escala estão corretamente descritos; entretanto fluxo de trabalho deriva da sequência operacional e não tem o mesmo fundamento do agrupamento social.",
+      "Não atende ao comando. A opção troca os quatro conceitos: compartilhamento é escala, complementaridade sequencial é fluxo, especialização é processo e relações entre pessoas são sociais."
+    ]
   },
   {
     "id": "Q-REAL-ADM-03-CRA-PR-2026-044",
@@ -315,8 +363,8 @@ export const REAL_LOTE_02 = [
       "As propostas I e II representam estratégias de foco, a proposta III caracteriza liderança em custos e a proposta IV exemplifica uma estratégia híbrida recomendada por Porter para organizações públicas, combinando aspectos de custos e diferenciação."
     ],
     "answer": 1,
-    "explanation": "I diferencia o serviço; II reduz custos; III delimita um segmento. IV não estabelece prioridades coerentes no modelo clássico de estratégias genéricas de Porter.",
-    "concept": "Objetivos, metas, estratégias e planos",
+    "explanation": "I oferece valor singular (diferenciação), II reduz custos (liderança em custos), III escolhe segmento (foco). IV não define posição coerente no modelo clássico de Porter. Contraste importante: III é foco, pois seleciona um segmento; integração vertical envolve assumir etapas da cadeia produtiva, não a ausência de prioridades da proposta IV.",
+    "concept": "Objetivo é o resultado pretendido; meta o torna verificável; estratégia estabelece como alcançá-lo; plano detalha ações e recursos.",
     "examTip": "Diferenciação, custos e foco são as três estratégias genéricas clássicas.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -335,7 +383,13 @@ export const REAL_LOTE_02 = [
       "pagina": "16",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. III é foco, pois seleciona um segmento; integração vertical envolve assumir etapas da cadeia produtiva, não a ausência de prioridades da proposta IV.",
+      "Resposta do gabarito. I oferece valor singular (diferenciação), II reduz custos (liderança em custos), III escolhe segmento (foco). IV não define posição coerente no modelo clássico de Porter.",
+      "Não atende ao comando. III delimita um nicho, não diferenciação de mercado amplo. IV promete objetivos simultâneos sem escolhas, não caracteriza liderança em custos definida.",
+      "Não atende ao comando. I e II têm escopo amplo, diferenciando serviço ou reduzindo custos; III é foco. O modelo clássico não recomenda ausência de escolhas estratégicas como estratégia híbrida."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-CRA-PR-2026-045",
@@ -352,8 +406,8 @@ export const REAL_LOTE_02 = [
       "O processo de socialização constitui um mecanismo de aprendizagem e adaptação, por meio do qual os novos servidores desenvolvem compreensão acerca do ambiente físico, social, estratégico e cultural da organização, favorecendo sua inserção no contexto institucional."
     ],
     "answer": 3,
-    "explanation": "A socialização integra o recém-admitido ao ambiente físico, social, estratégico e cultural; não se limita à capacitação técnica ou às regras formais.",
-    "concept": "Recrutamento, seleção e integração",
+    "explanation": "Socialização permite ao ingressante conhecer ambiente físico, pessoas, missão, expectativas e cultura, facilitando pertencimento e adaptação ao trabalho. Contraste importante: Capacitação técnica ensina como executar tarefas, mas socialização também transmite valores, expectativas, relações e cultura da instituição.",
+    "concept": "Recrutamento atrai candidatos, seleção identifica os mais adequados e integração socializa os ingressantes. Fontes internas e externas apresentam vantagens e limitações distintas.",
     "examTip": "Integração inclui cultura e vínculos sociais.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -372,7 +426,13 @@ export const REAL_LOTE_02 = [
       "pagina": "17",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Capacitação técnica ensina como executar tarefas, mas socialização também transmite valores, expectativas, relações e cultura da instituição.",
+      "Não atende ao comando. Dominar regras formais é parte da integração, não substitui o aprendizado das relações, valores e práticas culturais, que pode ser apoiado pela organização.",
+      "Não atende ao comando. Alinhar expectativas não significa uniformizar comportamentos em detrimento de vínculos e compreensão do contexto; integração é processo mais amplo.",
+      "Resposta do gabarito. Socialização permite ao ingressante conhecer ambiente físico, pessoas, missão, expectativas e cultura, facilitando pertencimento e adaptação ao trabalho."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-CRA-PR-2026-046",
@@ -389,8 +449,8 @@ export const REAL_LOTE_02 = [
       "I, III e IV apenas."
     ],
     "answer": 0,
-    "explanation": "As quatro assertivas descrevem corretamente etapas de classificação: catalogar registra, simplificar reduz variedade, especificar define características, e padronizar e codificar organizam os itens.",
-    "concept": "Classificação, especificação e codificação de materiais",
+    "explanation": "Todas: catalogação registra itens, simplificação reduz variedades redundantes, especificação descreve características, padronização uniformiza requisitos e codificação identifica itens. Contraste importante: I e II são corretas, mas III também define catalogação e IV define especificação, etapas necessárias à identificação dos materiais.",
+    "concept": "Classificação agrupa materiais segundo atributos e uso; especificação descreve suas características; codificação atribui identificação única para registros e controle.",
     "examTip": "Simplificação reduz variedade; especificação descreve características.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -409,7 +469,13 @@ export const REAL_LOTE_02 = [
       "pagina": "17",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Todas: catalogação registra itens, simplificação reduz variedades redundantes, especificação descreve características, padronização uniformiza requisitos e codificação identifica itens.",
+      "Não atende ao comando. I e II são corretas, mas III também define catalogação e IV define especificação, etapas necessárias à identificação dos materiais.",
+      "Não atende ao comando. II e IV estão corretas, mas I apresenta etapas complementares e III explica catalogação; ambas também verdadeiras.",
+      "Não atende ao comando. I, III e IV são corretas, porém II também: simplificar evita manter itens diferentes que atendem à mesma finalidade."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-CRA-PR-2026-047",
@@ -426,8 +492,8 @@ export const REAL_LOTE_02 = [
       "II, III e IV, apenas."
     ],
     "answer": 2,
-    "explanation": "I, II e IV são corretas: centralização favorece escala e controle; descentralização favorece agilidade e autonomia local. III generaliza indevidamente a conveniência da centralização em unidades dispersas.",
-    "concept": "Compras, recebimento e armazenagem",
+    "explanation": "I identifica economia de escala e controle; II e IV reconhecem agilidade, flexibilidade e autonomia locais. III não é regra geral para unidades dispersas. Contraste importante: III generaliza indevidamente: dispersão geográfica pode favorecer compras locais descentralizadas, mesmo que centralização ofereça padronização.",
+    "concept": "Compras garantem suprimento; recebimento verifica quantidade e conformidade técnica; armazenagem preserva materiais e facilita localização, movimentação e distribuição.",
     "examTip": "Dispersão geográfica exige ponderar escala e resposta local.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -446,7 +512,13 @@ export const REAL_LOTE_02 = [
       "pagina": "17",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. III generaliza indevidamente: dispersão geográfica pode favorecer compras locais descentralizadas, mesmo que centralização ofereça padronização.",
+      "Não atende ao comando. I é correta porque consolidação favorece escala; III não é necessariamente correta diante da distância das unidades. II e IV destacam vantagens reais da descentralização.",
+      "Resposta do gabarito. I identifica economia de escala e controle; II e IV reconhecem agilidade, flexibilidade e autonomia locais. III não é regra geral para unidades dispersas.",
+      "Não atende ao comando. II e IV são verdadeiras, mas III ignora os custos e prazos de atender unidades distantes a partir de um centro; I também é correta."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-CRA-PR-2026-048",
@@ -463,8 +535,8 @@ export const REAL_LOTE_02 = [
       "Duzentos e vinte e cinco unidades."
     ],
     "answer": 2,
-    "explanation": "Ponto de pedido = consumo durante o prazo de reposição + estoque de segurança = 45 × 4 + 30 = 210 unidades.",
-    "concept": "Estoque de segurança, ponto de pedido e giro",
+    "explanation": "O pedido deve ser emitido quando restarem 45 × 4 + 30 = 210 unidades, suficientes para o prazo de entrega e a margem de segurança. Contraste importante: 180 corresponde apenas ao consumo de quatro semanas (45 × 4), sem a reserva de segurança necessária para enfrentar imprevistos.",
+    "concept": "Estoque de segurança protege contra variações; ponto de pedido aciona reposição antes da ruptura; giro mede a renovação do estoque em determinado período.",
     "examTip": "Use a mesma unidade temporal para consumo e prazo.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -483,7 +555,13 @@ export const REAL_LOTE_02 = [
       "pagina": "18",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. 180 corresponde apenas ao consumo de quatro semanas (45 × 4), sem a reserva de segurança necessária para enfrentar imprevistos.",
+      "Não atende ao comando. 195 equivale a somar quinze unidades ao consumo no prazo de reposição; o estoque de segurança informado é de trinta.",
+      "Resposta do gabarito. O pedido deve ser emitido quando restarem 45 × 4 + 30 = 210 unidades, suficientes para o prazo de entrega e a margem de segurança.",
+      "Não atende ao comando. 225 acrescenta 45 unidades ao consumo de 180, usando uma semana extra de demanda em vez das trinta unidades de segurança fornecidas."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-CRA-PR-2026-050",
@@ -500,8 +578,8 @@ export const REAL_LOTE_02 = [
       "Inexistência de canais diversificados de atendimento ao cidadão (presencial, telefônico e digital), limitando o acesso às informações e aos serviços da autarquia."
     ],
     "answer": 2,
-    "explanation": "A informação correta não basta quando a linguagem é excessivamente técnica e a quantidade de informações dificulta a compreensão. A comunicação deve ser adaptada ao usuário.",
-    "concept": "Comunicação e postura profissional",
+    "explanation": "Jargões e excesso de informações sobrecarregam a compreensão. Linguagem simples, apresentação por etapas e confirmação do entendimento evitam retornos desnecessários. Contraste importante: Formalismo estrutural diz respeito a regras e trâmites; o caso informa que a mensagem é correta, mas a linguagem dificulta entendimento.",
+    "concept": "Postura profissional concilia urbanidade, discrição, linguagem compreensível e responsabilidade. Comunicação eficaz requer que o usuário compreenda o conteúdo, não apenas que ele seja transmitido.",
     "examTip": "Verifique a compreensão do cidadão, não apenas a exatidão da mensagem.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -520,7 +598,13 @@ export const REAL_LOTE_02 = [
       "pagina": "18",
       "transcricao": "lote2_cra_pr_questoes.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Formalismo estrutural diz respeito a regras e trâmites; o caso informa que a mensagem é correta, mas a linguagem dificulta entendimento.",
+      "Não atende ao comando. Comunicação não verbal envolve gestos, postura e expressão; não há evidência no enunciado de que seja a falha principal.",
+      "Resposta do gabarito. Jargões e excesso de informações sobrecarregam a compreensão. Linguagem simples, apresentação por etapas e confirmação do entendimento evitam retornos desnecessários.",
+      "Não atende ao comando. Diversidade de canais amplia acesso, mas o problema já ocorre durante o atendimento existente e diz respeito à clareza da mensagem."
+    ]
   },
   {
     "id": "Q-REAL-DA-21-UFPR-2026-026",
@@ -538,8 +622,8 @@ export const REAL_LOTE_02 = [
       "Comissão de sindicância, agentes de licitação e tribunal de contas."
     ],
     "answer": 2,
-    "explanation": "A primeira linha inclui agentes da contratação; a segunda, assessoramento jurídico e controle interno do órgão; a terceira, órgão central de controle interno e tribunal de contas. A alternativa C reúne um componente de cada linha.",
-    "concept": "Contratos administrativos e fiscalização",
+    "explanation": "Agentes de licitação atuam na primeira linha, assessoramento jurídico na segunda e tribunais de contas na terceira, conforme art. 169. Contraste importante: Servidores e jurídico pertencem às linhas de defesa; controle social é mecanismo relevante, mas não integra a enumeração específica das três linhas do art. 169. Referência de estudo: Lei 14.133/2021, art. 169.",
+    "concept": "Contrato administrativo formaliza obrigações e execução da contratação. Gestão e fiscalização acompanham prazos, qualidade, cumprimento das cláusulas e registros de ocorrências.",
     "examTip": "Não confunda controle social com uma das três linhas de defesa.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -559,7 +643,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
     },
-    "referenciaLegal": "Lei 14.133/2021, art. 169"
+    "referenciaLegal": "Lei 14.133/2021, art. 169",
+    "optionComments": [
+      "Não atende ao comando. Servidores e jurídico pertencem às linhas de defesa; controle social é mecanismo relevante, mas não integra a enumeração específica das três linhas do art. 169.",
+      "Não atende ao comando. Controle interno do próprio órgão e empregados públicos são previstos; comissão de sindicância não é componente expressamente enumerado nessa estrutura.",
+      "Resposta do gabarito. Agentes de licitação atuam na primeira linha, assessoramento jurídico na segunda e tribunais de contas na terceira, conforme art. 169.",
+      "Não atende ao comando. Pregoeiros integram agentes de contratação e controle interno próprio atua na segunda linha; comissão de processo administrativo não é expressamente uma linha de defesa.",
+      "Não atende ao comando. Agentes de licitação e tribunal de contas pertencem à primeira e à terceira linhas; comissão de sindicância não é componente expressamente previsto."
+    ]
   },
   {
     "id": "Q-REAL-DA-17-UFPR-2026-028",
@@ -577,8 +668,8 @@ export const REAL_LOTE_02 = [
       "A ajuda de custo será concedida ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo, compreendendo também as passagens."
     ],
     "answer": 3,
-    "explanation": "A ajuda de custo cobre despesas de instalação por mudança de sede e a Administração custeia transporte do servidor e da família, inclusive passagens e bagagem. Diárias se referem a afastamento eventual ou transitório; transporte próprio para serviço externo enseja indenização específica.",
-    "concept": "Direitos, deveres e proibições",
+    "explanation": "Ajuda de custo compensa instalação em nova sede; a Administração custeia também transporte do servidor e família, inclusive passagens, bagagem e bens pessoais. Contraste importante: Afastamento eventual a serviço gera diárias e passagens; adicional por serviço extraordinário remunera trabalho além da jornada normal. Referência de estudo: Lei 8.112/1990, arts. 53–60.",
+    "concept": "O regime funcional define direitos, vantagens, deveres e proibições. Infrações exigem apuração e sanções previstas em lei, respeitadas as garantias processuais aplicáveis.",
     "examTip": "Separe ajuda de custo (mudança de sede), diárias (viagem) e indenização de transporte.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -598,7 +689,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
     },
-    "referenciaLegal": "Lei 8.112/1990, arts. 53–60"
+    "referenciaLegal": "Lei 8.112/1990, arts. 53–60",
+    "optionComments": [
+      "Não atende ao comando. Afastamento eventual a serviço gera diárias e passagens; adicional por serviço extraordinário remunera trabalho além da jornada normal.",
+      "Não atende ao comando. Usar transporte próprio em serviço externo pode gerar indenização de transporte, não diárias automaticamente, que se vinculam a afastamento da sede.",
+      "Não atende ao comando. Deslocamento permanente inerente ao cargo não dá direito a diárias; elas indenizam afastamentos eventuais ou transitórios.",
+      "Resposta do gabarito. Ajuda de custo compensa instalação em nova sede; a Administração custeia também transporte do servidor e família, inclusive passagens, bagagem e bens pessoais.",
+      "Não atende ao comando. A Lei 8.112 veda ajuda de custo ao servidor que se afasta ou reassume cargo em virtude de mandato eletivo (art. 55)."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-UFPR-2026-030",
@@ -616,8 +714,8 @@ export const REAL_LOTE_02 = [
       "Cinco"
     ],
     "answer": 2,
-    "explanation": "O recurso administrativo tramita por no máximo três instâncias administrativas, salvo disposição legal diversa. A pergunta pede a regra geral.",
-    "concept": "Recursos, revisão e prazos",
+    "explanation": "O art. 57 da Lei 9.784/1999 prevê tramitação por no máximo três instâncias administrativas, salvo disposição legal diversa. Contraste importante: Uma instância não corresponde ao limite geral, pois a lei admite tramitação por até três instâncias administrativas. Referência de estudo: Lei 9.784/1999, art. 57.",
+    "concept": "Recursos permitem revisão de decisões por legalidade ou mérito; prazos, instâncias, efeitos e revisão de sanções seguem regras específicas da Lei 9.784/1999.",
     "examTip": "Atenção à ressalva de disposição legal diversa.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -637,7 +735,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
     },
-    "referenciaLegal": "Lei 9.784/1999, art. 57"
+    "referenciaLegal": "Lei 9.784/1999, art. 57",
+    "optionComments": [
+      "Não atende ao comando. Uma instância não corresponde ao limite geral, pois a lei admite tramitação por até três instâncias administrativas.",
+      "Não atende ao comando. Duas instâncias podem existir em um procedimento concreto, mas não são o teto geral estabelecido pela lei.",
+      "Resposta do gabarito. O art. 57 da Lei 9.784/1999 prevê tramitação por no máximo três instâncias administrativas, salvo disposição legal diversa.",
+      "Não atende ao comando. Quatro excede o limite geral de três; somente disposição legal diversa pode alterar esse teto.",
+      "Não atende ao comando. Cinco também supera o limite geral do art. 57; a regra busca limitar a sucessão de recursos administrativos."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-UFPR-2026-032",
@@ -655,8 +760,8 @@ export const REAL_LOTE_02 = [
       "Entre as razões para o surgimento dos estoques estão: a falta de coordenação entre consumo e compras, as incertezas na demanda e no suprimento e a especulação."
     ],
     "answer": 4,
-    "explanation": "Estocar permite compensar desencontros entre consumo e compras, incertezas e oportunidades de aquisição. O estoque de segurança protege contra variações; o ponto de reposição dispara compras antes da ruptura; a revisão periódica não é o modelo do lote econômico.",
-    "concept": "Gestão e controle de estoques",
+    "explanation": "Estoques compensam diferenças temporais entre suprimento e consumo, variações de demanda, atrasos e, em certos contextos, expectativas de preço. Contraste importante: Gestão de estoques reduz excessos, mas não elimina necessidade de manter itens para consumo, reposição e incertezas de fornecimento.",
+    "concept": "Gestão de estoques equilibra disponibilidade e custos, considerando demanda, reposição, armazenagem e perdas. Registros de entradas e saídas devem refletir saldos reais.",
     "examTip": "Estoque zero não é uma consequência automática de uma boa gestão.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -675,7 +780,14 @@ export const REAL_LOTE_02 = [
       "pagina": "8",
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Gestão de estoques reduz excessos, mas não elimina necessidade de manter itens para consumo, reposição e incertezas de fornecimento.",
+      "Não atende ao comando. Ponto de reposição aciona compra antes da ruptura, levando em conta consumo no prazo de entrega e estoque de segurança.",
+      "Não atende ao comando. Licitação não elimina incerteza de demanda ou atrasos na entrega; estoque de segurança continua útil quando dimensionado adequadamente.",
+      "Não atende ao comando. Revisar nível em intervalos fixos e comprar quantidade variável é revisão periódica; lote econômico dimensiona quantidade que equilibra custos de pedido e manutenção.",
+      "Resposta do gabarito. Estoques compensam diferenças temporais entre suprimento e consumo, variações de demanda, atrasos e, em certos contextos, expectativas de preço."
+    ]
   },
   {
     "id": "Q-REAL-AP-14-UFPR-2026-034",
@@ -693,8 +805,8 @@ export const REAL_LOTE_02 = [
       "Formalidade, carisma e profissionalismo."
     ],
     "answer": 1,
-    "explanation": "No tipo ideal weberiano, regras formalizadas, relações impessoais e pessoal profissionalizado substituem tradição e carisma como fundamento da organização. As disfunções não definem o modelo ideal.",
-    "concept": "Modelo burocrático",
+    "explanation": "Formalidade significa regras escritas; impessoalidade separa cargo e pessoa; profissionalismo exige qualificação e carreira segundo critérios racionais. Contraste importante: Eficiência é objetivo da burocracia ideal, mas tradição fundamenta dominação tradicional, não o tipo racional-legal de Weber.",
+    "concept": "O modelo burocrático racional-legal busca profissionalização, impessoalidade, formalização, hierarquia e controle de procedimentos para combater práticas patrimonialistas.",
     "examTip": "Diferencie burocracia ideal de suas disfunções.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -713,7 +825,14 @@ export const REAL_LOTE_02 = [
       "pagina": "9",
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Eficiência é objetivo da burocracia ideal, mas tradição fundamenta dominação tradicional, não o tipo racional-legal de Weber.",
+      "Resposta do gabarito. Formalidade significa regras escritas; impessoalidade separa cargo e pessoa; profissionalismo exige qualificação e carreira segundo critérios racionais.",
+      "Não atende ao comando. Profissionalismo é típico da burocracia, porém carisma fundamenta autoridade pessoal, e autonomia não substitui regras formais.",
+      "Não atende ao comando. Hierarquia integra burocracia, mas informalidade contraria a formalização de regras e competências que caracteriza o modelo ideal.",
+      "Não atende ao comando. Formalidade e profissionalismo são típicos; carisma não é fundamento da autoridade burocrática, que decorre de normas impessoais."
+    ]
   },
   {
     "id": "Q-REAL-DA-17-UFPR-2026-035",
@@ -731,8 +850,8 @@ export const REAL_LOTE_02 = [
       "Particulares em colaboração com o Poder Público são pessoas físicas que prestam serviços ao Estado com vínculo empregatício, ainda que temporário."
     ],
     "answer": 2,
-    "explanation": "A categoria dos militares abrange integrantes das Forças Armadas e militares estaduais. Ministros e secretários também podem ser agentes políticos; particulares em colaboração não se definem por vínculo de emprego com o Estado.",
-    "concept": "Conceito e classificação de agentes públicos",
+    "explanation": "Militares constituem categoria própria, abrangendo integrantes das Forças Armadas e policiais e bombeiros militares estaduais. Contraste importante: Agentes políticos incluem titulares de funções de governo como ministros e secretários nomeados, não somente detentores de mandato eletivo. Referência de estudo: Constituição Federal, arts. 42 e 142.",
+    "concept": "Agente público é quem exerce função estatal, ainda que temporariamente ou sem remuneração, abrangendo diferentes categorias conforme vínculo e natureza das atribuições.",
     "examTip": "Agente público é gênero; servidor público é uma espécie.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -752,7 +871,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
     },
-    "referenciaLegal": "Constituição Federal, arts. 42 e 142"
+    "referenciaLegal": "Constituição Federal, arts. 42 e 142",
+    "optionComments": [
+      "Não atende ao comando. Agentes políticos incluem titulares de funções de governo como ministros e secretários nomeados, não somente detentores de mandato eletivo.",
+      "Não atende ao comando. A descrição ampla corresponde a agentes públicos em geral; servidores públicos, em sentido doutrinário, têm vínculo profissional com a Administração.",
+      "Resposta do gabarito. Militares constituem categoria própria, abrangendo integrantes das Forças Armadas e policiais e bombeiros militares estaduais.",
+      "Não atende ao comando. Reforma é situação de inatividade militar regida por lei e pode decorrer de hipóteses compulsórias; não depende exclusivamente de vontade própria.",
+      "Não atende ao comando. Particulares em colaboração prestam função pública sem vínculo empregatício típico com o Estado, como jurados e mesários."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-UFPR-2026-036",
@@ -770,8 +896,8 @@ export const REAL_LOTE_02 = [
       "O processo administrativo deve sempre se iniciar a pedido do interessado."
     ],
     "answer": 3,
-    "explanation": "O interesse direto ou indireto na matéria configura impedimento do servidor ou autoridade. A lei veda promoção pessoal, admite requerimento conjunto nas condições legais e permite instauração de ofício.",
-    "concept": "Impedimento e suspeição",
+    "explanation": "Interesse direto ou indireto na matéria configura impedimento objetivo (art. 18, I), exigindo comunicação e abstenção. Contraste importante: O art. 2º veda promoção pessoal de agentes e autoridades, exigindo objetividade no atendimento do interesse público. Referência de estudo: Lei 9.784/1999, arts. 2º, 5º, 8º, 18 e 20.",
+    "concept": "Impedimento decorre de circunstâncias objetivas que comprometem imparcialidade; suspeição relaciona-se, entre outras hipóteses, a amizade íntima ou inimizade notória.",
     "examTip": "Interesse na matéria é impedimento; amizade íntima ou inimizade notória é suspeição.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -791,7 +917,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
     },
-    "referenciaLegal": "Lei 9.784/1999, arts. 2º, 5º, 8º, 18 e 20"
+    "referenciaLegal": "Lei 9.784/1999, arts. 2º, 5º, 8º, 18 e 20",
+    "optionComments": [
+      "Não atende ao comando. O art. 2º veda promoção pessoal de agentes e autoridades, exigindo objetividade no atendimento do interesse público.",
+      "Não atende ao comando. O art. 3º, II, assegura ciência, vista, cópias e conhecimento das decisões; a ressalva de sigilo tem disciplina legal própria, não se reduz à formulação constitucional apresentada. O gabarito documental privilegia a literalidade do art. 18.",
+      "Não atende ao comando. Pedidos de vários interessados com conteúdo e fundamentos idênticos podem ser formulados em um único requerimento, salvo preceito legal contrário (art. 8º).",
+      "Resposta do gabarito. Interesse direto ou indireto na matéria configura impedimento objetivo (art. 18, I), exigindo comunicação e abstenção.",
+      "Não atende ao comando. Processo administrativo pode iniciar-se de ofício ou a pedido do interessado (art. 5º); não depende sempre de iniciativa particular."
+    ]
   },
   {
     "id": "Q-REAL-DA-16-UFPR-2026-037",
@@ -809,8 +942,8 @@ export const REAL_LOTE_02 = [
       "Petrobras, Embrapa e Sanepar são exemplos de sociedades de economia mista."
     ],
     "answer": 2,
-    "explanation": "Fundações públicas têm finalidade não lucrativa e patrimônio próprio. A administração indireta se vincula à direta, sem subordinação hierárquica; autarquias têm patrimônio próprio, e empresa pública tem capital integralmente público.",
-    "concept": "Autarquias e fundações públicas",
+    "explanation": "Fundação pública possui finalidade não lucrativa, autonomia administrativa e patrimônio próprio destinado às atividades institucionais. Contraste importante: Entidades indiretas possuem personalidade própria e vínculo de supervisão finalística com a Administração direta, não subordinação hierárquica. Referência de estudo: Decreto-Lei 200/1967, art. 5º.",
+    "concept": "Autarquia é entidade de direito público criada por lei específica; fundações públicas têm patrimônio destinado a finalidade pública não lucrativa, sob regime jurídico próprio.",
     "examTip": "Não confunda vinculação com subordinação; a Embrapa é empresa pública.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -830,7 +963,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
     },
-    "referenciaLegal": "Decreto-Lei 200/1967, art. 5º"
+    "referenciaLegal": "Decreto-Lei 200/1967, art. 5º",
+    "optionComments": [
+      "Não atende ao comando. Entidades indiretas possuem personalidade própria e vínculo de supervisão finalística com a Administração direta, não subordinação hierárquica.",
+      "Não atende ao comando. Autarquia tem patrimônio próprio, personalidade de direito público e receitas próprias; não se confunde seu patrimônio com o do ente criador.",
+      "Resposta do gabarito. Fundação pública possui finalidade não lucrativa, autonomia administrativa e patrimônio próprio destinado às atividades institucionais.",
+      "Não atende ao comando. Empresa pública tem capital integralmente público, embora possa haver participação de diferentes entes públicos; maioria estatal caracteriza sociedade de economia mista.",
+      "Não atende ao comando. Petrobras e Sanepar são sociedades de economia mista, mas Embrapa é empresa pública, com capital integralmente público."
+    ]
   },
   {
     "id": "Q-REAL-ADM-01-UFPR-2026-038",
@@ -848,8 +988,8 @@ export const REAL_LOTE_02 = [
       "A missão do controle é fazer o corpo social funcionar e é responsabilidade dividida entre os diversos chefes da empresa."
     ],
     "answer": 3,
-    "explanation": "Coordenação harmoniza atividades e recursos para que operações distintas se realizem em conjunto. Previsão não se resume a estimar vendas; controle verifica a execução, enquanto comando mobiliza as pessoas.",
-    "concept": "Funções administrativas (PODC)",
+    "explanation": "Coordenação harmoniza e sincroniza operações, recursos e esforços para que atividades diferentes ocorram em conjunto sem incompatibilidades. Contraste importante: Previsão em Fayol envolve examinar o futuro e elaborar programa de ação; não se limita a estimativas matemáticas de vendas.",
+    "concept": "Planejar define objetivos e meios; organizar distribui recursos e tarefas; dirigir orienta pessoas; controlar compara resultados com padrões e corrige desvios.",
     "examTip": "Na formulação clássica de Fayol, coordenação integra os esforços.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -868,7 +1008,14 @@ export const REAL_LOTE_02 = [
       "pagina": "10",
       "transcricao": "lote2_ufpr_questoes.txt",
       "situacao": "SITUAÇÃO NÃO COMPROVADA"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Previsão em Fayol envolve examinar o futuro e elaborar programa de ação; não se limita a estimativas matemáticas de vendas.",
+      "Não atende ao comando. Organização constitui o corpo material e social da empresa, abrangendo recursos materiais e humanos, não somente dimensões técnica e financeira.",
+      "Não atende ao comando. Maior porte e complexidade normalmente ampliam divisão do trabalho e especialização, em vez de exigir menos especialização.",
+      "Resposta do gabarito. Coordenação harmoniza e sincroniza operações, recursos e esforços para que atividades diferentes ocorram em conjunto sem incompatibilidades.",
+      "Não atende ao comando. Fazer o corpo social funcionar corresponde ao comando; controle verifica se a execução segue regras e planos, corrigindo desvios."
+    ]
   },
   {
     "id": "Q-REAL-DA-21-IFPI-2026-023",
@@ -886,8 +1033,8 @@ export const REAL_LOTE_02 = [
       "A Nova Lei de Licitações revogou o dever de observância do desenvolvimento sustentável, que era previsto apenas na antiga Lei nº 8.666/1993."
     ],
     "answer": 1,
-    "explanation": "O desenvolvimento nacional sustentável é princípio e objetivo da contratação pública. Critérios ambientais podem integrar o planejamento e a especificação de bens, serviços e obras, sem se limitar a obras ou depender da anuência voluntária do licitante.",
-    "concept": "Fundamentos e princípios da Lei 14.133/2021",
+    "explanation": "Sustentabilidade integra o planejamento e a contratação de bens, serviços e obras, com critérios pertinentes e objetivos adequados ao interesse público. Contraste importante: Desenvolvimento nacional sustentável é princípio e objetivo expressos; menor preço isolado não autoriza ignorá-lo. Referência de estudo: Lei 14.133/2021, arts. 5º e 11.",
+    "concept": "A Lei 14.133/2021 estabelece princípios e objetivos das contratações, como planejamento, isonomia, competição, julgamento objetivo, vantajosidade e desenvolvimento nacional sustentável.",
     "examTip": "Menor preço não elimina a exigência de sustentabilidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -907,7 +1054,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
     },
-    "referenciaLegal": "Lei 14.133/2021, arts. 5º e 11"
+    "referenciaLegal": "Lei 14.133/2021, arts. 5º e 11",
+    "optionComments": [
+      "Não atende ao comando. Desenvolvimento nacional sustentável é princípio e objetivo expressos; menor preço isolado não autoriza ignorá-lo.",
+      "Resposta do gabarito. Sustentabilidade integra o planejamento e a contratação de bens, serviços e obras, com critérios pertinentes e objetivos adequados ao interesse público.",
+      "Não atende ao comando. Compras de materiais, prestação de serviços e obras podem incorporar critérios socioambientais; o alcance não é limitado à engenharia.",
+      "Não atende ao comando. O edital pode prever requisitos sustentáveis justificados e não discriminatórios; sua aplicação não depende de adesão voluntária do licitante.",
+      "Não atende ao comando. A Lei 14.133 mantém expressamente desenvolvimento nacional sustentável nos arts. 5º e 11, não revoga esse dever."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-IFPI-2026-026",
@@ -925,8 +1079,8 @@ export const REAL_LOTE_02 = [
       "A resposta foi válida, desde que a negativa seja comunicada no prazo de 20 dias, ainda que sem justificativa, pois a LAI não exige fundamentação do indeferimento."
     ],
     "answer": 0,
-    "explanation": "O acesso deve ser imediato quando possível; se não, o prazo é de até 20 dias, prorrogável por 10 com justificativa e ciência. Negativa genérica de acesso a contrato não basta; deve haver motivação e informação sobre recurso, preservado eventual sigilo legal de partes específicas.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "A LAI exige resposta em vinte dias prorrogáveis por dez justificadamente. Contrato público tem publicidade como regra; negativa exige fundamento específico e informação sobre recurso. Contraste importante: Além do prazo, a negativa genérica e ausência de informação recursal são irregulares; sigilo legal deve ser demonstrado e não elimina direito de recorrer. Referência de estudo: Lei 12.527/2011, arts. 7º, 11 e 15.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Prazo 20 + 10; sigilo é exceção fundamentada.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -946,7 +1100,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
     },
-    "referenciaLegal": "Lei 12.527/2011, arts. 7º, 11 e 15"
+    "referenciaLegal": "Lei 12.527/2011, arts. 7º, 11 e 15",
+    "optionComments": [
+      "Resposta do gabarito. A LAI exige resposta em vinte dias prorrogáveis por dez justificadamente. Contrato público tem publicidade como regra; negativa exige fundamento específico e informação sobre recurso.",
+      "Não atende ao comando. Além do prazo, a negativa genérica e ausência de informação recursal são irregulares; sigilo legal deve ser demonstrado e não elimina direito de recorrer.",
+      "Não atende ao comando. A LAI fixa prazo e procedimento de resposta; dados pessoais ou segredo comercial podem justificar proteção específica, não negativa genérica automática.",
+      "Não atende ao comando. O art. 22 preserva hipóteses legais de sigilo, mas não transforma todo contrato administrativo em informação sigilosa; acesso parcial deve ser considerado.",
+      "Não atende ao comando. Mesmo dentro do prazo, negativa precisa de razões de fato e de direito e informação sobre possibilidade, prazo e autoridade do recurso."
+    ]
   },
   {
     "id": "Q-REAL-ADM-01-IFPI-2026-029",
@@ -964,8 +1125,8 @@ export const REAL_LOTE_02 = [
       "Teoria da Burocracia e Teoria da Contingência."
     ],
     "answer": 2,
-    "explanation": "Taylor desenvolveu a administração científica, centrada na racionalização das tarefas. Fayol formulou a teoria clássica, centrada na organização e nas funções administrativas.",
-    "concept": "Funções administrativas (PODC)",
+    "explanation": "Administração Científica (Taylor) racionaliza métodos e tarefas operárias; Teoria Clássica (Fayol) examina estrutura e funções administrativas da organização. Contraste importante: Teoria Neoclássica retoma princípios clássicos com enfoque prático; administração por objetivos enfatiza metas acordadas e avaliação, não as duas correntes iniciais.",
+    "concept": "Planejar define objetivos e meios; organizar distribui recursos e tarefas; dirigir orienta pessoas; controlar compara resultados com padrões e corrige desvios.",
     "examTip": "Taylor: tarefa; Fayol: estrutura e funções.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -984,7 +1145,14 @@ export const REAL_LOTE_02 = [
       "pagina": "14",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Teoria Neoclássica retoma princípios clássicos com enfoque prático; administração por objetivos enfatiza metas acordadas e avaliação, não as duas correntes iniciais.",
+      "Não atende ao comando. Relações Humanas enfatiza grupos e fatores sociais; Estruturalismo amplia análise de estruturas e relações organizacionais, não a racionalização inicial de Taylor e Fayol.",
+      "Resposta do gabarito. Administração Científica (Taylor) racionaliza métodos e tarefas operárias; Teoria Clássica (Fayol) examina estrutura e funções administrativas da organização.",
+      "Não atende ao comando. Comportamental estuda decisões e motivação; Sistemas analisa interdependências e ambiente, enfoques distintos dos pioneiros citados.",
+      "Não atende ao comando. Burocracia weberiana enfatiza autoridade racional-legal; Contingência relaciona estrutura à situação, sem modelo único; não são as correntes descritas."
+    ]
   },
   {
     "id": "Q-REAL-ADM-03-IFPI-2026-030",
@@ -1002,8 +1170,8 @@ export const REAL_LOTE_02 = [
       "I, II, III e IV devem ser classificados exclusivamente como fraquezas, por representarem riscos ao desempenho da organização."
     ],
     "answer": 3,
-    "explanation": "I é fraqueza interna; II, ameaça externa; III, força interna; IV, oportunidade externa. A alternativa D identifica corretamente os dois últimos elementos.",
-    "concept": "Análise SWOT",
+    "explanation": "Sistema de estoque excelente é capacidade interna favorável (força); redução de impostos decorre do ambiente externo e favorece a empresa (oportunidade). Contraste importante: Baixa qualificação é fraqueza interna, mas concorrente internacional é ameaça externa, não oportunidade; os fatores têm origens distintas.",
+    "concept": "SWOT classifica condições internas favoráveis como forças, internas desfavoráveis como fraquezas, externas favoráveis como oportunidades e externas desfavoráveis como ameaças.",
     "examTip": "Primeiro classifique o fator como interno ou externo, depois como favorável ou desfavorável.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1022,7 +1190,14 @@ export const REAL_LOTE_02 = [
       "pagina": "14",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Baixa qualificação é fraqueza interna, mas concorrente internacional é ameaça externa, não oportunidade; os fatores têm origens distintas.",
+      "Não atende ao comando. Concorrente novo é ameaça externa; sistema de estoque de referência é força interna, não ameaça.",
+      "Não atende ao comando. Baixa qualificação é fraqueza interna; redução tributária é oportunidade externa, não força.",
+      "Resposta do gabarito. Sistema de estoque excelente é capacidade interna favorável (força); redução de impostos decorre do ambiente externo e favorece a empresa (oportunidade).",
+      "Não atende ao comando. SWOT distingue forças e fraquezas internas de oportunidades e ameaças externas; os quatro exemplos pertencem a categorias diferentes."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-IFPI-2026-031",
@@ -1040,8 +1215,8 @@ export const REAL_LOTE_02 = [
       "O aumento proposital do conflito, por si só, não assegura maior criatividade, visto que a contribuição do conflito de tarefa depende de condições específicas, tais como intensidade e contexto."
     ],
     "answer": 4,
-    "explanation": "A visão interacionista admite que conflitos funcionais podem contribuir para o desempenho. O efeito depende do tipo, intensidade e contexto: estimular conflito indiscriminadamente não garante criatividade.",
-    "concept": "Conflitos e negociação",
+    "explanation": "O efeito depende da natureza do conflito, intensidade, segurança psicológica e contexto; divergência construtiva sobre ideias pode ajudar sem criar hostilidade. Contraste importante: Conflito de tarefa pode gerar novas ideias em intensidade e contexto adequados; intensidade excessiva pode prejudicar cooperação e desempenho.",
+    "concept": "Conflito pode decorrer de tarefas, processos ou relações pessoais. Negociação busca conciliar interesses; divergências construtivas podem melhorar decisões, mas hostilidade prejudica cooperação.",
     "examTip": "Conflito de tarefa moderado não equivale a conflito de relacionamento.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1060,7 +1235,14 @@ export const REAL_LOTE_02 = [
       "pagina": "15",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Conflito de tarefa pode gerar novas ideias em intensidade e contexto adequados; intensidade excessiva pode prejudicar cooperação e desempenho.",
+      "Não atende ao comando. Conflito de relacionamento envolve tensões pessoais e costuma ser disfuncional; não se deve estimulá-lo como técnica de criatividade.",
+      "Não atende ao comando. A visão interacionista reconhece que algum conflito funcional pode evitar acomodação e promover inovação, não defende eliminação de toda divergência.",
+      "Não atende ao comando. Conflito de processo envolve como o trabalho será feito e responsabilidades; não é necessariamente mais criativo nem deve substituir conflito de tarefa.",
+      "Resposta do gabarito. O efeito depende da natureza do conflito, intensidade, segurança psicológica e contexto; divergência construtiva sobre ideias pode ajudar sem criar hostilidade."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-IFPI-2026-032",
@@ -1078,8 +1260,8 @@ export const REAL_LOTE_02 = [
       "A empresa deve evitar recrutamento interno para vagas gerenciais, pois promoções não auxiliam no desenvolvimento profissional dos empregados."
     ],
     "answer": 0,
-    "explanation": "O recrutamento externo permite buscar competências inexistentes no quadro. O interno aproveita o conhecimento e o potencial de empregados atuais, favorecendo promoção na área consolidada.",
-    "concept": "Recrutamento, seleção e integração",
+    "explanation": "A área nova exige competências ausentes e justifica buscar profissionais externos; a vaga consolidada pode aproveitar experiência e potencial interno. Contraste importante: Recrutamento externo nas duas vagas ignora a existência de candidatos internos aptos à promoção e seu desenvolvimento de carreira.",
+    "concept": "Recrutamento atrai candidatos, seleção identifica os mais adequados e integração socializa os ingressantes. Fontes internas e externas apresentam vantagens e limitações distintas.",
     "examTip": "Escolha a fonte de recrutamento de acordo com a competência necessária e sua disponibilidade interna.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1098,7 +1280,14 @@ export const REAL_LOTE_02 = [
       "pagina": "15",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. A área nova exige competências ausentes e justifica buscar profissionais externos; a vaga consolidada pode aproveitar experiência e potencial interno.",
+      "Não atende ao comando. Recrutamento externo nas duas vagas ignora a existência de candidatos internos aptos à promoção e seu desenvolvimento de carreira.",
+      "Não atende ao comando. Priorizar internos nas duas situações não resolve a falta de competências identificada para o novo negócio, sem prévio desenvolvimento dessas competências.",
+      "Não atende ao comando. A opção inverte as estratégias mais compatíveis: a área nova precisa de conhecimentos externos e a consolidada dispõe de talentos internos.",
+      "Não atende ao comando. Promoção e mobilidade interna podem desenvolver carreira, reconhecer desempenho e preservar conhecimento institucional, inclusive para cargos gerenciais."
+    ]
   },
   {
     "id": "Q-REAL-DA-21-IFPI-2026-033",
@@ -1116,8 +1305,8 @@ export const REAL_LOTE_02 = [
       "Continuidade absoluta do serviço público."
     ],
     "answer": 2,
-    "explanation": "Julgamento objetivo está expressamente no rol de princípios do art. 5º. As demais expressões não integram esse rol com a redação apresentada.",
-    "concept": "Fundamentos e princípios da Lei 14.133/2021",
+    "explanation": "Julgamento objetivo exige aplicar critérios prévios do edital de modo impessoal, evitando preferências subjetivas; está expressamente no art. 5º. Contraste importante: Hierarquia funcional organiza autoridade e subordinação, mas não consta com essa expressão no rol do art. 5º. Referência de estudo: Lei 14.133/2021, art. 5º.",
+    "concept": "A Lei 14.133/2021 estabelece princípios e objetivos das contratações, como planejamento, isonomia, competição, julgamento objetivo, vantajosidade e desenvolvimento nacional sustentável.",
     "examTip": "Julgamento objetivo exige critérios previamente estabelecidos, não preferências pessoais.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1137,7 +1326,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
     },
-    "referenciaLegal": "Lei 14.133/2021, art. 5º"
+    "referenciaLegal": "Lei 14.133/2021, art. 5º",
+    "optionComments": [
+      "Não atende ao comando. Hierarquia funcional organiza autoridade e subordinação, mas não consta com essa expressão no rol do art. 5º.",
+      "Não atende ao comando. Subsidiariedade trata da distribuição da atuação entre instâncias ou Estado e sociedade; não é princípio expresso com essa denominação no art. 5º.",
+      "Resposta do gabarito. Julgamento objetivo exige aplicar critérios prévios do edital de modo impessoal, evitando preferências subjetivas; está expressamente no art. 5º.",
+      "Não atende ao comando. Autotutela permite à Administração controlar seus atos, mas autotutela plena não é princípio expressamente enumerado no art. 5º.",
+      "Não atende ao comando. Continuidade de serviço é princípio relevante do regime de serviços públicos, mas não aparece como continuidade absoluta no art. 5º."
+    ]
   },
   {
     "id": "Q-REAL-DA-21-IFPI-2026-034",
@@ -1155,8 +1351,8 @@ export const REAL_LOTE_02 = [
       "A declaração de inidoneidade, por ter eficácia nacional, somente pode ser aplicada por autoridade do Poder Executivo federal, independentemente do ente que conduziu o processo."
     ],
     "answer": 2,
-    "explanation": "Na autarquia ou fundação, declarar inidoneidade é competência exclusiva da autoridade máxima da entidade. A vinculação ministerial não desloca automaticamente essa competência ao ministro.",
-    "concept": "Alterações, sanções e responsabilidades",
+    "explanation": "Nos termos do art. 156, § 6º, I, inidoneidade aplicada por autarquia ou fundação compete exclusivamente à autoridade máxima da entidade, precedida de análise jurídica. Contraste importante: Impedimento e declaração de inidoneidade são sanções distintas; o pregoeiro não possui, por ter conduzido o certame, competência automática para declarar inidoneidade. Referência de estudo: Lei 14.133/2021, art. 156, § 6º, I.",
+    "concept": "Alterações contratuais e sanções dependem de hipóteses, competência, limites e procedimentos legais; responsabilização exige individualizar a infração e assegurar defesa quando cabível.",
     "examTip": "Identifique se a sanção é aplicada por órgão ou por autarquia/fundação.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1176,7 +1372,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
     },
-    "referenciaLegal": "Lei 14.133/2021, art. 156, § 6º, I"
+    "referenciaLegal": "Lei 14.133/2021, art. 156, § 6º, I",
+    "optionComments": [
+      "Não atende ao comando. Impedimento e declaração de inidoneidade são sanções distintas; o pregoeiro não possui, por ter conduzido o certame, competência automática para declarar inidoneidade.",
+      "Não atende ao comando. A competência ministerial é prevista para aplicação na Administração direta do Executivo; autarquia possui autoridade máxima própria para essa finalidade.",
+      "Resposta do gabarito. Nos termos do art. 156, § 6º, I, inidoneidade aplicada por autarquia ou fundação compete exclusivamente à autoridade máxima da entidade, precedida de análise jurídica.",
+      "Não atende ao comando. Competência exclusiva não pode ser delegada indistintamente a ocupantes de função de confiança.",
+      "Não atende ao comando. A inidoneidade produz efeitos amplos, mas pode ser aplicada por autoridades competentes de outros entes e Poderes conforme o art. 156, § 6º."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-IFPI-2026-038",
@@ -1194,8 +1397,8 @@ export const REAL_LOTE_02 = [
       "Delegação da análise de todos os pedidos de acesso exclusivamente ao Poder Judiciário."
     ],
     "answer": 0,
-    "explanation": "A LAI inclui o fomento à cultura de transparência entre suas diretrizes. Não exige demonstração de interesse jurídico do solicitante, nem presume sigilo absoluto.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "O art. 3º, IV, prevê fomentar a cultura de transparência, incentivando divulgação e acesso como práticas permanentes da Administração. Contraste importante: Documentos públicos não possuem presunção absoluta de sigilo: publicidade é regra e restrição precisa de fundamento legal. Referência de estudo: Lei 12.527/2011, art. 3º.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Publicidade é regra; transparência ativa dispensa requerimento.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1215,7 +1418,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
     },
-    "referenciaLegal": "Lei 12.527/2011, art. 3º"
+    "referenciaLegal": "Lei 12.527/2011, art. 3º",
+    "optionComments": [
+      "Resposta do gabarito. O art. 3º, IV, prevê fomentar a cultura de transparência, incentivando divulgação e acesso como práticas permanentes da Administração.",
+      "Não atende ao comando. Documentos públicos não possuem presunção absoluta de sigilo: publicidade é regra e restrição precisa de fundamento legal.",
+      "Não atende ao comando. O art. 10, § 3º, veda exigir os motivos da solicitação de informação; não se exige interesse jurídico específico.",
+      "Não atende ao comando. O direito de acesso não se limita a documentos dos últimos cinco anos; prazos de classificação e retenção documental têm regras próprias.",
+      "Não atende ao comando. Pedidos são analisados pelos órgãos e entidades responsáveis, com vias administrativas de recurso; acesso judicial não é etapa inicial exclusiva."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-IFPI-2026-040",
@@ -1233,8 +1443,8 @@ export const REAL_LOTE_02 = [
       "A medida é regular, desde que o órgão comunique previamente aos usuários, com trinta dias de antecedência, a extinção do atendimento presencial."
     ],
     "answer": 1,
-    "explanation": "A digitalização deve ocorrer sem prejuízo do direito do cidadão ao atendimento presencial. Extinguir todo atendimento presencial de forma indiscriminada contraria a regra legal.",
-    "concept": "Atendimento presencial, telefônico e digital",
+    "explanation": "O caput do art. 14 estabelece prestação digital sem prejuízo do direito ao atendimento presencial, protegendo usuários com diferentes condições de acesso. Contraste importante: A Lei de Governo Digital incentiva serviços digitais, mas preserva direito ao atendimento presencial; não determina substituição integral. Referência de estudo: Lei 14.129/2021, art. 14.",
+    "concept": "Os canais presencial, telefônico e digital têm recursos distintos; a comunicação deve adaptar linguagem, escuta e orientação ao canal sem perder qualidade e acessibilidade.",
     "examTip": "Governo digital não significa atendimento exclusivamente digital.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1254,7 +1464,14 @@ export const REAL_LOTE_02 = [
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
     },
-    "referenciaLegal": "Lei 14.129/2021, art. 14"
+    "referenciaLegal": "Lei 14.129/2021, art. 14",
+    "optionComments": [
+      "Não atende ao comando. A Lei de Governo Digital incentiva serviços digitais, mas preserva direito ao atendimento presencial; não determina substituição integral.",
+      "Resposta do gabarito. O caput do art. 14 estabelece prestação digital sem prejuízo do direito ao atendimento presencial, protegendo usuários com diferentes condições de acesso.",
+      "Não atende ao comando. Discricionariedade administrativa é limitada pela lei; o órgão não pode extinguir atendimento presencial de forma indiscriminada.",
+      "Não atende ao comando. Autosserviço digital é diretriz, não exigência absoluta sem exceções que justifique a eliminação do atendimento presencial.",
+      "Não atende ao comando. Aviso prévio não elimina o direito legal ao atendimento presencial; não há autorização geral mediante comunicado de trinta dias."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-IFPI-2026-043",
@@ -1272,8 +1489,8 @@ export const REAL_LOTE_02 = [
       "As duas situações caracterizam o modelo de classificação, uma vez que ambas buscam aproveitar o candidato em diferentes oportunidades."
     ],
     "answer": 1,
-    "explanation": "O modelo de classificação permite considerar um candidato para várias vagas. O de agregação de valor enfatiza as competências que o candidato pode adicionar à organização.",
-    "concept": "Recrutamento, seleção e integração",
+    "explanation": "Classificação permite avaliar candidato não aprovado em uma vaga para outras compatíveis; agregação de valor busca competências que acrescentem capacidade à organização. Contraste importante: Seleção compara candidatos para uma vaga; colocação pressupõe um candidato e uma vaga. Nenhum descreve aproveitamento em várias vagas ou competências agregadas.",
+    "concept": "Recrutamento atrai candidatos, seleção identifica os mais adequados e integração socializa os ingressantes. Fontes internas e externas apresentam vantagens e limitações distintas.",
     "examTip": "Classificação: múltiplas vagas; agregação de valor: competências.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1292,7 +1509,14 @@ export const REAL_LOTE_02 = [
       "pagina": "19",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Seleção compara candidatos para uma vaga; colocação pressupõe um candidato e uma vaga. Nenhum descreve aproveitamento em várias vagas ou competências agregadas.",
+      "Resposta do gabarito. Classificação permite avaliar candidato não aprovado em uma vaga para outras compatíveis; agregação de valor busca competências que acrescentem capacidade à organização.",
+      "Não atende ao comando. A primeira situação é classificação porque considera diversas vagas, enquanto a segunda prioriza valor das competências, invertendo a associação proposta.",
+      "Não atende ao comando. Seleção simples decide aprovação ou rejeição para vaga determinada; o aproveitamento em outras vagas e o enfoque de competências representam modelos distintos.",
+      "Não atende ao comando. Classificação aproveita candidatos em diferentes cargos; a segunda situação vai além da alocação em vagas e considera contribuição às competências organizacionais."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-IFPI-2026-045",
@@ -1310,8 +1534,8 @@ export const REAL_LOTE_02 = [
       "4 - 1 - 3 - 2"
     ],
     "answer": 4,
-    "explanation": "Transparência e segurança para expressar ideias correspondem à abertura à comunicação (4); direção comum, ao alinhamento (1); autonomia, à liderança dinâmica (3); habilidades complementares, à diversidade de competências (2).",
-    "concept": "Trabalho em equipe e colaboração",
+    "explanation": "4 é comunicação aberta e segura; 1, objetivos compartilhados; 3, liderança que delega e responsabiliza; 2, complementaridade de habilidades e experiências. Contraste importante: Abertura (4) e diversidade (2) estão bem posicionadas; direção comum corresponde a alinhamento (1), e autonomia a liderança dinâmica (3), não o inverso.",
+    "concept": "Equipe combina competências complementares e responsabilidade por objetivos comuns. Cooperação, confiança e coordenação favorecem sinergia e desempenho coletivo.",
     "examTip": "Associe primeiro os conceitos mais inequívocos; sequência 4–1–3–2.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1330,7 +1554,14 @@ export const REAL_LOTE_02 = [
       "pagina": "19",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Abertura (4) e diversidade (2) estão bem posicionadas; direção comum corresponde a alinhamento (1), e autonomia a liderança dinâmica (3), não o inverso.",
+      "Não atende ao comando. Segurança para falar corresponde à abertura (4), não à diversidade (2); conjunto de habilidades corresponde à diversidade, não à abertura.",
+      "Não atende ao comando. A liderança dinâmica (3) promove autonomia, não a descrição inicial de abertura; alinhamento (1) corresponde à direção comum, não a habilidades variadas.",
+      "Não atende ao comando. Alinhamento (1) é direção comum e diversidade (2) é equilíbrio de experiências; abertura (4) e liderança (3) estão igualmente trocadas nas posições finais.",
+      "Resposta do gabarito. 4 é comunicação aberta e segura; 1, objetivos compartilhados; 3, liderança que delega e responsabiliza; 2, complementaridade de habilidades e experiências."
+    ]
   },
   {
     "id": "Q-REAL-ADM-11-IFPI-2026-047",
@@ -1348,8 +1579,8 @@ export const REAL_LOTE_02 = [
       "Processos latentes."
     ],
     "answer": 3,
-    "explanation": "Processos administrativos fornecem suporte aos demais processos da organização, como compras, pessoal e atividades administrativas. Não se confundem com processos diretamente voltados à entrega do produto.",
-    "concept": "Processos finalísticos e de apoio",
+    "explanation": "Processos administrativos apoiam os demais processos, por exemplo, gestão de pessoal, compras, finanças e documentação necessárias à entrega final. Contraste importante: Processos industriais de manufatura transformam matérias-primas em produtos; normalmente integram a entrega produtiva, não a categoria de suporte administrativo.",
+    "concept": "Processos finalísticos entregam diretamente a missão institucional ao usuário; processos de apoio fornecem recursos e suporte para que os finalísticos funcionem.",
     "examTip": "Classifique pelo papel no fluxo de valor, e não pela existência de um produto físico.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1368,7 +1599,14 @@ export const REAL_LOTE_02 = [
       "pagina": "20",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Processos industriais de manufatura transformam matérias-primas em produtos; normalmente integram a entrega produtiva, não a categoria de suporte administrativo.",
+      "Não atende ao comando. Processos industriais de serviços realizam a prestação de serviços; não designam especificamente atividades administrativas que apoiam outros processos.",
+      "Não atende ao comando. Processos de projetos organizam entregas temporárias e singulares; não correspondem à categoria de suporte referida no texto de Cruz.",
+      "Resposta do gabarito. Processos administrativos apoiam os demais processos, por exemplo, gestão de pessoal, compras, finanças e documentação necessárias à entrega final.",
+      "Não atende ao comando. Processos latentes não são a denominação dos processos de suporte cobrada nessa classificação; a categoria indicada é a administrativa."
+    ]
   },
   {
     "id": "Q-REAL-ADM-09-IFPI-2026-048",
@@ -1386,8 +1624,8 @@ export const REAL_LOTE_02 = [
       "2 - 1 - 5 - 3 - 4"
     ],
     "answer": 2,
-    "explanation": "Folha de verificação coleta dados (2), PDCA organiza a melhoria planejada (1), brainstorming gera ideias (5), causa e efeito organiza causas potenciais (4) e Pareto prioriza ocorrências (3).",
-    "concept": "Ferramentas: Ishikawa e Pareto",
+    "explanation": "A sequência 2, 1, 5, 4, 3 associa coleta de dados, ciclo de melhoria, geração de ideias, análise de causas e priorização por frequência ou importância. Contraste importante: Folha de verificação coleta dados e deve ocupar a primeira posição; PDCA organiza a melhoria e ocupa a segunda. Pareto não é geração coletiva de ideias.",
+    "concept": "Ishikawa organiza possíveis causas de um problema; Pareto ordena ocorrências por importância ou frequência para indicar prioridades de ação.",
     "examTip": "Ishikawa investiga causas; Pareto identifica prioridades.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1406,7 +1644,14 @@ export const REAL_LOTE_02 = [
       "pagina": "20",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Folha de verificação coleta dados e deve ocupar a primeira posição; PDCA organiza a melhoria e ocupa a segunda. Pareto não é geração coletiva de ideias.",
+      "Não atende ao comando. As duas primeiras correspondências estão corretas; brainstorming (5) é geração de ideias, Ishikawa (4) organiza causas e Pareto (3) prioriza ocorrências.",
+      "Resposta do gabarito. A sequência 2, 1, 5, 4, 3 associa coleta de dados, ciclo de melhoria, geração de ideias, análise de causas e priorização por frequência ou importância.",
+      "Não atende ao comando. As três últimas relações estão corretas; as duas primeiras estão trocadas, pois formulário de coleta é folha de verificação e melhoria cíclica é PDCA.",
+      "Não atende ao comando. As três primeiras relações estão corretas; causa e efeito corresponde a Ishikawa (4), e barras ordenadas a Pareto (3), não o contrário."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-IFPI-2026-049",
@@ -1424,8 +1669,8 @@ export const REAL_LOTE_02 = [
       "V - V - V - F - F"
     ],
     "answer": 3,
-    "explanation": "Matérias-primas são transformadas (V); embalagem não é componente de montagem (F); expediente corresponde a itens improdutivos (V); produtos em processo não estão acabados (F); componentes de manutenção não se confundem necessariamente com estoque de ferramentas (F).",
-    "concept": "Gestão e controle de estoques",
+    "explanation": "I é verdadeira; II falsa, confundindo embalagem e componentes; III verdadeira; IV falsa, pois produto em processo não está acabado; V falsa, confundindo ferramentas e peças de manutenção. Contraste importante: A primeira é verdadeira: matéria-prima sofre transformação; a segunda e a quinta são falsas, pois embalagem não é componente de montagem e peças de manutenção não definem ferramentas.",
+    "concept": "Gestão de estoques equilibra disponibilidade e custos, considerando demanda, reposição, armazenagem e perdas. Registros de entradas e saídas devem refletir saldos reais.",
     "examTip": "Separe matéria-prima, embalagem, produto em processo, produto acabado e itens de manutenção.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1444,7 +1689,14 @@ export const REAL_LOTE_02 = [
       "pagina": "21",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. A primeira é verdadeira: matéria-prima sofre transformação; a segunda e a quinta são falsas, pois embalagem não é componente de montagem e peças de manutenção não definem ferramentas.",
+      "Não atende ao comando. Erra I (matéria-prima requer processamento), II (embalagem é distinta de componentes), III (expediente é apoio) e IV (produto em processo não está pronto), além de V.",
+      "Não atende ao comando. I e II estão corretamente julgadas; III é verdadeira, pois materiais de expediente são itens de apoio não incorporados ao produto.",
+      "Resposta do gabarito. I é verdadeira; II falsa, confundindo embalagem e componentes; III verdadeira; IV falsa, pois produto em processo não está acabado; V falsa, confundindo ferramentas e peças de manutenção.",
+      "Não atende ao comando. A segunda é falsa, porque materiais de embalagem protegem, acondicionam ou apresentam produtos, não são definidos como componentes de montagem. As demais marcações coincidem."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-IFPI-2026-050",
@@ -1462,8 +1714,8 @@ export const REAL_LOTE_02 = [
       "A conclusão está correta porque o mapeamento de competências internas determina a necessidade de recrutamento e seleção, após identificação das lacunas."
     ],
     "answer": 1,
-    "explanation": "Lacunas de competências podem ser preenchidas por contratação, desenvolvimento de pessoas e movimentação ou gestão de carreira. Recrutar não é a única solução.",
-    "concept": "Avaliação de desempenho e competências",
+    "explanation": "O mapeamento compara competências requeridas e disponíveis; a organização pode desenvolver, adquirir externamente ou realocar talentos conforme a lacuna. Contraste importante: Contratar pode suprir competência ausente, mas treinamento, desenvolvimento e mobilidade também podem preencher lacunas identificadas.",
+    "concept": "Avaliação de desempenho compara entregas e comportamentos com critérios definidos; gestão por competências identifica lacunas entre capacidades necessárias e disponíveis e orienta seu desenvolvimento.",
     "examTip": "Mapeamento de lacunas orienta várias ações de gestão de pessoas.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1482,6 +1734,13 @@ export const REAL_LOTE_02 = [
       "pagina": "21",
       "transcricao": "questoes_2026_extraidas_conhecimentos_especificos.txt",
       "situacao": "NÃO IDENTIFICADO COMO DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Contratar pode suprir competência ausente, mas treinamento, desenvolvimento e mobilidade também podem preencher lacunas identificadas.",
+      "Resposta do gabarito. O mapeamento compara competências requeridas e disponíveis; a organização pode desenvolver, adquirir externamente ou realocar talentos conforme a lacuna.",
+      "Não atende ao comando. Treinamento e desenvolvimento são instrumentos para preencher lacunas, não apenas atividades posteriores à contratação de profissionais aptos.",
+      "Não atende ao comando. Desenvolvimento interno é alternativa válida, mas não exclusiva; algumas lacunas podem demandar recrutamento externo ou movimentação de carreira.",
+      "Não atende ao comando. Mapear competências identifica necessidades; não determina automaticamente recrutamento e seleção como única intervenção possível."
+    ]
   }
 ];

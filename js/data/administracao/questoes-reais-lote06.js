@@ -1,4 +1,4 @@
-// Lote 06 — CRMV-RN, PROCON-RJ e UFRJ, 2026. Ver relatorios/LOTE-06-RELATORIO.md.
+// Lote 06 — revisão pedagógica incremental; consulte relatorios/REVISAO-PEDAGOGICA.csv.
 export const REAL_LOTE_06 = [
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-041",
@@ -13,8 +13,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A legalidade subordina o agente à lei, mas esta pode conferir margem de escolha legítima. A discricionariedade não se confunde com arbitrariedade.",
-    "concept": "Legalidade, impessoalidade e moralidade",
+    "explanation": "A afirmação é falsa porque legalidade não se opõe à discricionariedade. A escolha legítima deve respeitar competência, finalidade e demais limites legais, sem arbitrariedade. Referência de estudo: CF, art. 37; Lei 9.784/1999, art. 2º.",
+    "concept": "Legalidade vincula a atuação ao ordenamento; impessoalidade exige finalidade pública e tratamento não arbitrário; moralidade exige probidade, lealdade e boa-fé administrativa.",
     "examTip": "Identifique a diferença entre margem legal de escolha e atuação sem autorização.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -34,7 +34,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "CF, art. 37; Lei 9.784/1999, art. 2º"
+    "referenciaLegal": "CF, art. 37; Lei 9.784/1999, art. 2º",
+    "optionComments": [
+      "Não atende ao comando. Marcar CERTO aceitaria uma proibição que não existe: a lei pode conferir discricionariedade ao agente, permitindo escolha entre soluções legalmente admissíveis.",
+      "Resposta do gabarito. A afirmação é falsa porque legalidade não se opõe à discricionariedade. A escolha legítima deve respeitar competência, finalidade e demais limites legais, sem arbitrariedade."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-042",
@@ -49,8 +53,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A igualdade formal exige tratamento igual perante a lei. A igualdade material admite diferenciações justificadas para superar desigualdades reais.",
-    "concept": "Legalidade, impessoalidade e moralidade",
+    "explanation": "A afirmação é verdadeira: isonomia formal exige que a lei e sua aplicação não estabeleçam distinções arbitrárias entre pessoas em situação equivalente. Referência de estudo: CF, art. 5º, caput.",
+    "concept": "Legalidade vincula a atuação ao ordenamento; impessoalidade exige finalidade pública e tratamento não arbitrário; moralidade exige probidade, lealdade e boa-fé administrativa.",
     "examTip": "Distinga igualdade formal de igualdade material.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -70,7 +74,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "CF, art. 5º, caput"
+    "referenciaLegal": "CF, art. 5º, caput",
+    "optionComments": [
+      "Resposta do gabarito. A afirmação é verdadeira: isonomia formal exige que a lei e sua aplicação não estabeleçam distinções arbitrárias entre pessoas em situação equivalente.",
+      "Não atende ao comando. Negar essa definição confundiria igualdade formal com material. Esta última permite tratamentos diferenciados justificados para reduzir desigualdades reais; não elimina a igualdade perante a lei."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-043",
@@ -85,8 +93,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A publicidade institucional deve ter caráter educativo, informativo ou de orientação social e não pode promover pessoalmente autoridades.",
-    "concept": "Legalidade, impessoalidade e moralidade",
+    "explanation": "A impessoalidade proíbe utilizar publicidade oficial para promoção pessoal. O art. 37, § 1º, admite caráter educativo, informativo ou de orientação social. Referência de estudo: CF, art. 37, § 1º.",
+    "concept": "Legalidade vincula a atuação ao ordenamento; impessoalidade exige finalidade pública e tratamento não arbitrário; moralidade exige probidade, lealdade e boa-fé administrativa.",
     "examTip": "Associe a proibição da promoção pessoal à impessoalidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -106,7 +114,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "CF, art. 37, § 1º"
+    "referenciaLegal": "CF, art. 37, § 1º",
+    "optionComments": [
+      "Resposta do gabarito. A impessoalidade proíbe utilizar publicidade oficial para promoção pessoal. O art. 37, § 1º, admite caráter educativo, informativo ou de orientação social.",
+      "Não atende ao comando. Considerar falsa a afirmação ignoraria que nomes, símbolos ou imagens com finalidade de promoção pessoal desvirtuam a publicidade institucional, ainda que o conteúdo trate de serviço público."
+    ]
   },
   {
     "id": "Q-REAL-DA-16-CRMV-RN-2026-044",
@@ -121,8 +133,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A execução de atividade por particulares, quando legalmente delegada, pode buscar eficiência na prestação. Isso não implica transferência irrestrita da titularidade ou de competências indelegáveis.",
-    "concept": "Centralização e descentralização",
+    "explanation": "A delegação legal da execução de serviços a particulares pode contribuir para eficiência, aproveitando capacidade operacional e especialização, sem afastar dever de regulação e fiscalização estatal. Referência de estudo: CF, arts. 37 e 175.",
+    "concept": "Centralização executa atividade pela própria pessoa estatal; descentralização atribui atividade a outra pessoa jurídica, por outorga legal ou delegação nas hipóteses permitidas.",
     "examTip": "Descentralização transfere a execução para outra pessoa; não confunda com desconcentração.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -142,7 +154,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "CF, arts. 37 e 175"
+    "referenciaLegal": "CF, arts. 37 e 175",
+    "optionComments": [
+      "Resposta do gabarito. A delegação legal da execução de serviços a particulares pode contribuir para eficiência, aproveitando capacidade operacional e especialização, sem afastar dever de regulação e fiscalização estatal.",
+      "Não atende ao comando. A descentralização não é incompatível com eficiência: pode melhorar prestação e uso de recursos. Isso não significa que seja sempre mais eficiente nem que competências indelegáveis possam ser transferidas."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-045",
@@ -157,8 +173,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A publicidade é regra e o sigilo é exceção sujeita a requisitos legais, não à mera conveniência pessoal do agente.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "A publicidade é regra e o sigilo exceção. A LAI prevê graus, prazos e requisitos de proteção; o agente não pode classificar informações segundo preferências pessoais. Referência de estudo: CF, art. 37; Lei 12.527/2011.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Procure a base legal da restrição de acesso.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -178,7 +194,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "CF, art. 37; Lei 12.527/2011"
+    "referenciaLegal": "CF, art. 37; Lei 12.527/2011",
+    "optionComments": [
+      "Não atende ao comando. Conveniência pessoal do agente não é fundamento de sigilo. Restrições exigem hipótese legal, motivação e, quando cabível, classificação por autoridade competente.",
+      "Resposta do gabarito. A publicidade é regra e o sigilo exceção. A LAI prevê graus, prazos e requisitos de proteção; o agente não pode classificar informações segundo preferências pessoais."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-CRMV-RN-2026-046",
@@ -193,8 +213,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A lei inclui agentes públicos temporários e titulares de mandato eletivo, entre outros. A efetividade do vínculo não é requisito do ato lesivo ao erário.",
-    "concept": "Atos de improbidade e requisitos",
+    "explanation": "O ato lesivo ao erário pode ser praticado por agentes públicos em sentido amplo, desde que presentes dolo, dano patrimonial efetivo e demais requisitos legais. Referência de estudo: Lei 8.429/1992, arts. 2º e 10.",
+    "concept": "Improbidade distingue enriquecimento ilícito (art. 9º), lesão efetiva ao erário (art. 10) e atentados tipificados a princípios (art. 11), com dolo e demais requisitos legais.",
     "examTip": "O conceito de agente público na LIA é amplo.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -214,7 +234,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 8.429/1992, arts. 2º e 10"
+    "referenciaLegal": "Lei 8.429/1992, arts. 2º e 10",
+    "optionComments": [
+      "Não atende ao comando. Exigir cargo efetivo excluiria indevidamente agentes temporários, mandatários e outros agentes abrangidos pelo art. 2º da LIA.",
+      "Resposta do gabarito. O ato lesivo ao erário pode ser praticado por agentes públicos em sentido amplo, desde que presentes dolo, dano patrimonial efetivo e demais requisitos legais."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-CRMV-RN-2026-047",
@@ -229,8 +253,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A sanção de perda patrimonial recai sobre bens e valores acrescidos ilicitamente. Isso não impede que patrimônio lícito responda por multa ou ressarcimento, quando cabíveis.",
-    "concept": "Sanções e procedimentos",
+    "explanation": "A perda dos bens ou valores acrescidos ilicitamente atinge o enriquecimento indevido, não todo o patrimônio adquirido licitamente pelo agente. Referência de estudo: Lei 8.429/1992, art. 12, I.",
+    "concept": "Sanções de improbidade variam conforme a categoria e gravidade do ato, observados os requisitos legais, devido processo e individualização; reparação patrimonial não é sinônimo de todas as sanções.",
     "examTip": "Separe perda do acréscimo ilícito de execução de outras obrigações.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -250,7 +274,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 8.429/1992, art. 12, I"
+    "referenciaLegal": "Lei 8.429/1992, art. 12, I",
+    "optionComments": [
+      "Resposta do gabarito. A perda dos bens ou valores acrescidos ilicitamente atinge o enriquecimento indevido, não todo o patrimônio adquirido licitamente pelo agente.",
+      "Não atende ao comando. Negar a distinção trataria a perda sancionatória como confisco indistinto. Ressarcimento e multa podem atingir patrimônio lícito, mas são consequências jurídicas distintas da perda do acréscimo ilícito."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-CRMV-RN-2026-048",
@@ -265,8 +293,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A improbidade exige dolo nas condutas tipificadas; a modalidade culposa não basta. O titular de mandato eletivo pode ser agente público para a lei.",
-    "concept": "Dolo e responsabilização",
+    "explanation": "A participação dolosa pode ser responsabilizada conforme a lei; mera negligência ou imprudência não configura improbidade após a reforma legislativa. Referência de estudo: Lei 8.429/1992, arts. 1º, §§ 1º–2º, e 2º.",
+    "concept": "Dolo é a vontade livre e consciente de alcançar o resultado ilícito tipificado; mera voluntariedade, irregularidade ou culpa não bastam para configurar improbidade.",
     "examTip": "Após a reforma de 2021, não trate culpa como suficiente para improbidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -286,7 +314,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 8.429/1992, arts. 1º, §§ 1º–2º, e 2º"
+    "referenciaLegal": "Lei 8.429/1992, arts. 1º, §§ 1º–2º, e 2º",
+    "optionComments": [
+      "Não atende ao comando. O detentor de mandato eletivo é abrangido pela LIA, mas a inclusão de induzimento culposo torna a afirmação incorreta, pois a improbidade exige dolo.",
+      "Resposta do gabarito. A participação dolosa pode ser responsabilizada conforme a lei; mera negligência ou imprudência não configura improbidade após a reforma legislativa."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-CRMV-RN-2026-049",
@@ -301,8 +333,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A obrigação de reparação pode alcançar sucessores ou herdeiros dentro do limite do patrimônio recebido; sanções personalíssimas não se transmitem.",
-    "concept": "Sanções e procedimentos",
+    "explanation": "A obrigação patrimonial de reparar dano ou devolver enriquecimento ilícito transmite-se até o limite da herança ou patrimônio transferido, nos termos do art. 8º. Referência de estudo: Lei 8.429/1992, art. 8º.",
+    "concept": "Sanções de improbidade variam conforme a categoria e gravidade do ato, observados os requisitos legais, devido processo e individualização; reparação patrimonial não é sinônimo de todas as sanções.",
     "examTip": "A responsabilidade sucessória tem limite patrimonial.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -322,7 +354,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 8.429/1992, art. 8º"
+    "referenciaLegal": "Lei 8.429/1992, art. 8º",
+    "optionComments": [
+      "Resposta do gabarito. A obrigação patrimonial de reparar dano ou devolver enriquecimento ilícito transmite-se até o limite da herança ou patrimônio transferido, nos termos do art. 8º.",
+      "Não atende ao comando. A morte não extingue toda obrigação patrimonial: os sucessores respondem dentro do valor recebido. Sanções pessoais, como suspensão de direitos políticos, não se transmitem."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-CRMV-RN-2026-050",
@@ -337,8 +373,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Os atos do art. 11 exigem lesividade relevante ao bem jurídico, mas não necessariamente dano ao erário ou enriquecimento ilícito. O item inverte os requisitos.",
-    "concept": "Atos de improbidade e requisitos",
+    "explanation": "Atentados dolosos a princípios exigem lesividade relevante e enquadramento legal, ainda que não produzam enriquecimento ilícito nem dano patrimonial, conforme art. 11, § 4º. Referência de estudo: Lei 8.429/1992, art. 11, § 4º.",
+    "concept": "Improbidade distingue enriquecimento ilícito (art. 9º), lesão efetiva ao erário (art. 10) e atentados tipificados a princípios (art. 11), com dolo e demais requisitos legais.",
     "examTip": "Dano efetivo é elemento do art. 10; não de todo ato de improbidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -358,7 +394,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 8.429/1992, art. 11, § 4º"
+    "referenciaLegal": "Lei 8.429/1992, art. 11, § 4º",
+    "optionComments": [
+      "Não atende ao comando. A afirmação inverte dois requisitos: a lesividade relevante é exigida para o art. 11, mas dano ao erário não é pressuposto necessário desses atos.",
+      "Resposta do gabarito. Atentados dolosos a princípios exigem lesividade relevante e enquadramento legal, ainda que não produzam enriquecimento ilícito nem dano patrimonial, conforme art. 11, § 4º."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-CRMV-RN-2026-051",
@@ -373,8 +413,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "O ressarcimento não extingue automaticamente as demais consequências jurídicas do enriquecimento ilícito. A lei prevê sanções próprias, sem prejuízo das repercussões de outras esferas.",
-    "concept": "Sanções e procedimentos",
+    "explanation": "A reparação recompõe o patrimônio lesado, mas não elimina por si só as consequências do enriquecimento ilícito. A LIA prevê sanções sem prejuízo de outras esferas. Referência de estudo: Lei 8.429/1992, art. 12.",
+    "concept": "Sanções de improbidade variam conforme a categoria e gravidade do ato, observados os requisitos legais, devido processo e individualização; reparação patrimonial não é sinônimo de todas as sanções.",
     "examTip": "Não confunda reparar dano com afastar todas as sanções.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -394,7 +434,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 8.429/1992, art. 12"
+    "referenciaLegal": "Lei 8.429/1992, art. 12",
+    "optionComments": [
+      "Não atende ao comando. O pagamento do prejuízo não extingue automaticamente responsabilidade penal, civil ou sanções próprias da improbidade; cada esfera tem pressupostos específicos.",
+      "Resposta do gabarito. A reparação recompõe o patrimônio lesado, mas não elimina por si só as consequências do enriquecimento ilícito. A LIA prevê sanções sem prejuízo de outras esferas."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-CRMV-RN-2026-054",
@@ -409,8 +453,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Formular alegações e apresentar documentos antes da decisão é direito do administrado, e não favor discricionário da Administração. A questão manda aplicar a Lei 9.784; ela rege diretamente o âmbito federal.",
-    "concept": "Direitos e deveres dos administrados",
+    "explanation": "Nos termos do art. 3º, III, da Lei 9.784/1999, o interessado pode apresentar documentos e alegações antes da decisão, que devem ser considerados pelo órgão competente. Referência de estudo: Lei 9.784/1999, art. 3º, III.",
+    "concept": "O administrado tem direitos de informação, vista e participação processual e deveres de boa-fé, colaboração e veracidade, observadas restrições legais específicas.",
     "examTip": "Diferencie direito procedimental de faculdade do órgão.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -430,7 +474,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 9.784/1999, art. 3º, III"
+    "referenciaLegal": "Lei 9.784/1999, art. 3º, III",
+    "optionComments": [
+      "Não atende ao comando. A apresentação de alegações e documentos antes da decisão não é simples faculdade administrativa: integra o direito de participação do interessado no processo.",
+      "Resposta do gabarito. Nos termos do art. 3º, III, da Lei 9.784/1999, o interessado pode apresentar documentos e alegações antes da decisão, que devem ser considerados pelo órgão competente."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-CRMV-RN-2026-055",
@@ -445,8 +493,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "Os documentos e alegações apresentados pelo interessado devem ser considerados pelo órgão competente na formação da decisão. O item pressupõe a aplicação da Lei 9.784/1999 ao caso.",
-    "concept": "Fases, instrução e decisão",
+    "explanation": "A instrução processual deve examinar os documentos apresentados pelo interessado, inclusive os da petição inicial, para fundamentar a decisão e esclarecer os fatos. Referência de estudo: Lei 9.784/1999, arts. 3º, III, e 38.",
+    "concept": "O processo pode iniciar-se de ofício ou a pedido, segue instrução para apurar fatos e deve culminar em decisão expressa e motivada nas hipóteses legais.",
     "examTip": "A instrução serve à decisão fundamentada.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -466,7 +514,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 9.784/1999, arts. 3º, III, e 38"
+    "referenciaLegal": "Lei 9.784/1999, arts. 3º, III, e 38",
+    "optionComments": [
+      "Resposta do gabarito. A instrução processual deve examinar os documentos apresentados pelo interessado, inclusive os da petição inicial, para fundamentar a decisão e esclarecer os fatos.",
+      "Não atende ao comando. Considerá-los dispensáveis contrariaria o art. 3º, III: a Administração deve considerar alegações e documentos, mesmo quando conclua motivadamente que não são suficientes para acolher o pedido."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-CRMV-RN-2026-056",
@@ -481,8 +533,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A assistência por advogado é facultativa no processo administrativo, salvo exigência legal específica. A falta de advogado, por si, não autoriza indeferimento automático.",
-    "concept": "Direitos e deveres dos administrados",
+    "explanation": "O art. 3º, IV, assegura assistência facultativa por advogado. A Administração deve orientar sobre falhas documentais, não indeferir só porque o cidadão não constituiu advogado. Referência de estudo: Lei 9.784/1999, art. 3º, IV.",
+    "concept": "O administrado tem direitos de informação, vista e participação processual e deveres de boa-fé, colaboração e veracidade, observadas restrições legais específicas.",
     "examTip": "Procure a ressalva de obrigatoriedade por lei.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -502,7 +554,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 9.784/1999, art. 3º, IV"
+    "referenciaLegal": "Lei 9.784/1999, art. 3º, IV",
+    "optionComments": [
+      "Não atende ao comando. Ausência de advogado não torna o requerimento automaticamente inválido: a assistência jurídica é facultativa, salvo representação obrigatória por lei.",
+      "Resposta do gabarito. O art. 3º, IV, assegura assistência facultativa por advogado. A Administração deve orientar sobre falhas documentais, não indeferir só porque o cidadão não constituiu advogado."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-CRMV-RN-2026-057",
@@ -517,8 +573,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "O interessado pode conhecer a tramitação e consultar os autos, ressalvadas informações legalmente protegidas. A questão adota expressamente a Lei 9.784/1999.",
-    "concept": "Direitos e deveres dos administrados",
+    "explanation": "A vista dos autos é direito do interessado, permitindo acompanhar a instrução e conhecer elementos que influenciarão a decisão, ressalvados sigilos legais. Referência de estudo: Lei 9.784/1999, arts. 3º, II, e 46.",
+    "concept": "O administrado tem direitos de informação, vista e participação processual e deveres de boa-fé, colaboração e veracidade, observadas restrições legais específicas.",
     "examTip": "Vista dos autos integra as garantias de participação.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -538,7 +594,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 9.784/1999, arts. 3º, II, e 46"
+    "referenciaLegal": "Lei 9.784/1999, arts. 3º, II, e 46",
+    "optionComments": [
+      "Resposta do gabarito. A vista dos autos é direito do interessado, permitindo acompanhar a instrução e conhecer elementos que influenciarão a decisão, ressalvados sigilos legais.",
+      "Não atende ao comando. Negar o direito genericamente comprometeria transparência e defesa. Restrições específicas, como dados protegidos de terceiros, não eliminam a regra de acesso aos autos."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-CRMV-RN-2026-058",
@@ -553,8 +613,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "O direito à decisão administrativa convive com deveres de colaboração e de fornecimento das informações pertinentes. A lei exige decisão expressa em solicitações de competência do órgão.",
-    "concept": "Direitos e deveres dos administrados",
+    "explanation": "Direito à resposta e dever de colaboração coexistem: o órgão deve decidir matérias de sua competência e o interessado deve prestar informações pertinentes e agir de boa-fé. Referência de estudo: Lei 9.784/1999, arts. 4º e 48.",
+    "concept": "O administrado tem direitos de informação, vista e participação processual e deveres de boa-fé, colaboração e veracidade, observadas restrições legais específicas.",
     "examTip": "Direitos do administrado não eliminam seus deveres.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -574,7 +634,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 9.784/1999, arts. 4º e 48"
+    "referenciaLegal": "Lei 9.784/1999, arts. 4º e 48",
+    "optionComments": [
+      "Resposta do gabarito. Direito à resposta e dever de colaboração coexistem: o órgão deve decidir matérias de sua competência e o interessado deve prestar informações pertinentes e agir de boa-fé.",
+      "Não atende ao comando. Não existe oposição entre esses direitos e deveres. A Administração não pode deixar de decidir só porque também cabe ao interessado colaborar com o esclarecimento dos fatos."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-059",
@@ -589,8 +653,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "O acesso público deve ser facilitado, mas informações pessoais protegidas estão sujeitas a regras específicas. A guarda pelo poder público não torna todo dado pessoal livremente acessível.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "Acesso a informações públicas deve ser claro e facilitado, mas informação pessoal possui regime específico de proteção; estar em poder estatal não significa acesso irrestrito por qualquer pessoa. Referência de estudo: Lei 12.527/2011, arts. 5º, 6º e 31.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Publicidade não equivale a divulgação irrestrita de dados pessoais.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -610,7 +674,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 12.527/2011, arts. 5º, 6º e 31"
+    "referenciaLegal": "Lei 12.527/2011, arts. 5º, 6º e 31",
+    "optionComments": [
+      "Não atende ao comando. A formulação iguala acesso a informações públicas e dados pessoais sem ressalvas. Dados pessoais podem envolver intimidade, honra e imagem protegidas pela LAI.",
+      "Resposta do gabarito. Acesso a informações públicas deve ser claro e facilitado, mas informação pessoal possui regime específico de proteção; estar em poder estatal não significa acesso irrestrito por qualquer pessoa."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-060",
@@ -625,8 +693,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "Primariedade caracteriza a informação obtida na fonte, detalhada e sem alteração. Integridade, disponibilidade e autenticidade são atributos distintos.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "Primariedade é qualidade da informação coletada na fonte, com máximo detalhamento possível e sem modificações, conforme definição da LAI. Referência de estudo: Lei 12.527/2011, art. 4º, IX.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Associe primariedade à fonte original.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -646,7 +714,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 12.527/2011, art. 4º, IX"
+    "referenciaLegal": "Lei 12.527/2011, art. 4º, IX",
+    "optionComments": [
+      "Resposta do gabarito. Primariedade é qualidade da informação coletada na fonte, com máximo detalhamento possível e sem modificações, conforme definição da LAI.",
+      "Não atende ao comando. Confundir primariedade com integridade seria incorreto: integridade refere-se à ausência de alterações, enquanto primariedade acrescenta coleta diretamente na fonte e detalhamento."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-061",
@@ -661,8 +733,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A negativa de acesso pode ser impugnada administrativamente; a LAI prevê recurso à autoridade hierarquicamente superior, entre outras instâncias conforme o caso.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "O art. 15 permite recorrer em dez dias à autoridade hierarquicamente superior, que decide em cinco dias. Outras instâncias podem ser cabíveis conforme a esfera administrativa. Referência de estudo: Lei 12.527/2011, arts. 15–16.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Negativa de acesso não obriga ação judicial imediata.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -682,7 +754,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 12.527/2011, arts. 15–16"
+    "referenciaLegal": "Lei 12.527/2011, arts. 15–16",
+    "optionComments": [
+      "Não atende ao comando. A LAI não limita o cidadão à via judicial: permite recurso administrativo contra indeferimento, a partir da ciência da negativa.",
+      "Resposta do gabarito. O art. 15 permite recorrer em dez dias à autoridade hierarquicamente superior, que decide em cinco dias. Outras instâncias podem ser cabíveis conforme a esfera administrativa."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-CRMV-RN-2026-062",
@@ -697,8 +773,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A transparência ativa é divulgação espontânea, sem solicitação; a passiva é atendimento de pedidos individuais. O item troca os conceitos.",
-    "concept": "Publicidade e eficiência",
+    "explanation": "Transparência ativa disponibiliza dados sem provocação, como portais de despesas; passiva responde a pedidos específicos do cidadão, por exemplo, pelo SIC. Referência de estudo: Lei 12.527/2011, arts. 8º e 10.",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Ativa = iniciativa do órgão; passiva = resposta a solicitação.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -718,7 +794,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 12.527/2011, arts. 8º e 10"
+    "referenciaLegal": "Lei 12.527/2011, arts. 8º e 10",
+    "optionComments": [
+      "Não atende ao comando. O enunciado troca os conceitos: requerimento individual é transparência passiva, enquanto divulgação de ofício é transparência ativa.",
+      "Resposta do gabarito. Transparência ativa disponibiliza dados sem provocação, como portais de despesas; passiva responde a pedidos específicos do cidadão, por exemplo, pelo SIC."
+    ]
   },
   {
     "id": "Q-REAL-ADM-03-CRMV-RN-2026-071",
@@ -733,8 +813,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A estratégia precisa considerar continuamente mudanças externas e capacidades internas, ajustando objetivos às oportunidades e ameaças relevantes.",
-    "concept": "Planejamento estratégico, tático e operacional",
+    "explanation": "A análise contínua do ambiente externo permite ajustar objetivos às oportunidades e ameaças; capacidades internas ajudam a avaliar a viabilidade da estratégia.",
+    "concept": "Planejamento estratégico estabelece direção de longo alcance; tático desdobra objetivos por área; operacional especifica tarefas, responsáveis, prazos e recursos.",
     "examTip": "O planejamento estratégico não é um documento estático.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -753,7 +833,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. A análise contínua do ambiente externo permite ajustar objetivos às oportunidades e ameaças; capacidades internas ajudam a avaliar a viabilidade da estratégia.",
+      "Não atende ao comando. Tratar a análise ambiental como evento único comprometeria adaptação estratégica: mudanças de mercado, tecnologia ou legislação podem tornar objetivos anteriores inadequados."
+    ]
   },
   {
     "id": "Q-REAL-ADM-04-CRMV-RN-2026-072",
@@ -768,8 +852,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "Na matriz, a coordenação entre áreas funcionais e projetos exige negociação, mas a autonomia local pode melhorar a adaptação às necessidades de cada projeto.",
-    "concept": "Estruturas organizacionais e organogramas",
+    "explanation": "Na estrutura matricial, equipes respondem a dimensões funcionais e de projeto; isso exige negociação, mas decisões mais próximas do projeto podem aumentar agilidade e adequação de recursos.",
+    "concept": "Estruturas funcionais agrupam especialidades, divisionais agrupam entregas ou mercados, e matriciais combinam dimensões funcionais e de projeto. Organograma representa relações formais.",
     "examTip": "Estrutura matricial combina integração e complexidade de autoridade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -788,7 +872,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Na estrutura matricial, equipes respondem a dimensões funcionais e de projeto; isso exige negociação, mas decisões mais próximas do projeto podem aumentar agilidade e adequação de recursos.",
+      "Não atende ao comando. A descentralização não elimina custos de coordenação nem é necessariamente prejudicial: a matriz combina especialização funcional com capacidade de resposta aos projetos."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-CRMV-RN-2026-074",
@@ -803,8 +891,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A avaliação 360 graus reúne fontes variadas de feedback, mas não elimina vieses, como efeito halo, favoritismo ou diferenças de percepção.",
-    "concept": "Avaliação de desempenho e competências",
+    "explanation": "Avaliação 360 graus amplia perspectivas e permite confrontar percepções, mas necessita critérios claros, treinamento e análise dos vieses. Não existe garantia de máxima precisão.",
+    "concept": "Avaliação de desempenho compara entregas e comportamentos com critérios definidos; gestão por competências identifica lacunas entre capacidades necessárias e disponíveis e orienta seu desenvolvimento.",
     "examTip": "Múltiplas fontes ampliam a visão, não garantem objetividade absoluta.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -823,7 +911,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Feedback de múltiplas fontes não garante ausência de vieses: pares, chefias e subordinados podem avaliar de forma subjetiva ou ser influenciados por favoritismo.",
+      "Resposta do gabarito. Avaliação 360 graus amplia perspectivas e permite confrontar percepções, mas necessita critérios claros, treinamento e análise dos vieses. Não existe garantia de máxima precisão."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-CRMV-RN-2026-075",
@@ -838,8 +930,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "O just-in-time busca reduzir estoques e exige sincronização confiável do fornecimento. Com pouca proteção de segurança, interrupções na cadeia ganham importância; não se trata de uma regra universal de estoque zero.",
-    "concept": "Estoque de segurança, ponto de pedido e giro",
+    "explanation": "Just-in-time sincroniza suprimentos e produção para reduzir estoques; por isso requer fornecimento confiável e torna atrasos e interrupções mais críticos.",
+    "concept": "Estoque de segurança protege contra variações; ponto de pedido aciona reposição antes da ruptura; giro mede a renovação do estoque em determinado período.",
     "examTip": "Associe JIT a sincronização, desperdício reduzido e risco de interrupção.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -858,7 +950,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Just-in-time sincroniza suprimentos e produção para reduzir estoques; por isso requer fornecimento confiável e torna atrasos e interrupções mais críticos.",
+      "Não atende ao comando. Negar a necessidade de integração com fornecedores ignoraria o risco criado por reservas reduzidas. O método busca minimizar estoques, não impor estoque zero em qualquer contexto."
+    ]
   },
   {
     "id": "Q-REAL-ADM-11-CRMV-RN-2026-076",
@@ -873,8 +969,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "Manuais desatualizados deixam de representar a prática e reduzem a confiança das equipes. Revisão e manutenção asseguram utilidade dos procedimentos documentados.",
-    "concept": "Processos, atividades, tarefas e procedimentos",
+    "explanation": "Manual desatualizado perde credibilidade quando orienta rotinas diferentes das realmente executadas; revisão periódica mantém relevância e adesão dos usuários.",
+    "concept": "Processo reúne atividades que transformam entradas em resultados; atividade reúne tarefas; procedimento estabelece como executar o trabalho de maneira consistente.",
     "examTip": "Formalizar não basta: mantenha procedimentos coerentes com a operação.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -893,7 +989,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Manual desatualizado perde credibilidade quando orienta rotinas diferentes das realmente executadas; revisão periódica mantém relevância e adesão dos usuários.",
+      "Não atende ao comando. A formalização não é inútil por natureza. A resistência decorre do descompasso entre documento e prática, que pode ser reduzido mantendo procedimentos atualizados e acessíveis."
+    ]
   },
   {
     "id": "Q-REAL-ADM-04-CRMV-RN-2026-077",
@@ -908,8 +1008,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A tecnologia facilita fluxos de informação e automação, mas não extingue por si a autoridade, a responsabilidade ou a hierarquia. A delegação depende da organização.",
-    "concept": "Hierarquia, autoridade e responsabilidade",
+    "explanation": "A automação agiliza fluxos e melhora rastreabilidade; hierarquia e delegação dependem do desenho organizacional e das normas, não da tecnologia isoladamente.",
+    "concept": "Hierarquia estabelece relações formais de autoridade; autoridade permite decidir e ordenar; responsabilidade é o dever de responder pelas atribuições e resultados.",
     "examTip": "Ferramenta digital não redefine automaticamente competências.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -928,7 +1028,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. GED digitaliza organização, tramitação e recuperação documental, mas não autoriza descentralização irrestrita nem extingue competências e responsabilidades formais.",
+      "Resposta do gabarito. A automação agiliza fluxos e melhora rastreabilidade; hierarquia e delegação dependem do desenho organizacional e das normas, não da tecnologia isoladamente."
+    ]
   },
   {
     "id": "Q-REAL-ADM-04-CRMV-RN-2026-078",
@@ -943,8 +1047,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A especialização pode elevar produtividade em tarefas repetitivas, porém o excesso pode criar silos, rigidez e dificuldade de adaptação.",
-    "concept": "Estrutura organizacional e divisão do trabalho",
+    "explanation": "A melhor divisão do trabalho depende do contexto. Atividades interdependentes e ambientes dinâmicos podem exigir integração, multifuncionalidade e flexibilidade além da especialização.",
+    "concept": "Estrutura organizacional distribui trabalho, autoridade e responsabilidade. Especialização aumenta domínio de tarefas, mas exige integração entre funções interdependentes.",
     "examTip": "Evite generalizar benefícios da divisão do trabalho.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -963,7 +1067,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Especialização favorece aprendizagem e repetição, mas não assegura agilidade em qualquer situação: pode gerar silos, rigidez e dependência de outros setores.",
+      "Resposta do gabarito. A melhor divisão do trabalho depende do contexto. Atividades interdependentes e ambientes dinâmicos podem exigir integração, multifuncionalidade e flexibilidade além da especialização."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-CRMV-RN-2026-079",
@@ -978,8 +1086,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "O inventário físico verifica os bens existentes, inclusive itens obsoletos ou de baixo giro. A seleção por risco pode orientar contagens cíclicas, mas não torna tais bens dispensáveis do controle.",
-    "concept": "Inventário e almoxarifado",
+    "explanation": "Inventário confronta existência física e registros de todos os itens no escopo. Curva ABC pode orientar frequência de contagens, não excluir bens do controle patrimonial.",
+    "concept": "Almoxarifado recebe, guarda e distribui materiais; inventário confronta existência física e registros para apurar divergências e manter informações confiáveis.",
     "examTip": "Inventário deve permitir conciliar existência física e registros.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -998,7 +1106,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Itens de baixo giro e obsoletos continuam sendo parte do estoque ou patrimônio e exigem identificação, avaliação e controle de perdas ou baixa.",
+      "Resposta do gabarito. Inventário confronta existência física e registros de todos os itens no escopo. Curva ABC pode orientar frequência de contagens, não excluir bens do controle patrimonial."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-CRMV-RN-2026-080",
@@ -1013,8 +1125,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A classificação ABC prioriza os materiais de maior impacto econômico. Na classe A, poucos itens costumam representar grande parcela do valor de consumo.",
-    "concept": "Classificação, especificação e codificação de materiais",
+    "explanation": "A curva ABC classifica itens segundo relevância econômica, geralmente valor de consumo; poucos itens A concentram parcela elevada do valor e recebem controle mais rigoroso.",
+    "concept": "Classificação agrupa materiais segundo atributos e uso; especificação descreve suas características; codificação atribui identificação única para registros e controle.",
     "examTip": "ABC é priorização por relevância econômica, não apenas por quantidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1033,7 +1145,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. A curva ABC classifica itens segundo relevância econômica, geralmente valor de consumo; poucos itens A concentram parcela elevada do valor e recebem controle mais rigoroso.",
+      "Não atende ao comando. Negar a concentração econômica confundiria quantidade física com valor de consumo. A classificação permite priorizar esforços sem dispensar o controle das classes B e C."
+    ]
   },
   {
     "id": "Q-REAL-ADM-04-CRMV-RN-2026-081",
@@ -1048,8 +1164,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A estrutura divisional agrupa recursos por produto, mercado ou região, favorecendo autonomia; a repetição de funções entre divisões pode aumentar custos e dificultar a integração.",
-    "concept": "Estruturas organizacionais e organogramas",
+    "explanation": "Divisões por produto, mercado ou região aumentam autonomia e adaptação local, mas podem replicar recursos e funções, elevando custos e exigindo coordenação entre unidades.",
+    "concept": "Estruturas funcionais agrupam especialidades, divisionais agrupam entregas ou mercados, e matriciais combinam dimensões funcionais e de projeto. Organograma representa relações formais.",
     "examTip": "Compare autonomia divisional com economias de escala funcionais.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1068,7 +1184,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Divisões por produto, mercado ou região aumentam autonomia e adaptação local, mas podem replicar recursos e funções, elevando custos e exigindo coordenação entre unidades.",
+      "Não atende ao comando. A estrutura divisional não garante economia de escala nem integração automática: seus benefícios de foco e autonomia têm como contrapartida potenciais duplicidades e conflitos entre divisões."
+    ]
   },
   {
     "id": "Q-REAL-ADM-05-CRMV-RN-2026-082",
@@ -1083,8 +1203,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A abordagem das relações humanas destacou a influência dos grupos, das relações sociais e de fatores psicológicos sobre o trabalho, além das condições materiais.",
-    "concept": "Direção e comportamento organizacional",
+    "explanation": "Relações Humanas valorizou fatores sociais e psicológicos, como normas informais do grupo, reconhecimento e relações de trabalho, além de condições físicas e remuneração.",
+    "concept": "Direção mobiliza pessoas e orienta esforços para resultados. Comportamento organizacional estuda como indivíduos, grupos e estruturas influenciam o desempenho e as relações de trabalho.",
     "examTip": "Hawthorne remete aos aspectos sociais do comportamento organizacional.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1103,7 +1223,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Relações Humanas valorizou fatores sociais e psicológicos, como normas informais do grupo, reconhecimento e relações de trabalho, além de condições físicas e remuneração.",
+      "Não atende ao comando. Reduzir desempenho a condições materiais contrariaria a contribuição histórica dessa abordagem, que passou a estudar influência da organização informal e das relações sociais sobre trabalhadores."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-CRMV-RN-2026-083",
@@ -1118,8 +1242,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Autogestão desloca parte da coordenação para a própria equipe, sem eliminar metas, prazos, responsabilidades ou alinhamento estratégico.",
-    "concept": "Trabalho em equipe e colaboração",
+    "explanation": "Equipes autogeridas têm autonomia para organizar o trabalho, mas devem pactuar entregas, prazos e responsabilidades e acompanhar resultados para garantir alinhamento estratégico.",
+    "concept": "Equipe combina competências complementares e responsabilidade por objetivos comuns. Cooperação, confiança e coordenação favorecem sinergia e desempenho coletivo.",
     "examTip": "Autonomia não é ausência de objetivos.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1138,7 +1262,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Autogestão não significa ausência de metas, prazos e responsabilidades. A equipe assume decisões operacionais e monitoramento, mantendo objetivos compartilhados.",
+      "Resposta do gabarito. Equipes autogeridas têm autonomia para organizar o trabalho, mas devem pactuar entregas, prazos e responsabilidades e acompanhar resultados para garantir alinhamento estratégico."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-CRMV-RN-2026-085",
@@ -1153,8 +1281,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Greenwashing é uma apresentação enganosa de desempenho ambiental, incompatível com comunicação institucional transparente. Relatórios não devem ocultar indicadores desfavoráveis.",
-    "concept": "Comunicação formal, informal e fluxos",
+    "explanation": "Comunicação de sustentabilidade deve apresentar informações verificáveis, inclusive limitações e indicadores desfavoráveis. Ocultar impactos para neutralizar críticas contraria cidadania corporativa.",
+    "concept": "Comunicação formal segue canais institucionais; informal surge das relações espontâneas. Fluxos podem ser descendentes, ascendentes, horizontais ou diagonais.",
     "examTip": "Reputação sustentável depende de informação coerente com a prática.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1173,7 +1301,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Greenwashing consiste em transmitir imagem ambiental enganosa ou exagerada. Priorizá-lo compromete credibilidade, transparência e responsabilidade perante os públicos interessados.",
+      "Resposta do gabarito. Comunicação de sustentabilidade deve apresentar informações verificáveis, inclusive limitações e indicadores desfavoráveis. Ocultar impactos para neutralizar críticas contraria cidadania corporativa."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-CRMV-RN-2026-086",
@@ -1188,8 +1320,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A comunicação interna integra pessoas, valores e objetivos; a externa dialoga com públicos de fora e contribui para a reputação institucional.",
-    "concept": "Comunicação formal, informal e fluxos",
+    "explanation": "Comunicação interna alinha colaboradores, cultura e objetivos; comunicação externa mantém diálogo com clientes, comunidade e outros stakeholders, contribuindo para imagem e reputação.",
+    "concept": "Comunicação formal segue canais institucionais; informal surge das relações espontâneas. Fluxos podem ser descendentes, ascendentes, horizontais ou diagonais.",
     "examTip": "Diferencie público interno de stakeholders externos sem reduzir comunicação a propaganda.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1208,7 +1340,11 @@ export const REAL_LOTE_06 = [
       "pagina": "5",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Comunicação interna alinha colaboradores, cultura e objetivos; comunicação externa mantém diálogo com clientes, comunidade e outros stakeholders, contribuindo para imagem e reputação.",
+      "Não atende ao comando. Negar essa diferenciação confundiria os públicos e objetivos predominantes de cada fluxo, embora comunicação interna e externa devam ser integradas e coerentes entre si."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-CRMV-RN-2026-096",
@@ -1223,8 +1359,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Discrição é respeito à privacidade e à postura profissional; empatia e atenção ao usuário são compatíveis com imparcialidade.",
-    "concept": "Comunicação e postura profissional",
+    "explanation": "Atendimento profissional concilia reserva, respeito, escuta e impessoalidade; o agente pode compreender a situação do usuário e decidir pelos mesmos critérios aplicáveis aos demais.",
+    "concept": "Postura profissional concilia urbanidade, discrição, linguagem compreensível e responsabilidade. Comunicação eficaz requer que o usuário compreenda o conteúdo, não apenas que ele seja transmitido.",
     "examTip": "Neutralidade não exige frieza nem indiferença.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1243,7 +1379,11 @@ export const REAL_LOTE_06 = [
       "pagina": "6",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Discrição protege privacidade e confidencialidade, não exige indiferença. Escutar com empatia não implica favorecer o usuário nem comprometer critérios legais.",
+      "Resposta do gabarito. Atendimento profissional concilia reserva, respeito, escuta e impessoalidade; o agente pode compreender a situação do usuário e decidir pelos mesmos critérios aplicáveis aos demais."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-CRMV-RN-2026-097",
@@ -1258,8 +1398,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "Presteza envolve resposta ágil, atenção e busca de soluções dentro das atribuições e dos limites legais.",
-    "concept": "Qualidade e princípios do atendimento ao cidadão",
+    "explanation": "Presteza combina rapidez, atenção e iniciativa para orientar ou resolver demandas dentro das competências e limites legais, evitando transferências desnecessárias.",
+    "concept": "Atendimento de qualidade combina respeito, presteza, informações corretas, resolutividade e tratamento impessoal, considerando as necessidades do cidadão e as exigências legais.",
     "examTip": "Rapidez sem qualidade ou legalidade não é bom atendimento.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1278,7 +1418,11 @@ export const REAL_LOTE_06 = [
       "pagina": "6",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Presteza combina rapidez, atenção e iniciativa para orientar ou resolver demandas dentro das competências e limites legais, evitando transferências desnecessárias.",
+      "Não atende ao comando. Reduzir presteza a velocidade ignoraria qualidade e resolutividade. Uma resposta rápida, mas incompleta ou inadequada, não atende plenamente à necessidade do cidadão."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-CRMV-RN-2026-098",
@@ -1293,8 +1437,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "A atuação profissional deve ser orientada pelo interesse público e pela impessoalidade, sem favorecer preferências políticas ou convicções pessoais.",
-    "concept": "Comunicação e postura profissional",
+    "explanation": "Impessoalidade exige que decisões e atendimento se baseiem no interesse público e nos critérios legais, sem favorecer convicções pessoais ou alinhamentos políticos. Referência de estudo: CF, art. 37.",
+    "concept": "Postura profissional concilia urbanidade, discrição, linguagem compreensível e responsabilidade. Comunicação eficaz requer que o usuário compreenda o conteúdo, não apenas que ele seja transmitido.",
     "examTip": "Separe convicção pessoal de decisão funcional.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1314,7 +1458,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "CF, art. 37"
+    "referenciaLegal": "CF, art. 37",
+    "optionComments": [
+      "Resposta do gabarito. Impessoalidade exige que decisões e atendimento se baseiem no interesse público e nos critérios legais, sem favorecer convicções pessoais ou alinhamentos políticos.",
+      "Não atende ao comando. Neutralidade profissional não significa que o servidor não possa ter opiniões; significa não permitir que elas produzam favorecimento, discriminação ou desvio de finalidade no exercício do cargo."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-CRMV-RN-2026-099",
@@ -1329,8 +1477,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "No telefone, a voz e a escolha das palavras substituem sinais visuais. Objetividade deve vir acompanhada de tom respeitoso e escuta.",
-    "concept": "Atendimento presencial, telefônico e digital",
+    "explanation": "No atendimento telefônico, tom de voz, ritmo, escuta e clareza ganham importância porque não há contato visual; firmeza respeitosa evita que objetividade pareça descaso.",
+    "concept": "Os canais presencial, telefônico e digital têm recursos distintos; a comunicação deve adaptar linguagem, escuta e orientação ao canal sem perder qualidade e acessibilidade.",
     "examTip": "Ser breve não significa ser ríspido.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1349,7 +1497,11 @@ export const REAL_LOTE_06 = [
       "pagina": "6",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. No atendimento telefônico, tom de voz, ritmo, escuta e clareza ganham importância porque não há contato visual; firmeza respeitosa evita que objetividade pareça descaso.",
+      "Não atende ao comando. Objetividade não equivale a frieza ou pressa. A ausência de linguagem corporal exige confirmar entendimento e demonstrar atenção por meio da comunicação verbal e vocal."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-CRMV-RN-2026-100",
@@ -1364,8 +1516,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Fluxos de atendimento interno também afetam o serviço final e devem observar eficiência e presteza. Prioridades justificadas não representam dispensa desses deveres.",
-    "concept": "Qualidade e princípios do atendimento ao cidadão",
+    "explanation": "Atendimento entre setores também deve ser tempestivo, organizado e orientado à solução. Priorização justificada de demandas é diferente de negligenciar os fluxos internos.",
+    "concept": "Atendimento de qualidade combina respeito, presteza, informações corretas, resolutividade e tratamento impessoal, considerando as necessidades do cidadão e as exigências legais.",
     "examTip": "O usuário interno integra a cadeia de prestação de serviços.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1384,7 +1536,11 @@ export const REAL_LOTE_06 = [
       "pagina": "6",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Atividades-meio sustentam as entregas finalísticas; demora interna pode atrasar atendimento externo. A existência de prioridade não dispensa eficiência ou presteza.",
+      "Resposta do gabarito. Atendimento entre setores também deve ser tempestivo, organizado e orientado à solução. Priorização justificada de demandas é diferente de negligenciar os fluxos internos."
+    ]
   },
   {
     "id": "Q-REAL-ADM-05-CRMV-RN-2026-101",
@@ -1399,8 +1555,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Baixa amabilidade não é condição geral para boa liderança. Gestão sob pressão exige decisão objetiva combinada com respeito, cooperação e capacidade de ouvir.",
-    "concept": "Direção e comportamento organizacional",
+    "explanation": "Gestão sob pressão exige equilíbrio entre firmeza, análise de evidências e respeito. Empatia e abertura a opiniões podem melhorar decisões sem eliminar autoridade.",
+    "concept": "Direção mobiliza pessoas e orienta esforços para resultados. Comportamento organizacional estuda como indivíduos, grupos e estruturas influenciam o desempenho e as relações de trabalho.",
     "examTip": "Não confunda assertividade com baixa cordialidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1419,7 +1575,11 @@ export const REAL_LOTE_06 = [
       "pagina": "7",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Baixa amabilidade não assegura decisões objetivas: pode dificultar cooperação e escuta. O desempenho de um líder depende de competências e contexto, não de um traço isolado.",
+      "Resposta do gabarito. Gestão sob pressão exige equilíbrio entre firmeza, análise de evidências e respeito. Empatia e abertura a opiniões podem melhorar decisões sem eliminar autoridade."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-CRMV-RN-2026-102",
@@ -1434,8 +1594,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A imposição coercitiva tende a deteriorar relações e participação. A eficácia interpessoal depende de comunicação, negociação e cooperação.",
-    "concept": "Conflitos e negociação",
+    "explanation": "Comunicação assertiva, escuta, negociação e argumentação fundamentada favorecem entendimento e cooperação duradoura, ao contrário da imposição coercitiva.",
+    "concept": "Conflito pode decorrer de tarefas, processos ou relações pessoais. Negociação busca conciliar interesses; divergências construtivas podem melhorar decisões, mas hostilidade prejudica cooperação.",
     "examTip": "Persuasão respeitosa difere de coerção.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1454,7 +1614,11 @@ export const REAL_LOTE_06 = [
       "pagina": "7",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Coerção pode produzir adesão aparente, mas reduz participação e confiança; eficácia interpessoal não é simplesmente impor a própria opinião ao grupo.",
+      "Resposta do gabarito. Comunicação assertiva, escuta, negociação e argumentação fundamentada favorecem entendimento e cooperação duradoura, ao contrário da imposição coercitiva."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-CRMV-RN-2026-103",
@@ -1469,8 +1633,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "Confiança reduz a necessidade de verificação a cada interação, facilitando a cooperação. Isso não elimina controles necessários, sobretudo no setor público.",
-    "concept": "Trabalho em equipe e colaboração",
+    "explanation": "Confiança baseada em integridade e previsibilidade reduz custos de monitoramento e negociação repetitiva, favorecendo a coordenação das atividades.",
+    "concept": "Equipe combina competências complementares e responsabilidade por objetivos comuns. Cooperação, confiança e coordenação favorecem sinergia e desempenho coletivo.",
     "examTip": "Confiança pode reduzir custos de coordenação sem dispensar controle.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1489,7 +1653,11 @@ export const REAL_LOTE_06 = [
       "pagina": "7",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Confiança baseada em integridade e previsibilidade reduz custos de monitoramento e negociação repetitiva, favorecendo a coordenação das atividades.",
+      "Não atende ao comando. A confiança não elimina controles legais e gerenciais obrigatórios; entretanto negar seu efeito sobre custos de transação ignoraria a redução da necessidade de verificações redundantes."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-CRMV-RN-2026-104",
@@ -1504,8 +1672,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "Ocultar erros e evitar críticas reduz transparência e aprendizado. Feedback aberto permite corrigir falhas e melhorar práticas.",
-    "concept": "Feedback e escuta ativa",
+    "explanation": "Gestão transparente acolhe feedback, identifica causas de falhas e comunica medidas corretivas. Ocultar erros para proteger gestores contraria transparência e melhoria contínua.",
+    "concept": "Feedback comunica informações sobre desempenho ou entendimento; escuta ativa envolve atenção, perguntas, reformulação e confirmação do que foi compreendido.",
     "examTip": "Comportamento defensivo é barreira à retroalimentação.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1524,7 +1692,11 @@ export const REAL_LOTE_06 = [
       "pagina": "7",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Comportamento defensivo dificulta crítica e exposição de problemas, reduzindo a transparência e a capacidade de aprendizagem organizacional.",
+      "Resposta do gabarito. Gestão transparente acolhe feedback, identifica causas de falhas e comunica medidas corretivas. Ocultar erros para proteger gestores contraria transparência e melhoria contínua."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-CRMV-RN-2026-105",
@@ -1539,8 +1711,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 0,
-    "explanation": "Empatia consiste em compreender a perspectiva e os sentimentos de outra pessoa, mesmo sem concordar com ela.",
-    "concept": "Gestão de conflitos e relações interpessoais",
+    "explanation": "Empatia permite compreender a perspectiva e as emoções de outra pessoa, inclusive quando há divergência, sem pressupor concordância com suas ideias.",
+    "concept": "Conflitos no atendimento exigem escuta, autocontrole, respeito e busca de soluções legais. Empatia não significa concordância ou favorecimento pessoal.",
     "examTip": "Empatia não equivale à concordância.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1559,7 +1731,11 @@ export const REAL_LOTE_06 = [
       "pagina": "7",
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Empatia permite compreender a perspectiva e as emoções de outra pessoa, inclusive quando há divergência, sem pressupor concordância com suas ideias.",
+      "Não atende ao comando. Negar essa definição confundiria empatia com concordância ou simpatia. Compreender o ponto de vista alheio facilita diálogo sem exigir abandonar a própria posição."
+    ]
   },
   {
     "id": "Q-REAL-DA-16-CRMV-RN-2026-112",
@@ -1574,8 +1750,8 @@ export const REAL_LOTE_06 = [
       "ERRADO"
     ],
     "answer": 1,
-    "explanation": "A Lei 5.517/1968 atribui personalidade jurídica de direito público e autonomia administrativa e financeira a cada um dos conselhos federal e regionais. A supervisão federal não torna exclusiva a autonomia financeira.",
-    "concept": "Autarquias e fundações públicas",
+    "explanation": "Os conselhos federal e regionais possuem personalidade de direito público e autonomia administrativa e financeira; a competência de supervisão nacional não elimina a autonomia dos regionais. Referência de estudo: Lei 5.517/1968, art. 8º.",
+    "concept": "Autarquia é entidade de direito público criada por lei específica; fundações públicas têm patrimônio destinado a finalidade pública não lucrativa, sob regime jurídico próprio.",
     "examTip": "Autonomia administrativa e financeira não se confunde com independência absoluta de supervisão.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1595,7 +1771,11 @@ export const REAL_LOTE_06 = [
       "transcricao": "Lote7_CRMV_RN_questoes.txt",
       "situacao": "DEFINITIVO"
     },
-    "referenciaLegal": "Lei 5.517/1968, art. 8º"
+    "referenciaLegal": "Lei 5.517/1968, art. 8º",
+    "optionComments": [
+      "Não atende ao comando. A autonomia financeira não é exclusiva do conselho federal. A Lei 5.517/1968 atribui autonomia administrativa e financeira também aos conselhos regionais.",
+      "Resposta do gabarito. Os conselhos federal e regionais possuem personalidade de direito público e autonomia administrativa e financeira; a competência de supervisão nacional não elimina a autonomia dos regionais."
+    ]
   },
   {
     "id": "Q-REAL-DA-19-PROCON-RJ-2026-036",
@@ -1614,7 +1794,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 3,
     "explanation": "A autoexecutoriedade permite executar certas medidas administrativas sem ordem judicial prévia, quando houver previsão legal ou urgência. A validade concreta depende de competência, motivação e proporcionalidade; não é autorização geral para qualquer apreensão.",
-    "concept": "Atributos dos atos administrativos",
+    "concept": "Atributos dos atos incluem presunção relativa de legitimidade e veracidade, imperatividade, autoexecutoriedade nas hipóteses admitidas e tipicidade, conforme a espécie do ato.",
     "examTip": "Separe autoexecutoriedade de possibilidade de aplicar toda medida coercitiva indiscriminadamente.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1652,7 +1832,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 1,
     "explanation": "O uso de imagem do prefeito para atribuir realizações exclusivamente à sua gestão caracteriza promoção pessoal vedada pela Constituição. A publicidade informativa é permitida sem essa finalidade.",
-    "concept": "Legalidade, impessoalidade e moralidade",
+    "concept": "Legalidade vincula a atuação ao ordenamento; impessoalidade exige finalidade pública e tratamento não arbitrário; moralidade exige probidade, lealdade e boa-fé administrativa.",
     "examTip": "Em publicidade institucional, promoção pessoal aponta para impessoalidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1691,7 +1871,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 4,
     "explanation": "A lei estadual prevê 15 dias para defesa, com documentos e indicação justificada de outras provas. A exceção à juntada documental imediata deve ser motivada por impossibilidade material.",
-    "concept": "Fases, instrução e decisão",
+    "concept": "O processo pode iniciar-se de ofício ou a pedido, segue instrução para apurar fatos e deve culminar em decisão expressa e motivada nas hipóteses legais.",
     "examTip": "Não generalize o prazo de norma estadual para todos os processos.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1730,7 +1910,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "O uso de material e bens públicos em serviço privado e o trato de interesses particulares no expediente contrariam as proibições funcionais do regulamento estadual.",
-    "concept": "Direitos, deveres e proibições",
+    "concept": "O regime funcional define direitos, vantagens, deveres e proibições. Infrações exigem apuração e sanções previstas em lei, respeitadas as garantias processuais aplicáveis.",
     "examTip": "O uso particular de recursos públicos não depende de remuneração extra para ser vedado.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1769,7 +1949,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 1,
     "explanation": "Zelo, diligência, honestidade e respeito à dignidade profissional caracterizam conduta ética. Promoção pessoal indevida e discriminação não atendem a esses deveres.",
-    "concept": "Comunicação e postura profissional",
+    "concept": "Postura profissional concilia urbanidade, discrição, linguagem compreensível e responsabilidade. Comunicação eficaz requer que o usuário compreenda o conteúdo, não apenas que ele seja transmitido.",
     "examTip": "Diferencie promoção institucional legítima de autopromoção.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1807,7 +1987,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "A gestão de pessoas reúne políticas e práticas destinadas a desenvolver e utilizar o potencial humano, alinhando capacidades e comportamentos aos objetivos. Não se limita à burocracia de pessoal.",
-    "concept": "Gestão de pessoas e seus processos",
+    "concept": "Gestão de pessoas integra atração, seleção, desenvolvimento, avaliação, recompensas e manutenção dos vínculos de trabalho, alinhando competências e objetivos organizacionais.",
     "examTip": "RH é um sistema integrado, não apenas registros e admissões.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1845,7 +2025,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 1,
     "explanation": "Treinamento é ação estruturada de aprendizagem profissional para desenvolver capacidades necessárias às atividades do trabalho. Não é punição nem simples emissão de certificado.",
-    "concept": "Treinamento, desenvolvimento e aprendizagem",
+    "concept": "Treinamento desenvolve conhecimentos, habilidades e atitudes para necessidades atuais; desenvolvimento amplia capacidades futuras e aprendizagem permite incorporar conhecimentos à prática.",
     "examTip": "Treinamento liga aprendizagem à execução de tarefas.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1883,7 +2063,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "O nível 3 de Kirkpatrick avalia aplicação do aprendizado no trabalho. A chefia e o ambiente devem favorecer a mudança, além de vontade, conhecimento e condições de aplicação.",
-    "concept": "Treinamento, desenvolvimento e aprendizagem",
+    "concept": "Treinamento desenvolve conhecimentos, habilidades e atitudes para necessidades atuais; desenvolvimento amplia capacidades futuras e aprendizagem permite incorporar conhecimentos à prática.",
     "examTip": "Reação, aprendizagem, comportamento e resultados são os quatro níveis.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1921,7 +2101,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 3,
     "explanation": "Benefícios podem resultar de exigência legal ou de iniciativa da organização. Na classificação administrativa adotada pela questão, incluem facilidades e serviços destinados ao bem-estar; a natureza remuneratória de cada verba exige análise jurídica própria.",
-    "concept": "Qualidade de vida e relações no trabalho",
+    "concept": "Qualidade de vida no trabalho envolve condições físicas, psicológicas e relacionais que favoreçam saúde, dignidade, segurança e desempenho sustentável.",
     "examTip": "Não reduza benefícios a salário ou treinamento.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1959,7 +2139,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 4,
     "explanation": "Na classificação logística tradicional, transporte, estoques e pedidos são atividades primárias; armazenagem, movimentação e programação apoiam seu desempenho. A cadeia inclui fluxos entre organizações.",
-    "concept": "Compras, recebimento e armazenagem",
+    "concept": "Compras garantem suprimento; recebimento verifica quantidade e conformidade técnica; armazenagem preserva materiais e facilita localização, movimentação e distribuição.",
     "examTip": "Identifique a classificação clássica de atividades logísticas.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -1997,7 +2177,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "A compra define fontes, quantidades, momento e métodos de aquisição para garantir o abastecimento. Não se confunde com distribuição de produtos acabados.",
-    "concept": "Compras, recebimento e armazenagem",
+    "concept": "Compras garantem suprimento; recebimento verifica quantidade e conformidade técnica; armazenagem preserva materiais e facilita localização, movimentação e distribuição.",
     "examTip": "Aquisição atua na entrada de materiais no sistema logístico.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2035,7 +2215,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "A descentralização aproxima estoque da demanda e pode sustentar níveis de serviço que o transporte não assegura. Produtos de baixo valor e substituíveis podem favorecer essa escolha, a depender dos custos totais.",
-    "concept": "Compras, recebimento e armazenagem",
+    "concept": "Compras garantem suprimento; recebimento verifica quantidade e conformidade técnica; armazenagem preserva materiais e facilita localização, movimentação e distribuição.",
     "examTip": "A localização do estoque equilibra custo e nível de serviço.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2073,7 +2253,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "Layout de armazenagem deve permitir movimentação, segurança, iluminação e expansão. Colocar itens pesados próximos ao piso e leves acima reduz riscos e facilita manuseio.",
-    "concept": "Compras, recebimento e armazenagem",
+    "concept": "Compras garantem suprimento; recebimento verifica quantidade e conformidade técnica; armazenagem preserva materiais e facilita localização, movimentação e distribuição.",
     "examTip": "Priorize segurança e fluxo, não somente ocupação de espaço.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2111,7 +2291,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 1,
     "explanation": "Reversão é retorno do aposentado à atividade nas hipóteses legais: insubsistência dos motivos de aposentadoria por invalidez ou interesse administrativo, observados os requisitos do segundo caso.",
-    "concept": "Ingresso, provimento e vacância",
+    "concept": "Provimento preenche cargo conforme hipótese legal; vacância indica seu desocupamento. Nomeação, posse e exercício são etapas distintas, com prazos e efeitos próprios.",
     "examTip": "Reversão é retorno de aposentado; readaptação decorre de limitação funcional.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2150,7 +2330,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "O prazo para entrar em exercício é de quinze dias a partir da posse; o servidor empossado que não inicia o exercício no prazo é exonerado. O caso não indica causa legal de prorrogação.",
-    "concept": "Ingresso, provimento e vacância",
+    "concept": "Provimento preenche cargo conforme hipótese legal; vacância indica seu desocupamento. Nomeação, posse e exercício são etapas distintas, com prazos e efeitos próprios.",
     "examTip": "Distinguir prazo de posse e prazo de exercício.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2189,7 +2369,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "Ausentar-se durante o expediente sem autorização é proibição funcional sujeita, em regra, a advertência. Sindicância pode resultar em advertência; a prescrição dessa penalidade é de 180 dias.",
-    "concept": "Responsabilidades e acumulação",
+    "concept": "Responsabilidades civil, penal e administrativa possuem pressupostos próprios. Acumulação remunerada de cargos e empregos públicos é vedada como regra, com exceções constitucionais.",
     "examTip": "Relacione proibição, penalidade e prazo prescricional sem confundi-los.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2228,7 +2408,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 1,
     "explanation": "A pena ética prevista para a comissão no Código de Ética federal é censura, fundamentada em parecer. Não se confunde com as penalidades disciplinares do regime estatutário.",
-    "concept": "Responsabilidades e acumulação",
+    "concept": "Responsabilidades civil, penal e administrativa possuem pressupostos próprios. Acumulação remunerada de cargos e empregos públicos é vedada como regra, com exceções constitucionais.",
     "examTip": "Comissão de ética: censura; PAD: regime disciplinar próprio.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2267,7 +2447,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "Entre as variáveis legais para avaliação do quadro de pessoal estão as inovações tecnológicas e a modernização dos processos de trabalho. As outras opções não reproduzem a combinação do dispositivo.",
-    "concept": "Regimes jurídicos e legislação aplicável",
+    "concept": "Regimes jurídicos definem o vínculo e as condições de trabalho dos agentes públicos; servidores estatutários, empregados celetistas e temporários têm regras específicas.",
     "examTip": "Diferencie redimensionamento do quadro e progressão individual na carreira.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2306,7 +2486,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 3,
     "explanation": "Amizade íntima ou inimizade notória é hipótese de suspeição. Interesse na matéria, participação como perito ou testemunha e litígio com interessado são hipóteses de impedimento.",
-    "concept": "Impedimento e suspeição",
+    "concept": "Impedimento decorre de circunstâncias objetivas que comprometem imparcialidade; suspeição relaciona-se, entre outras hipóteses, a amizade íntima ou inimizade notória.",
     "examTip": "Suspeição envolve vínculos subjetivos; impedimento possui hipóteses legais próprias.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2345,7 +2525,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "A instrução pode ocorrer de ofício ou por impulso do órgão, preservada a iniciativa probatória dos interessados. Consulta pública não confere automaticamente condição de interessado; a intimação de diligência tem antecedência mínima de três dias úteis.",
-    "concept": "Fases, instrução e decisão",
+    "concept": "O processo pode iniciar-se de ofício ou a pedido, segue instrução para apurar fatos e deve culminar em decisão expressa e motivada nas hipóteses legais.",
     "examTip": "A instrução reúne os elementos necessários à decisão.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2384,7 +2564,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "Primariedade é a qualidade da informação obtida na fonte, detalhada e sem modificação, distinta da integridade, autenticidade e disponibilidade.",
-    "concept": "Publicidade e eficiência",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Fonte original indica primariedade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2423,7 +2603,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 3,
     "explanation": "No Executivo federal, o regulamento da LAI exige endereço físico ou eletrônico para a resposta. Não se exige exposição dos motivos do pedido, e pessoas jurídicas também podem solicitar informação.",
-    "concept": "Publicidade e eficiência",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Diferencie exigência de contato e exigência de motivação do pedido.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2462,7 +2642,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 4,
     "explanation": "O descumprimento da reserva legal de cargos para pessoas com deficiência, reabilitados ou aprendizes constitui motivo legal de extinção contratual. Alteração societária só configura a hipótese específica se restringir a capacidade de conclusão do contrato.",
-    "concept": "Alterações, sanções e responsabilidades",
+    "concept": "Alterações contratuais e sanções dependem de hipóteses, competência, limites e procedimentos legais; responsabilização exige individualizar a infração e assegurar defesa quando cabível.",
     "examTip": "Diferencie causas atribuíveis ao contratado e motivos alheios à sua culpa.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2501,7 +2681,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "A missão expressa a razão de existir e o propósito institucional. O texto descreve a contribuição permanente da universidade, não uma situação futura desejada ou meta quantificada.",
-    "concept": "Missão, visão e valores",
+    "concept": "Missão expressa a razão de existir; visão descreve o futuro desejado; valores orientam escolhas e condutas institucionais.",
     "examTip": "Missão = propósito; visão = futuro pretendido.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2539,7 +2719,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 3,
     "explanation": "Especialização vertical separa concepção, direção e execução do trabalho na hierarquia; a horizontal divide tarefas e atividades no mesmo nível.",
-    "concept": "Estrutura organizacional e divisão do trabalho",
+    "concept": "Estrutura organizacional distribui trabalho, autoridade e responsabilidade. Especialização aumenta domínio de tarefas, mas exige integração entre funções interdependentes.",
     "examTip": "Vertical diz respeito à autoridade e separação entre planejar e executar.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2577,7 +2757,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "A teoria Y admite que trabalhadores podem assumir responsabilidades, exercer autocontrole e apresentar criatividade e iniciativa. As demais alternativas reproduzem pressupostos da teoria X.",
-    "concept": "Motivação: McGregor e outras abordagens",
+    "concept": "McGregor contrasta pressupostos gerenciais das teorias X e Y. Outras abordagens explicam motivação por expectativas, recompensas percebidas, justiça, necessidades e metas.",
     "examTip": "Teoria X enfatiza controle; Y valoriza autonomia e potencial.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2615,7 +2795,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "Na teoria da equidade, a pessoa compara a razão entre contribuições e recompensas com a de outras pessoas. Injustiça percebida pode alterar motivação e comportamento.",
-    "concept": "Motivação: McGregor e outras abordagens",
+    "concept": "McGregor contrasta pressupostos gerenciais das teorias X e Y. Outras abordagens explicam motivação por expectativas, recompensas percebidas, justiça, necessidades e metas.",
     "examTip": "Comparação social de esforço e recompensa identifica equidade.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2653,7 +2833,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 3,
     "explanation": "A exposição repetida a situações humilhantes e metas abusivas, com degradação das condições de trabalho, caracteriza assédio moral no cenário apresentado.",
-    "concept": "Qualidade de vida e relações no trabalho",
+    "concept": "Qualidade de vida no trabalho envolve condições físicas, psicológicas e relacionais que favoreçam saúde, dignidade, segurança e desempenho sustentável.",
     "examTip": "Repetição e caráter degradante distinguem assédio moral de cobrança regular.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2691,7 +2871,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 4,
     "explanation": "O diálogo competitivo permite desenvolver alternativas para necessidades complexas e selecionar proposta após diálogo com licitantes previamente selecionados. Não basta desejar alternativas; devem existir os requisitos legais da modalidade.",
-    "concept": "Fases e modalidades da licitação",
+    "concept": "A licitação segue fases legais e utiliza modalidades de acordo com o objeto e requisitos, como pregão, concorrência, concurso, leilão e diálogo competitivo.",
     "examTip": "Associe a modalidade à solução complexa que não pode ser especificada adequadamente de início.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2730,7 +2910,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 4,
     "explanation": "Para contratação integrada de obras e serviços, o prazo mínimo de apresentação de propostas é de sessenta dias úteis, conforme a regra específica.",
-    "concept": "Fases e modalidades da licitação",
+    "concept": "A licitação segue fases legais e utiliza modalidades de acordo com o objeto e requisitos, como pregão, concorrência, concurso, leilão e diálogo competitivo.",
     "examTip": "Em prazos de licitação, diferencie regime de execução e dias úteis.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2769,7 +2949,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 1,
     "explanation": "A primeira linha de defesa inclui os agentes e autoridades da governança e da operação. Assessoramento jurídico e controle interno integram a segunda; órgão central de controle interno e tribunal de contas, a terceira.",
-    "concept": "Controle interno e externo",
+    "concept": "Controle interno é exercido dentro de cada Poder; controle externo fiscaliza a atuação por instituições externas competentes, como Legislativo auxiliado pelos tribunais de contas.",
     "examTip": "Primeira linha: quem atua na própria contratação.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2808,7 +2988,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 2,
     "explanation": "Entrevista não diretiva dá ao candidato ampla liberdade de condução das respostas; o entrevistador interfere pouco. A padronizada segue roteiro previamente fixado.",
-    "concept": "Recrutamento, seleção e integração",
+    "concept": "Recrutamento atrai candidatos, seleção identifica os mais adequados e integração socializa os ingressantes. Fontes internas e externas apresentam vantagens e limitações distintas.",
     "examTip": "Grau de direção distingue entrevistas estruturadas e não diretivas.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2846,7 +3026,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 1,
     "explanation": "Eficiência exige qualidade, produtividade, celeridade e uso adequado dos recursos. Não se reduz a rapidez nem elimina o dever de legalidade.",
-    "concept": "Publicidade e eficiência",
+    "concept": "Publicidade favorece transparência e controle, ressalvado sigilo legal; eficiência exige uso adequado dos recursos e qualidade dos resultados. A LAI disciplina acesso e restrições.",
     "examTip": "Eficiência reúne resultado e uso racional de meios.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2885,7 +3065,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 0,
     "explanation": "A interoperabilidade e a promoção de dados abertos integram os princípios do governo digital. A digitalização não exige eliminar o atendimento presencial; linguagem acessível e transparência são valorizadas.",
-    "concept": "Atendimento presencial, telefônico e digital",
+    "concept": "Os canais presencial, telefônico e digital têm recursos distintos; a comunicação deve adaptar linguagem, escuta e orientação ao canal sem perder qualidade e acessibilidade.",
     "examTip": "Governo digital deve facilitar acesso, não criar barreiras.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2924,7 +3104,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 4,
     "explanation": "A acurácia por valor compara o valor dos itens corretos com o valor total dos itens, normalmente em porcentagem. Também existem métricas por quantidade de registros, mas a alternativa D inverte essa razão.",
-    "concept": "Inventário e almoxarifado",
+    "concept": "Almoxarifado recebe, guarda e distribui materiais; inventário confronta existência física e registros para apurar divergências e manter informações confiáveis.",
     "examTip": "Acurácia mede concordância do registro com a situação física.",
     "tipo": "REAL",
     "origem": "REAL",
@@ -2962,7 +3142,7 @@ export const REAL_LOTE_06 = [
     ],
     "answer": 3,
     "explanation": "Horizontalização consiste em adquirir de terceiros parte do que a organização poderia produzir internamente. Pode reduzir custos e aumentar flexibilidade, mas eleva dependência de fornecedores.",
-    "concept": "Compras, recebimento e armazenagem",
+    "concept": "Compras garantem suprimento; recebimento verifica quantidade e conformidade técnica; armazenagem preserva materiais e facilita localização, movimentação e distribuição.",
     "examTip": "Horizontalizar = comprar de terceiros; verticalizar = internalizar.",
     "tipo": "REAL",
     "origem": "REAL",

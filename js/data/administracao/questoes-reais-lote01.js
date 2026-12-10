@@ -1,4 +1,4 @@
-// Lote 01 — UFT/COPESE e UFAC/Instituto ACCESS, 2026. Gabaritos não definitivos fornecidos.
+// Lote 01 — revisão pedagógica incremental; consulte relatorios/REVISAO-PEDAGOGICA.csv.
 export const REAL_LOTE_01 = [
   {
     "id": "Q-REAL-DA-24-UFT-2026-021",
@@ -16,9 +16,9 @@ export const REAL_LOTE_01 = [
       "Os atos de improbidade violam a probidade na organização do Estado e no exercício de suas funções e a integridade do patrimônio público e social apenas da administração pública direta do Poder Executivo."
     ],
     "answer": 2,
-    "explanation": "O mero desempenho da função não basta para caracterizar improbidade; o dolo ilícito é requisito. Referência de estudo: Lei 8.429/1992, art. 1º, §§ 1º–3º.",
-    "concept": "Dolo e responsabilização",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 1º, § 3º, distingue a execução regular das atribuições da conduta dolosa com finalidade ilícita; não se presume improbidade pelo simples exercício do cargo. Contraste importante: A improbidade, na redação vigente, exige dolo; negligência, imprudência ou imperícia isoladas podem ter outras consequências, mas não configuram por si sós improbidade. Referência de estudo: Lei 8.429/1992, art. 1º, §§ 1º–3º.",
+    "concept": "Dolo é a vontade livre e consciente de alcançar o resultado ilícito tipificado; mera voluntariedade, irregularidade ou culpa não bastam para configurar improbidade.",
+    "examTip": "A improbidade, na redação vigente, exige dolo; negligência, imprudência ou imperícia isoladas podem ter outras consequências, mas não configuram por si sós improbidade.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -37,7 +37,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 8.429/1992, art. 1º, §§ 1º–3º"
+    "referenciaLegal": "Lei 8.429/1992, art. 1º, §§ 1º–3º",
+    "optionComments": [
+      "Não atende ao comando. A improbidade, na redação vigente, exige dolo; negligência, imprudência ou imperícia isoladas podem ter outras consequências, mas não configuram por si sós improbidade.",
+      "Não atende ao comando. A definição corresponde ao dolo, que pressupõe vontade consciente de alcançar o resultado ilícito; culpa é violação do dever de cuidado.",
+      "Resposta do gabarito. O art. 1º, § 3º, distingue a execução regular das atribuições da conduta dolosa com finalidade ilícita; não se presume improbidade pelo simples exercício do cargo.",
+      "Não atende ao comando. Os princípios constitucionais do direito administrativo sancionador incidem no sistema da improbidade, inclusive as garantias de defesa e legalidade sancionadora.",
+      "Não atende ao comando. A proteção alcança a administração direta e indireta dos Poderes e entes federativos, não apenas o Executivo federal ou sua estrutura direta."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-UFT-2026-022",
@@ -55,9 +62,9 @@ export const REAL_LOTE_01 = [
       "Todos os itens estão corretos."
     ],
     "answer": 0,
-    "explanation": "I e III são as assertivas acolhidas pelo gabarito. II e IV confundem categorias de improbidade e incluem a modalidade culposa. Referência de estudo: Lei 8.429/1992, arts. 8º–11.",
-    "concept": "Atos de improbidade e requisitos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O item I reproduz o limite patrimonial da sucessão (art. 8º); III exige dolo e efetiva perda patrimonial (art. 10). Ambos são verdadeiros. Contraste importante: II descreve vantagem patrimonial, ligada ao enriquecimento ilícito (art. 9º), e inclui culpa indevidamente. IV confunde violação de princípios com enriquecimento e também admite culpa. Referência de estudo: Lei 8.429/1992, arts. 8º–11.",
+    "concept": "Improbidade distingue enriquecimento ilícito (art. 9º), lesão efetiva ao erário (art. 10) e atentados tipificados a princípios (art. 11), com dolo e demais requisitos legais.",
+    "examTip": "II descreve vantagem patrimonial, ligada ao enriquecimento ilícito (art. 9º), e inclui culpa indevidamente. IV confunde violação de princípios com enriquecimento e também admite culpa.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -76,7 +83,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 8.429/1992, arts. 8º–11"
+    "referenciaLegal": "Lei 8.429/1992, arts. 8º–11",
+    "optionComments": [
+      "Resposta do gabarito. O item I reproduz o limite patrimonial da sucessão (art. 8º); III exige dolo e efetiva perda patrimonial (art. 10). Ambos são verdadeiros.",
+      "Não atende ao comando. II descreve vantagem patrimonial, ligada ao enriquecimento ilícito (art. 9º), e inclui culpa indevidamente. IV confunde violação de princípios com enriquecimento e também admite culpa.",
+      "Não atende ao comando. I limita a reparação ao patrimônio herdado, corretamente; IV erra ao tratar violação de princípios como enriquecimento ilícito e admitir culpa.",
+      "Não atende ao comando. II confunde enriquecimento com atentado aos princípios e admite culpa. III está correto porque exige dano efetivo e comprovado, além do dolo.",
+      "Não atende ao comando. I e III estão corretos; II e IV trocam as categorias dos arts. 9º e 11 e incluem condutas culposas, incompatíveis com a disciplina atual."
+    ]
   },
   {
     "id": "Q-REAL-DA-24-UFT-2026-023",
@@ -94,9 +108,9 @@ export const REAL_LOTE_01 = [
       "Ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento."
     ],
     "answer": 4,
-    "explanation": "O comando pede a INCORRETA: a ordenação de despesa sem autorização está associada à lesão ao erário, não ao rol de atentados aos princípios descrito na questão. Referência de estudo: Lei 8.429/1992, arts. 10 e 11.",
-    "concept": "Atos de improbidade e requisitos",
-    "examTip": "Leia o comando com atenção, especialmente quando solicitar a alternativa incorreta.",
+    "explanation": "Ordenar despesas sem autorização integra a hipótese do art. 10, IX, de lesão ao erário, exigidos dolo e dano efetivo. Por isso é a exceção solicitada. Contraste importante: Negar publicidade injustificadamente é conduta prevista no art. 11, IV; a própria lei ressalva hipóteses legítimas de sigilo. Referência de estudo: Lei 8.429/1992, arts. 10 e 11.",
+    "concept": "Improbidade distingue enriquecimento ilícito (art. 9º), lesão efetiva ao erário (art. 10) e atentados tipificados a princípios (art. 11), com dolo e demais requisitos legais.",
+    "examTip": "Negar publicidade injustificadamente é conduta prevista no art. 11, IV; a própria lei ressalva hipóteses legítimas de sigilo.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -115,7 +129,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 8.429/1992, arts. 10 e 11"
+    "referenciaLegal": "Lei 8.429/1992, arts. 10 e 11",
+    "optionComments": [
+      "Não atende ao comando. Negar publicidade injustificadamente é conduta prevista no art. 11, IV; a própria lei ressalva hipóteses legítimas de sigilo.",
+      "Não atende ao comando. O art. 11, VI, prevê a omissão de prestação de contas quando há condições de fazê-lo e intenção de ocultar irregularidades.",
+      "Não atende ao comando. Frustrar a competição para benefício próprio ou alheio, em violação da imparcialidade, está no art. 11, V; não é qualquer falha procedimental.",
+      "Não atende ao comando. O art. 11, VIII, contempla o descumprimento de normas de parcerias com entidades privadas, observados os requisitos legais de improbidade.",
+      "Resposta do gabarito. Ordenar despesas sem autorização integra a hipótese do art. 10, IX, de lesão ao erário, exigidos dolo e dano efetivo. Por isso é a exceção solicitada."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-UFT-2026-024",
@@ -133,9 +154,9 @@ export const REAL_LOTE_01 = [
       "Para os fins da mencionada lei, considera-se entidade a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta."
     ],
     "answer": 2,
-    "explanation": "A questão cobra a definição de autoridade como agente dotado de poder decisório, não simplesmente qualquer servidor. Referência de estudo: Lei 9.784/1999, art. 1º, § 2º.",
-    "concept": "Fundamentos e princípios da Lei 9.784/1999",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Autoridade é o agente público com poder decisório, nos termos do art. 1º, § 2º, III. Nem todo servidor possui essa competência. Contraste importante: O art. 1º abrange tanto a Administração direta quanto a indireta federal; uma autarquia federal também se submete à lei. Referência de estudo: Lei 9.784/1999, art. 1º, § 2º.",
+    "concept": "A Lei 9.784/1999 estabelece normas básicas do processo administrativo federal, com princípios de legalidade, finalidade, motivação, contraditório, ampla defesa e segurança jurídica.",
+    "examTip": "O art. 1º abrange tanto a Administração direta quanto a indireta federal; uma autarquia federal também se submete à lei.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -154,7 +175,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 9.784/1999, art. 1º, § 2º"
+    "referenciaLegal": "Lei 9.784/1999, art. 1º, § 2º",
+    "optionComments": [
+      "Não atende ao comando. O art. 1º abrange tanto a Administração direta quanto a indireta federal; uma autarquia federal também se submete à lei.",
+      "Não atende ao comando. Legislativo e Judiciário da União estão abrangidos quando exercem função administrativa, como em processos de pessoal e licitações.",
+      "Resposta do gabarito. Autoridade é o agente público com poder decisório, nos termos do art. 1º, § 2º, III. Nem todo servidor possui essa competência.",
+      "Não atende ao comando. Órgão é unidade de atuação integrante da estrutura administrativa, sem personalidade jurídica própria; personalidade é atributo da entidade.",
+      "Não atende ao comando. A descrição se refere a órgão. Entidade é unidade de atuação dotada de personalidade jurídica, como uma autarquia."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-UFT-2026-025",
@@ -172,9 +200,9 @@ export const REAL_LOTE_01 = [
       "Inexistindo competência legal específica para a matéria tratada, o processo administrativo deverá obrigatoriamente ser iniciado perante a autoridade de maior grau hierárquico dentro do órgão competente."
     ],
     "answer": 1,
-    "explanation": "Impedimento exige comunicação e afastamento da atuação; a omissão desse dever tem consequência disciplinar. Referência de estudo: Lei 9.784/1999, arts. 18–19.",
-    "concept": "Impedimento e suspeição",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Interesse direto ou indireto gera impedimento; o agente deve informar a autoridade competente e não atuar, sob pena de falta grave por omissão (arts. 18 e 19). Contraste importante: O art. 13 veda delegar atos normativos, decisões de recursos e matérias de competência exclusiva; a publicação não elimina a vedação. Referência de estudo: Lei 9.784/1999, arts. 18–19.",
+    "concept": "Impedimento decorre de circunstâncias objetivas que comprometem imparcialidade; suspeição relaciona-se, entre outras hipóteses, a amizade íntima ou inimizade notória.",
+    "examTip": "O art. 13 veda delegar atos normativos, decisões de recursos e matérias de competência exclusiva; a publicação não elimina a vedação.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -193,7 +221,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 9.784/1999, arts. 18–19"
+    "referenciaLegal": "Lei 9.784/1999, arts. 18–19",
+    "optionComments": [
+      "Não atende ao comando. O art. 13 veda delegar atos normativos, decisões de recursos e matérias de competência exclusiva; a publicação não elimina a vedação.",
+      "Resposta do gabarito. Interesse direto ou indireto gera impedimento; o agente deve informar a autoridade competente e não atuar, sob pena de falta grave por omissão (arts. 18 e 19).",
+      "Não atende ao comando. Inimizade notória pode gerar suspeição, mas o recurso contra seu indeferimento não tem efeito suspensivo (art. 21).",
+      "Não atende ao comando. Avocação é excepcional, temporária e exige motivos relevantes devidamente justificados (art. 15); não é transferência ordinária de competência.",
+      "Não atende ao comando. Sem competência legal específica, o processo deve iniciar-se perante a autoridade de menor grau hierárquico para decidir (art. 17)."
+    ]
   },
   {
     "id": "Q-REAL-DA-23-UFT-2026-026",
@@ -211,9 +246,9 @@ export const REAL_LOTE_01 = [
       "A LAI estabelece que o sigilo deve ser observado como o preceito geral da Administração Pública, sendo a publicidade tratada apenas como uma exceção legal bem delimitada."
     ],
     "answer": 2,
-    "explanation": "A LAI abrange os órgãos públicos dos Poderes e as Cortes de Contas e Ministério Público. Referência de estudo: Lei 12.527/2011, art. 1º.",
-    "concept": "Recursos e instrumentos de controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 1º inclui Executivo, Legislativo, Cortes de Contas, Judiciário e Ministério Público; o regime também alcança entidades da administração indireta. Contraste importante: A LAI também alcança entidades privadas sem fins lucrativos que recebem recursos públicos para ações de interesse público, no que couber (art. 2º). Referência de estudo: Lei 12.527/2011, art. 1º.",
+    "concept": "Recursos administrativos, transparência, pedidos de informação, denúncias e outras medidas permitem acompanhar, impugnar ou corrigir atos e decisões administrativas, segundo suas regras específicas.",
+    "examTip": "A LAI também alcança entidades privadas sem fins lucrativos que recebem recursos públicos para ações de interesse público, no que couber (art. 2º).",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -232,7 +267,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 12.527/2011, art. 1º"
+    "referenciaLegal": "Lei 12.527/2011, art. 1º",
+    "optionComments": [
+      "Não atende ao comando. A LAI também alcança entidades privadas sem fins lucrativos que recebem recursos públicos para ações de interesse público, no que couber (art. 2º).",
+      "Não atende ao comando. Municípios pequenos têm dispensa específica da divulgação obrigatória na internet, mas permanece a obrigação de divulgar informações orçamentárias e financeiras em tempo real.",
+      "Resposta do gabarito. O art. 1º inclui Executivo, Legislativo, Cortes de Contas, Judiciário e Ministério Público; o regime também alcança entidades da administração indireta.",
+      "Não atende ao comando. A transparência das entidades privadas do art. 2º restringe-se à parcela dos recursos públicos recebidos e à respectiva destinação, não ao patrimônio privado inteiro.",
+      "Não atende ao comando. A publicidade é a regra e o sigilo a exceção, conforme diretriz do art. 3º, I; restrição de acesso precisa de fundamento legal."
+    ]
   },
   {
     "id": "Q-REAL-DA-23-UFT-2026-027",
@@ -250,9 +292,9 @@ export const REAL_LOTE_01 = [
       "O registro de despesas e de repasses financeiros é opcional na transparência ativa, devendo ocorrer apenas se houver requisição expressa do Tribunal de Contas."
     ],
     "answer": 3,
-    "explanation": "Transparência ativa pressupõe divulgação sem solicitação e possibilidade de acesso automatizado em formatos abertos. Referência de estudo: Lei 12.527/2011, art. 8º.",
-    "concept": "Recursos e instrumentos de controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "A disponibilização de dados estruturados e legíveis por máquina possibilita processamento por outros sistemas, conforme art. 8º, § 3º, III. Contraste importante: A LAI favorece formatos abertos e não proprietários para permitir reutilização e análise dos dados, não relatórios fechados exclusivamente. Referência de estudo: Lei 12.527/2011, art. 8º.",
+    "concept": "Recursos administrativos, transparência, pedidos de informação, denúncias e outras medidas permitem acompanhar, impugnar ou corrigir atos e decisões administrativas, segundo suas regras específicas.",
+    "examTip": "A LAI favorece formatos abertos e não proprietários para permitir reutilização e análise dos dados, não relatórios fechados exclusivamente.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -271,7 +313,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 12.527/2011, art. 8º"
+    "referenciaLegal": "Lei 12.527/2011, art. 8º",
+    "optionComments": [
+      "Não atende ao comando. A LAI favorece formatos abertos e não proprietários para permitir reutilização e análise dos dados, não relatórios fechados exclusivamente.",
+      "Não atende ao comando. O art. 8º, § 3º, I, exige ferramenta de pesquisa de conteúdo para acesso objetivo, transparente e claro.",
+      "Não atende ao comando. A acessibilidade dos sítios oficiais é obrigação legal (art. 8º, § 3º, VIII), permitindo acesso por pessoas com deficiência.",
+      "Resposta do gabarito. A disponibilização de dados estruturados e legíveis por máquina possibilita processamento por outros sistemas, conforme art. 8º, § 3º, III.",
+      "Não atende ao comando. Repasses e despesas integram a divulgação ativa mínima do art. 8º, § 1º; não dependem de requisição do Tribunal de Contas."
+    ]
   },
   {
     "id": "Q-REAL-DA-23-UFT-2026-028",
@@ -289,9 +338,9 @@ export const REAL_LOTE_01 = [
       "Para a classificação da informação em determinado grau de sigilo, deve ser utilizado o critério mais restritivo possível, ignorando-se a gravidade do risco ou dano à sociedade."
     ],
     "answer": 1,
-    "explanation": "A questão distingue a regra específica de proteção das autoridades e familiares e os graus gerais de sigilo. Referência de estudo: Lei 12.527/2011, art. 24.",
-    "concept": "Recursos e instrumentos de controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 24, § 2º, estabelece grau reservado até o fim do mandato ou do último mandato em caso de reeleição para informações que ponham em risco as autoridades e familiares citados. Contraste importante: Os prazos gerais são 25 anos (ultrassecreta), 15 (secreta) e 5 (reservada), contados da produção da informação, não os valores indicados. Referência de estudo: Lei 12.527/2011, art. 24.",
+    "concept": "Recursos administrativos, transparência, pedidos de informação, denúncias e outras medidas permitem acompanhar, impugnar ou corrigir atos e decisões administrativas, segundo suas regras específicas.",
+    "examTip": "Os prazos gerais são 25 anos (ultrassecreta), 15 (secreta) e 5 (reservada), contados da produção da informação, não os valores indicados.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -310,7 +359,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 12.527/2011, art. 24"
+    "referenciaLegal": "Lei 12.527/2011, art. 24",
+    "optionComments": [
+      "Não atende ao comando. Os prazos gerais são 25 anos (ultrassecreta), 15 (secreta) e 5 (reservada), contados da produção da informação, não os valores indicados.",
+      "Resposta do gabarito. O art. 24, § 2º, estabelece grau reservado até o fim do mandato ou do último mandato em caso de reeleição para informações que ponham em risco as autoridades e familiares citados.",
+      "Não atende ao comando. Com o decurso do prazo ou ocorrência do evento final, a informação torna-se automaticamente pública (art. 24, § 4º); não se exige novo ato de desclassificação.",
+      "Não atende ao comando. É possível fixar um evento como termo final, desde que ocorra antes do prazo máximo legal (art. 24, § 3º).",
+      "Não atende ao comando. A classificação deve adotar o critério menos restritivo possível, considerando a gravidade do risco e o prazo máximo necessário (art. 24, § 5º)."
+    ]
   },
   {
     "id": "Q-REAL-DA-23-UFT-2026-029",
@@ -328,9 +384,9 @@ export const REAL_LOTE_01 = [
       "As empresas públicas que atuam em regime de concorrência estão isentas de observar qualquer norma da Comissão de Valores Mobiliários (CVM) quando divulgarem suas informações"
     ],
     "answer": 3,
-    "explanation": "A alternativa indicada trata da exceção regulamentar para informações empresariais obtidas em fiscalização econômica cuja divulgação afete a concorrência. Referência de estudo: Decreto 7.724/2012, art. 5º.",
-    "concept": "Recursos e instrumentos de controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "A exceção do art. 5º protege informação empresarial obtida por agência reguladora na fiscalização econômica quando a divulgação pode conferir vantagem competitiva a concorrentes. Contraste importante: Sociedades de economia mista integram o âmbito do decreto; as regras de concorrência podem exigir tratamento específico, não exclusão total. Referência de estudo: Decreto 7.724/2012, art. 5º.",
+    "concept": "Recursos administrativos, transparência, pedidos de informação, denúncias e outras medidas permitem acompanhar, impugnar ou corrigir atos e decisões administrativas, segundo suas regras específicas.",
+    "examTip": "Sociedades de economia mista integram o âmbito do decreto; as regras de concorrência podem exigir tratamento específico, não exclusão total.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -349,7 +405,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Decreto 7.724/2012, art. 5º"
+    "referenciaLegal": "Decreto 7.724/2012, art. 5º",
+    "optionComments": [
+      "Não atende ao comando. Sociedades de economia mista integram o âmbito do decreto; as regras de concorrência podem exigir tratamento específico, não exclusão total.",
+      "Não atende ao comando. Projetos de pesquisa imprescindíveis à segurança da sociedade e do Estado podem estar sujeitos a restrição; não há divulgação irrestrita obrigatória.",
+      "Não atende ao comando. O decreto não afasta hipóteses legais de sigilo fiscal e bancário; requerimento fundamentado não as transforma automaticamente em informação pública.",
+      "Resposta do gabarito. A exceção do art. 5º protege informação empresarial obtida por agência reguladora na fiscalização econômica quando a divulgação pode conferir vantagem competitiva a concorrentes.",
+      "Não atende ao comando. Empresas estatais em concorrência observam normas pertinentes da CVM, preservando competitividade, governança e interesses legalmente protegidos."
+    ]
   },
   {
     "id": "Q-REAL-DA-23-UFT-2026-030",
@@ -367,9 +430,9 @@ export const REAL_LOTE_01 = [
       "O acesso a documentos preparatórios, tais como notas técnicas utilizadas como fundamento de uma tomada de decisão, é franqueado ao público desde o início de sua redação pelo servidor responsável."
     ],
     "answer": 0,
-    "explanation": "Quando não houver acesso imediato, a regra de resposta examinada prevê prazo de até vinte dias. Referência de estudo: Decreto 7.724/2012, art. 15.",
-    "concept": "Recursos e instrumentos de controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 15 prevê resposta em até vinte dias quando o acesso imediato não é possível, inclusive envio ao endereço informado ou indicação de como consultar a informação. Contraste importante: A prorrogação é de dez dias, mediante justificativa e ciência ao requerente, não de trinta dias automática. Referência de estudo: Decreto 7.724/2012, art. 15.",
+    "concept": "Recursos administrativos, transparência, pedidos de informação, denúncias e outras medidas permitem acompanhar, impugnar ou corrigir atos e decisões administrativas, segundo suas regras específicas.",
+    "examTip": "A prorrogação é de dez dias, mediante justificativa e ciência ao requerente, não de trinta dias automática.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -388,7 +451,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Decreto 7.724/2012, art. 15"
+    "referenciaLegal": "Decreto 7.724/2012, art. 15",
+    "optionComments": [
+      "Resposta do gabarito. O art. 15 prevê resposta em até vinte dias quando o acesso imediato não é possível, inclusive envio ao endereço informado ou indicação de como consultar a informação.",
+      "Não atende ao comando. A prorrogação é de dez dias, mediante justificativa e ciência ao requerente, não de trinta dias automática.",
+      "Não atende ao comando. Quando a informação já está disponível em meio universal, o órgão pode indicar como acessá-la, ressalvada declaração de que o interessado não dispõe de meios para fazê-lo.",
+      "Não atende ao comando. A reprodução pode gerar ressarcimento do custo material, com hipóteses de isenção; não autoriza descumprir os prazos de resposta.",
+      "Não atende ao comando. O acesso aos documentos preparatórios que fundamentam decisão é assegurado com a edição do ato decisório, não necessariamente desde o início da redação."
+    ]
   },
   {
     "id": "Q-REAL-ADM-09-UFT-2026-032",
@@ -406,9 +476,9 @@ export const REAL_LOTE_01 = [
       "Workgroup."
     ],
     "answer": 0,
-    "explanation": "Benchmarking compara práticas e resultados com referências de desempenho para identificar oportunidades de melhoria.",
-    "concept": "Qualidade total e melhoria contínua",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Benchmarking compara resultados e práticas com organizações de referência para identificar lacunas e adaptar soluções ao contexto próprio. Contraste importante: Throughput designa a vazão de um processo, isto é, quanto ele entrega em determinado tempo; não é comparação com referências externas.",
+    "concept": "Gestão da qualidade total envolve toda a organização, foco no usuário e melhoria contínua baseada em dados, prevenção de falhas e participação das pessoas.",
+    "examTip": "Throughput designa a vazão de um processo, isto é, quanto ele entrega em determinado tempo; não é comparação com referências externas.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -426,7 +496,14 @@ export const REAL_LOTE_01 = [
       "pagina": "9",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Benchmarking compara resultados e práticas com organizações de referência para identificar lacunas e adaptar soluções ao contexto próprio.",
+      "Não atende ao comando. Throughput designa a vazão de um processo, isto é, quanto ele entrega em determinado tempo; não é comparação com referências externas.",
+      "Não atende ao comando. BPM é uma abordagem ampla de gestão e melhoria de processos, da identificação ao monitoramento; benchmarking pode ser uma ferramenta dentro dela.",
+      "Não atende ao comando. Workflow representa ou automatiza o fluxo de tarefas, suas etapas e responsáveis; não pressupõe comparação com organizações de excelência.",
+      "Não atende ao comando. Workgroup é grupo de trabalho que coopera em atividades ou projetos, e não um método de comparação de indicadores."
+    ]
   },
   {
     "id": "Q-REAL-ADM-11-UFT-2026-033",
@@ -444,9 +521,9 @@ export const REAL_LOTE_01 = [
       "A gestão por processos exige a habilidade de pensar criativamente e responder com flexibilidade aos novos desafios impostos pela organização onde são promovidos."
     ],
     "answer": 2,
-    "explanation": "A gestão por processos busca eliminar atividades sem valor agregado e distribuir responsabilidades em função do fluxo de trabalho.",
-    "concept": "Gestão por processos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Eliminar atividades sem valor agregado e atribuir responsabilidade sobre o processo a quem o executa favorece autonomia, integração e melhoria contínua. Contraste importante: Valorizar o funcionário é relevante, mas a gestão por processos estrutura o trabalho em torno do fluxo de valor, não de cada pessoa como base da estrutura.",
+    "concept": "Gestão por processos orienta a organização para fluxos ponta a ponta, integrando unidades, atribuindo responsabilidades e melhorando o valor entregue ao usuário.",
+    "examTip": "Valorizar o funcionário é relevante, mas a gestão por processos estrutura o trabalho em torno do fluxo de valor, não de cada pessoa como base da estrutura.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -464,7 +541,14 @@ export const REAL_LOTE_01 = [
       "pagina": "9",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Valorizar o funcionário é relevante, mas a gestão por processos estrutura o trabalho em torno do fluxo de valor, não de cada pessoa como base da estrutura.",
+      "Não atende ao comando. O fluxo ponta a ponta conecta fornecedores, atividades e clientes; atuar isoladamente reproduz silos e compromete a entrega.",
+      "Resposta do gabarito. Eliminar atividades sem valor agregado e atribuir responsabilidade sobre o processo a quem o executa favorece autonomia, integração e melhoria contínua.",
+      "Não atende ao comando. Organizar-se em torno de tarefas ou funções isoladas é característico da visão funcional; BPM integra essas tarefas em processos transversais.",
+      "Não atende ao comando. Criatividade e flexibilidade são competências úteis a várias abordagens gerenciais; o princípio específico solicitado é a orientação do fluxo ao valor entregue ao cliente."
+    ]
   },
   {
     "id": "Q-REAL-ADM-12-UFT-2026-037",
@@ -482,9 +566,9 @@ export const REAL_LOTE_01 = [
       "Apenas as afirmativas II e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "Atendimento humanizado, resolutivo, inclusivo e eficiente reúne as quatro dimensões descritas; todas são consideradas corretas.",
-    "concept": "Qualidade e princípios do atendimento ao cidadão",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "As quatro dimensões se complementam: I acolhe e escuta, II resolve demandas, III inclui diferentes perfis e IV identifica e encaminha corretamente com agilidade. Contraste importante: I e III são verdadeiras: escuta e inclusão qualificam o atendimento; porém II também é correta ao buscar resolução no primeiro contato, e IV ao exigir encaminhamento eficiente.",
+    "concept": "Atendimento de qualidade combina respeito, presteza, informações corretas, resolutividade e tratamento impessoal, considerando as necessidades do cidadão e as exigências legais.",
+    "examTip": "I e III são verdadeiras: escuta e inclusão qualificam o atendimento; porém II também é correta ao buscar resolução no primeiro contato, e IV ao exigir encaminhamento eficiente.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -502,7 +586,14 @@ export const REAL_LOTE_01 = [
       "pagina": "10",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. I e III são verdadeiras: escuta e inclusão qualificam o atendimento; porém II também é correta ao buscar resolução no primeiro contato, e IV ao exigir encaminhamento eficiente.",
+      "Não atende ao comando. III e IV reconhecem inclusão e eficiência, mas omitem a personalização acolhedora (I) e a busca de solução sem transferências desnecessárias (II).",
+      "Não atende ao comando. I e II tratam de acolhimento e resolutividade; faltam III, respeito à diversidade, e IV, rapidez com encaminhamento adequado.",
+      "Resposta do gabarito. As quatro dimensões se complementam: I acolhe e escuta, II resolve demandas, III inclui diferentes perfis e IV identifica e encaminha corretamente com agilidade.",
+      "Não atende ao comando. II e IV são verdadeiras, mas atendimento de qualidade também depende da escuta humanizada (I) e do tratamento inclusivo (III)."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-UFT-2026-038",
@@ -520,9 +611,9 @@ export const REAL_LOTE_01 = [
       "Todas as afirmativas estão corretas."
     ],
     "answer": 4,
-    "explanation": "A comunicação formal organiza os canais oficiais; a informal complementa as trocas e pode trazer agilidade. As quatro afirmações são aceitas.",
-    "concept": "Comunicação formal, informal e fluxos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "I distingue controle dos canais; II destaca agilidade informal; III explica os riscos de lacunas oficiais; IV reúne a complementaridade entre os dois tipos de comunicação. Contraste importante: I está correta porque os canais oficiais são estruturados pela gestão; omite II (agilidade), III (risco de boatos) e IV (complementaridade).",
+    "concept": "Comunicação formal segue canais institucionais; informal surge das relações espontâneas. Fluxos podem ser descendentes, ascendentes, horizontais ou diagonais.",
+    "examTip": "I está correta porque os canais oficiais são estruturados pela gestão; omite II (agilidade), III (risco de boatos) e IV (complementaridade).",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -540,7 +631,14 @@ export const REAL_LOTE_01 = [
       "pagina": "10",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. I está correta porque os canais oficiais são estruturados pela gestão; omite II (agilidade), III (risco de boatos) e IV (complementaridade).",
+      "Não atende ao comando. II está correta pois as trocas espontâneas costumam ser rápidas, mas não é a única: controle, equilíbrio e interdependência também são descritos adequadamente.",
+      "Não atende ao comando. III é verdadeira porque a falta de informação oficial pode favorecer rumores. As características de controle, velocidade e complementaridade também são verdadeiras.",
+      "Não atende ao comando. IV está correta: os fluxos oficiais estruturam e os informais facilitam a colaboração; I, II e III também se sustentam.",
+      "Resposta do gabarito. I distingue controle dos canais; II destaca agilidade informal; III explica os riscos de lacunas oficiais; IV reúne a complementaridade entre os dois tipos de comunicação."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-UFT-2026-040",
@@ -558,9 +656,9 @@ export const REAL_LOTE_01 = [
       "Examinar exclusivamente o estado da embalagem externa pois, a sua avaria pode inviabilizar o uso do produto."
     ],
     "answer": 1,
-    "explanation": "Conferência qualitativa verifica conformidade com requisitos técnicos; conferência quantitativa verifica quantidades.",
-    "concept": "Compras, recebimento e armazenagem",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "A conferência qualitativa compara características, condições e especificações técnicas do material recebido com o que foi contratado. Contraste importante: Contar unidades e comparar com o pedido ou a nota fiscal é conferência quantitativa; não permite saber se o produto tem a qualidade exigida.",
+    "concept": "Compras garantem suprimento; recebimento verifica quantidade e conformidade técnica; armazenagem preserva materiais e facilita localização, movimentação e distribuição.",
+    "examTip": "Contar unidades e comparar com o pedido ou a nota fiscal é conferência quantitativa; não permite saber se o produto tem a qualidade exigida.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -578,7 +676,14 @@ export const REAL_LOTE_01 = [
       "pagina": "11",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Contar unidades e comparar com o pedido ou a nota fiscal é conferência quantitativa; não permite saber se o produto tem a qualidade exigida.",
+      "Resposta do gabarito. A conferência qualitativa compara características, condições e especificações técnicas do material recebido com o que foi contratado.",
+      "Não atende ao comando. Comparar preços é atividade de pesquisa de mercado ou controle comercial; não verifica conformidade técnica do material entregue.",
+      "Não atende ao comando. A pontualidade se relaciona ao cumprimento do prazo contratual; um material entregue no prazo pode ainda ser inadequado tecnicamente.",
+      "Não atende ao comando. Inspecionar embalagens ajuda a detectar avarias, mas não esgota a conferência qualitativa, que abrange o próprio material e suas especificações."
+    ]
   },
   {
     "id": "Q-REAL-ADM-01-UFT-2026-041",
@@ -596,9 +701,9 @@ export const REAL_LOTE_01 = [
       "Define-se como o conjunto de normas técnicas para o exercício profissional do administrador, de modo que os objetivos do trabalho sejam alcançados."
     ],
     "answer": 1,
-    "explanation": "A administração coordena recursos e pessoas por meio de planejamento, organização, direção e controle para alcançar objetivos.",
-    "concept": "Conceito de Administração e organizações",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "PODC integra planejamento de objetivos, organização de recursos, direção de pessoas e controle de resultados, buscando eficiência e eficácia. Contraste importante: A administração coordena pessoas e outros recursos em organizações públicas e privadas; não é apenas supervisão de trabalhadores.",
+    "concept": "Administração é a coordenação de pessoas, recursos e atividades para alcançar objetivos organizacionais com eficiência e eficácia.",
+    "examTip": "A administração coordena pessoas e outros recursos em organizações públicas e privadas; não é apenas supervisão de trabalhadores.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -616,7 +721,14 @@ export const REAL_LOTE_01 = [
       "pagina": "11",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. A administração coordena pessoas e outros recursos em organizações públicas e privadas; não é apenas supervisão de trabalhadores.",
+      "Resposta do gabarito. PODC integra planejamento de objetivos, organização de recursos, direção de pessoas e controle de resultados, buscando eficiência e eficácia.",
+      "Não atende ao comando. A gestão financeira é uma área funcional; administração também envolve pessoas, operações, materiais e decisões de curto e longo prazo.",
+      "Não atende ao comando. Comportamento individual é objeto de estudo da psicologia e do comportamento organizacional; a administração considera também grupos, estruturas e recursos.",
+      "Não atende ao comando. Normas profissionais orientam o exercício da atividade, mas não definem a administração como processo integrado de gestão de recursos e objetivos."
+    ]
   },
   {
     "id": "Q-REAL-ADM-06-UFT-2026-042",
@@ -634,9 +746,9 @@ export const REAL_LOTE_01 = [
       "Aplica-se somente a operações financeiras, não servindo às atividades da área de gestão de pessoas."
     ],
     "answer": 2,
-    "explanation": "Controle compara resultados com padrões planejados e permite corrigir desvios.",
-    "concept": "Conceito, objetivos e etapas do controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O controle mede desempenho, compara com o padrão previsto e corrige desvios, alimentando o próximo ciclo de planejamento. Contraste importante: Sanções podem ocorrer em situações específicas, mas controle é acompanhamento de resultados e correção de desvios, não punição como finalidade.",
+    "concept": "Controle estabelece padrões, mede desempenho, compara resultados com o previsto e promove correções. Pode atuar antes, durante ou após a execução.",
+    "examTip": "Sanções podem ocorrer em situações específicas, mas controle é acompanhamento de resultados e correção de desvios, não punição como finalidade.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -654,7 +766,14 @@ export const REAL_LOTE_01 = [
       "pagina": "11",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Sanções podem ocorrer em situações específicas, mas controle é acompanhamento de resultados e correção de desvios, não punição como finalidade.",
+      "Não atende ao comando. O planejamento fornece metas e padrões de comparação ao controle; separar os dois elimina o referencial para avaliar resultados.",
+      "Resposta do gabarito. O controle mede desempenho, compara com o padrão previsto e corrige desvios, alimentando o próximo ciclo de planejamento.",
+      "Não atende ao comando. Controle pode ocorrer antes, durante e depois da execução; restringi-lo ao fim do exercício impede intervenções preventivas ou tempestivas.",
+      "Não atende ao comando. Controle também se aplica a pessoal, qualidade, materiais e serviços; não é restrito às finanças."
+    ]
   },
   {
     "id": "Q-REAL-ADM-11-UFT-2026-043",
@@ -672,9 +791,9 @@ export const REAL_LOTE_01 = [
       "Estudar e melhorar continuamente as estruturas, os processos e os métodos de trabalho da organização"
     ],
     "answer": 4,
-    "explanation": "OSM concentra-se no estudo e aperfeiçoamento de estruturas, métodos e processos de trabalho.",
-    "concept": "Gargalos e melhoria de processos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Organização, Sistemas e Métodos estuda estruturas, fluxos e procedimentos para eliminar gargalos, racionalizar tarefas e melhorar continuamente os processos. Contraste importante: Controle da folha de pagamento verifica remuneração e descontos, atividade de pessoal ou financeira; OSM estuda estruturas e processos de toda a organização.",
+    "concept": "Gargalo é uma restrição que limita o desempenho do fluxo. Melhorar processos exige identificar causas, eliminar retrabalho e desperdícios e acompanhar resultados.",
+    "examTip": "Controle da folha de pagamento verifica remuneração e descontos, atividade de pessoal ou financeira; OSM estuda estruturas e processos de toda a organização.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -692,7 +811,14 @@ export const REAL_LOTE_01 = [
       "pagina": "11",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Controle da folha de pagamento verifica remuneração e descontos, atividade de pessoal ou financeira; OSM estuda estruturas e processos de toda a organização.",
+      "Não atende ao comando. Relações externas e política institucional dizem respeito à estratégia e articulação da organização, não ao núcleo de OSM.",
+      "Não atende ao comando. Seleção de fornecedores corresponde à função de compras e contratação; OSM pode estudar esse fluxo, mas não é sinônimo de licitação.",
+      "Não atende ao comando. Auditoria externa examina contas e conformidade por instância independente; OSM atua principalmente no desenho e melhoria do trabalho.",
+      "Resposta do gabarito. Organização, Sistemas e Métodos estuda estruturas, fluxos e procedimentos para eliminar gargalos, racionalizar tarefas e melhorar continuamente os processos."
+    ]
   },
   {
     "id": "Q-REAL-ADM-11-UFT-2026-044",
@@ -710,9 +836,9 @@ export const REAL_LOTE_01 = [
       "Um diagnóstico financeiro periódico que serve para acompanhar a rentabilidade da organização."
     ],
     "answer": 0,
-    "explanation": "Processo é um conjunto articulado de atividades que transforma entradas em entregas de valor.",
-    "concept": "Processos, atividades, tarefas e procedimentos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Processo é fluxo integrado de atividades que transforma entradas em produtos ou serviços úteis ao cliente ou cidadão, com resultado identificável. Contraste importante: Um documento pode ser entrada, saída ou registro de uma etapa, mas não constitui por si só todo o processo.",
+    "concept": "Processo reúne atividades que transformam entradas em resultados; atividade reúne tarefas; procedimento estabelece como executar o trabalho de maneira consistente.",
+    "examTip": "Um documento pode ser entrada, saída ou registro de uma etapa, mas não constitui por si só todo o processo.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -730,7 +856,14 @@ export const REAL_LOTE_01 = [
       "pagina": "12",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Processo é fluxo integrado de atividades que transforma entradas em produtos ou serviços úteis ao cliente ou cidadão, com resultado identificável.",
+      "Não atende ao comando. Um documento pode ser entrada, saída ou registro de uma etapa, mas não constitui por si só todo o processo.",
+      "Não atende ao comando. Hierarquia e atribuições definem estrutura organizacional; processos podem atravessar várias unidades dessa estrutura.",
+      "Não atende ao comando. Decisões estratégicas podem orientar processos, mas processo inclui todas as atividades necessárias à entrega, não apenas decisões da cúpula.",
+      "Não atende ao comando. Diagnóstico financeiro é uma atividade de avaliação; o conceito de processo é mais amplo e inclui atividades finalísticas e de apoio."
+    ]
   },
   {
     "id": "Q-REAL-AP-14-UFT-2026-045",
@@ -748,9 +881,9 @@ export const REAL_LOTE_01 = [
       "Apenas as afirmativas II e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "Governabilidade corresponde às condições políticas, governança à capacidade institucional e accountability à prestação de contas e responsabilização. III inverte os conceitos.",
-    "concept": "Reformas administrativas e gestão pública brasileira",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "I trata das condições políticas, II da capacidade institucional de implementar e avaliar políticas, e IV da transparência e responsabilização. III inverte os dois primeiros conceitos. Contraste importante: I está correta: governabilidade é condição política para governar. III inverte os conceitos ao atribuir a capacidade técnica à governabilidade.",
+    "concept": "Reformas administrativas brasileiras buscaram superar práticas patrimonialistas, profissionalizar estruturas burocráticas e incorporar gestão por resultados, com coexistência de características dos modelos.",
+    "examTip": "I está correta: governabilidade é condição política para governar. III inverte os conceitos ao atribuir a capacidade técnica à governabilidade.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -768,7 +901,14 @@ export const REAL_LOTE_01 = [
       "pagina": "12",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. I está correta: governabilidade é condição política para governar. III inverte os conceitos ao atribuir a capacidade técnica à governabilidade.",
+      "Não atende ao comando. III troca governança e governabilidade; IV está correta porque accountability envolve prestar contas, transparência e responsabilização.",
+      "Não atende ao comando. I e II estão corretas, mas a IV também é verdadeira: accountability acrescenta prestação de contas e consequências por irregularidades.",
+      "Resposta do gabarito. I trata das condições políticas, II da capacidade institucional de implementar e avaliar políticas, e IV da transparência e responsabilização. III inverte os dois primeiros conceitos.",
+      "Não atende ao comando. II e IV são verdadeiras, mas I também é correta ao distinguir condições políticas de exercício do poder da capacidade gerencial."
+    ]
   },
   {
     "id": "Q-REAL-DA-21-UFT-2026-048",
@@ -786,9 +926,9 @@ export const REAL_LOTE_01 = [
       "contratação direta, sem qualquer tipo de disputa entre atores interessados."
     ],
     "answer": 2,
-    "explanation": "O pregão destina-se a bens e serviços comuns, não à seleção artística, alienação ou contratação direta. Referência de estudo: Lei 14.133/2021, arts. 6º e 29.",
-    "concept": "Fases e modalidades da licitação",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Pregão é modalidade obrigatória para bens e serviços comuns, definidos por padrões de desempenho e qualidade objetivamente especificáveis no edital. Contraste importante: Obras de grande vulto e elevada complexidade não são bens ou serviços comuns; a concorrência pode ser utilizada para obras e serviços especiais de engenharia. Referência de estudo: Lei 14.133/2021, arts. 6º e 29.",
+    "concept": "A licitação segue fases legais e utiliza modalidades de acordo com o objeto e requisitos, como pregão, concorrência, concurso, leilão e diálogo competitivo.",
+    "examTip": "Obras de grande vulto e elevada complexidade não são bens ou serviços comuns; a concorrência pode ser utilizada para obras e serviços especiais de engenharia.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -807,7 +947,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
     },
-    "referenciaLegal": "Lei 14.133/2021, arts. 6º e 29"
+    "referenciaLegal": "Lei 14.133/2021, arts. 6º e 29",
+    "optionComments": [
+      "Não atende ao comando. Obras de grande vulto e elevada complexidade não são bens ou serviços comuns; a concorrência pode ser utilizada para obras e serviços especiais de engenharia.",
+      "Não atende ao comando. Alienação de imóveis, observados os requisitos legais, é objeto do leilão, não do pregão.",
+      "Resposta do gabarito. Pregão é modalidade obrigatória para bens e serviços comuns, definidos por padrões de desempenho e qualidade objetivamente especificáveis no edital.",
+      "Não atende ao comando. Concurso seleciona trabalho técnico, científico ou artístico mediante prêmio ou remuneração; pregão tem objeto distinto.",
+      "Não atende ao comando. Dispensa e inexigibilidade são hipóteses de contratação direta, não modalidades licitatórias. O pregão envolve disputa."
+    ]
   },
   {
     "id": "Q-REAL-ADM-04-UFT-2026-049",
@@ -825,9 +972,9 @@ export const REAL_LOTE_01 = [
       "Apresentar o cronograma das atividades anuais, com seus respectivos prazos, custos e á i"
     ],
     "answer": 1,
-    "explanation": "Organograma representa a estrutura formal e hierarquia; fluxograma representa etapas do processo.",
-    "concept": "Estruturas organizacionais e organogramas",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Organograma representa unidades, níveis e vínculos formais de autoridade e subordinação, permitindo visualizar a estrutura organizacional. Contraste importante: A descrição detalhada de rotinas é função de manuais ou fluxogramas de procedimentos, não do organograma.",
+    "concept": "Estruturas funcionais agrupam especialidades, divisionais agrupam entregas ou mercados, e matriciais combinam dimensões funcionais e de projeto. Organograma representa relações formais.",
+    "examTip": "A descrição detalhada de rotinas é função de manuais ou fluxogramas de procedimentos, não do organograma.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -845,7 +992,14 @@ export const REAL_LOTE_01 = [
       "pagina": "12",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. A descrição detalhada de rotinas é função de manuais ou fluxogramas de procedimentos, não do organograma.",
+      "Resposta do gabarito. Organograma representa unidades, níveis e vínculos formais de autoridade e subordinação, permitindo visualizar a estrutura organizacional.",
+      "Não atende ao comando. Manual detalha regras e procedimentos; o organograma é uma representação da estrutura e não substitui esse detalhamento.",
+      "Não atende ao comando. Fluxos informais surgem das relações interpessoais e podem ser mapeados por sociogramas; o organograma apresenta relações formais.",
+      "Não atende ao comando. Cronogramas representam atividades e prazos; o trecho final da alternativa está truncado no TXT, mas não altera a distinção essencial com organograma."
+    ]
   },
   {
     "id": "Q-REAL-ADM-11-UFT-2026-050",
@@ -863,9 +1017,9 @@ export const REAL_LOTE_01 = [
       "Gestão de pessoas (recursos humanos) dos órgãos que constituem a estrutura da gestão."
     ],
     "answer": 4,
-    "explanation": "A gestão de pessoas sustenta as atividades finalísticas: é um exemplo de processo de apoio ou área-meio.",
-    "concept": "Processos finalísticos e de apoio",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Gestão de pessoas fornece suporte aos setores que realizam as entregas institucionais, sendo atividade-meio; por exemplo, administrar férias e folha de pagamento. Contraste importante: Atendimento em UPA concretiza a missão de prestação de saúde pública; é atividade-fim.",
+    "concept": "Processos finalísticos entregam diretamente a missão institucional ao usuário; processos de apoio fornecem recursos e suporte para que os finalísticos funcionem.",
+    "examTip": "Atendimento em UPA concretiza a missão de prestação de saúde pública; é atividade-fim.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "COPESE/UFT",
@@ -883,7 +1037,14 @@ export const REAL_LOTE_01 = [
       "pagina": "13",
       "transcricao": "lote3_uft_2026_questoes_completas.txt",
       "situacao": "PROVISÓRIO"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Atendimento em UPA concretiza a missão de prestação de saúde pública; é atividade-fim.",
+      "Não atende ao comando. Conceder benefícios previdenciários é a entrega principal do órgão previdenciário aos segurados, portanto atividade-fim.",
+      "Não atende ao comando. Oferta de educação realiza diretamente a finalidade institucional das escolas, caracterizando atividade-fim.",
+      "Não atende ao comando. Fiscalização ambiental concretiza atribuição finalística dos órgãos de proteção ambiental.",
+      "Resposta do gabarito. Gestão de pessoas fornece suporte aos setores que realizam as entregas institucionais, sendo atividade-meio; por exemplo, administrar férias e folha de pagamento."
+    ]
   },
   {
     "id": "Q-REAL-DA-21-UFAC-2026-021",
@@ -901,9 +1062,9 @@ export const REAL_LOTE_01 = [
       "O processo licitatório admite, em situações de relevante interesse público devidamente motivado, flexibilização da economicidade, desde que preservada a legalidade e a justificativa da contratação."
     ],
     "answer": 1,
-    "explanation": "A questão cobra objetivos do processo licitatório: resultado mais vantajoso e desenvolvimento nacional sustentável. Referência de estudo: Lei 14.133/2021, art. 11.",
-    "concept": "Fundamentos e princípios da Lei 14.133/2021",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 11, I e IV, combina obtenção do resultado de contratação mais vantajoso com incentivo à inovação e ao desenvolvimento nacional sustentável. Contraste importante: Menor preço nominal não equivale necessariamente ao resultado mais vantajoso: a lei considera o ciclo de vida do objeto e estabelece o desenvolvimento sustentável como objetivo. Referência de estudo: Lei 14.133/2021, art. 11.",
+    "concept": "A Lei 14.133/2021 estabelece princípios e objetivos das contratações, como planejamento, isonomia, competição, julgamento objetivo, vantajosidade e desenvolvimento nacional sustentável.",
+    "examTip": "Menor preço nominal não equivale necessariamente ao resultado mais vantajoso: a lei considera o ciclo de vida do objeto e estabelece o desenvolvimento sustentável como objetivo.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -922,7 +1083,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Lei 14.133/2021, art. 11"
+    "referenciaLegal": "Lei 14.133/2021, art. 11",
+    "optionComments": [
+      "Não atende ao comando. Menor preço nominal não equivale necessariamente ao resultado mais vantajoso: a lei considera o ciclo de vida do objeto e estabelece o desenvolvimento sustentável como objetivo.",
+      "Resposta do gabarito. O art. 11, I e IV, combina obtenção do resultado de contratação mais vantajoso com incentivo à inovação e ao desenvolvimento nacional sustentável.",
+      "Não atende ao comando. Celeridade é princípio, mas não substitui a análise de vantajosidade, que envolve qualidade, custo e adequação ao interesse público.",
+      "Não atende ao comando. A justa competição deve coexistir com a seleção da melhor proposta; ampliar a disputa não permite sacrificar a vantajosidade.",
+      "Não atende ao comando. Economicidade é princípio legal, não uma exigência genericamente afastável mediante motivação por interesse público."
+    ]
   },
   {
     "id": "Q-REAL-DA-17-UFAC-2026-023",
@@ -940,9 +1108,9 @@ export const REAL_LOTE_01 = [
       "V, V, V, F."
     ],
     "answer": 2,
-    "explanation": "O gabarito estabelece a sequência V, F, V, V. Ética funcional não se reduz à legalidade formal; o julgamento moral da conduta também importa. Referência de estudo: Decreto 1.171/1994.",
-    "concept": "Direitos, deveres e proibições",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "I é verdadeiro pelos primados éticos; II é falso porque a moralidade não é irrelevante; III e IV são verdadeiros pela exigência de honestidade e atendimento diligente. Contraste importante: A sequência erra o primeiro item: dignidade, decoro, zelo, eficácia e consciência moral são primados expressos. Os demais julgamentos coincidem com o Código de Ética. Referência de estudo: Decreto 1.171/1994.",
+    "concept": "O regime funcional define direitos, vantagens, deveres e proibições. Infrações exigem apuração e sanções previstas em lei, respeitadas as garantias processuais aplicáveis.",
+    "examTip": "A sequência erra o primeiro item: dignidade, decoro, zelo, eficácia e consciência moral são primados expressos. Os demais julgamentos coincidem com o Código de Ética.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -961,7 +1129,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Decreto 1.171/1994"
+    "referenciaLegal": "Decreto 1.171/1994",
+    "optionComments": [
+      "Não atende ao comando. A sequência erra o primeiro item: dignidade, decoro, zelo, eficácia e consciência moral são primados expressos. Os demais julgamentos coincidem com o Código de Ética.",
+      "Não atende ao comando. Erra o terceiro item, pois o servidor deve distinguir não só legal e ilegal, mas honesto e desonesto. A ética complementa a legalidade.",
+      "Resposta do gabarito. I é verdadeiro pelos primados éticos; II é falso porque a moralidade não é irrelevante; III e IV são verdadeiros pela exigência de honestidade e atendimento diligente.",
+      "Não atende ao comando. I é verdadeiro e II falso; IV também é verdadeiro, pois presteza, urbanidade e vedação de retardar serviço integram deveres éticos.",
+      "Não atende ao comando. II é falso porque legalidade não dispensa avaliação ética; IV é verdadeiro pela obrigação de atendimento diligente e respeitoso."
+    ]
   },
   {
     "id": "Q-REAL-DA-22-UFAC-2026-024",
@@ -979,9 +1154,9 @@ export const REAL_LOTE_01 = [
       "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso nos casos de dolo ou culpa."
     ],
     "answer": 4,
-    "explanation": "A responsabilidade perante terceiros e o direito regressivo contra o agente são planos distintos; a regressão depende de dolo ou culpa. Referência de estudo: CF/1988, art. 37, § 6º.",
-    "concept": "Responsabilidade objetiva e teoria do risco administrativo",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "A vítima deve demonstrar dano e nexo com atuação do agente nessa qualidade. A pessoa jurídica responde objetivamente e pode exercer regresso se houver dolo ou culpa. Contraste importante: A responsabilidade objetiva da pessoa jurídica não exige prova de culpa do agente perante a vítima; o direito regressivo tem fundamento próprio no dolo ou culpa. Referência de estudo: CF/1988, art. 37, § 6º.",
+    "concept": "Na responsabilidade objetiva por risco administrativo, dano e nexo causal com atuação do agente nessa qualidade fundamentam indenização sem exigir prova de culpa, ressalvadas hipóteses específicas.",
+    "examTip": "A responsabilidade objetiva da pessoa jurídica não exige prova de culpa do agente perante a vítima; o direito regressivo tem fundamento próprio no dolo ou culpa.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1000,7 +1175,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "CF/1988, art. 37, § 6º"
+    "referenciaLegal": "CF/1988, art. 37, § 6º",
+    "optionComments": [
+      "Não atende ao comando. A responsabilidade objetiva da pessoa jurídica não exige prova de culpa do agente perante a vítima; o direito regressivo tem fundamento próprio no dolo ou culpa.",
+      "Não atende ao comando. A Constituição prevê responsabilidade objetiva das pessoas jurídicas de direito público e das privadas prestadoras de serviço público, sem exigir culpa administrativa como regra.",
+      "Não atende ao comando. Dolo não é requisito para indenização objetiva; na relação regressiva, tanto dolo como culpa podem justificar a responsabilização do agente.",
+      "Não atende ao comando. Entidades privadas prestadoras de serviços públicos também estão abrangidas pelo art. 37, § 6º; sua personalidade privada não exclui o regime constitucional.",
+      "Resposta do gabarito. A vítima deve demonstrar dano e nexo com atuação do agente nessa qualidade. A pessoa jurídica responde objetivamente e pode exercer regresso se houver dolo ou culpa."
+    ]
   },
   {
     "id": "Q-REAL-DA-16-UFAC-2026-025",
@@ -1018,9 +1200,9 @@ export const REAL_LOTE_01 = [
       "Somente por lei específica poderá ser criada empresa pública e fundação, enquanto autarquia e sociedade de economia mista dependem de autorização legislativa genérica posterior, cabendo à lei complementar estabelecer suas áreas de atuação."
     ],
     "answer": 1,
-    "explanation": "A questão distingue criação direta de autarquia por lei específica da autorização legal para instituição das demais entidades mencionadas. Referência de estudo: CF/1988, art. 37, XIX.",
-    "concept": "Autarquias e fundações públicas",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 37, XIX, exige lei específica para criar autarquia e autorizar empresa pública, sociedade de economia mista e fundação; lei complementar define áreas de atuação fundacional. Contraste importante: A sociedade de economia mista tem instituição autorizada por lei; autarquia é criada diretamente por lei específica. Áreas de atuação fundacional cabem à lei complementar. Referência de estudo: CF/1988, art. 37, XIX.",
+    "concept": "Autarquia é entidade de direito público criada por lei específica; fundações públicas têm patrimônio destinado a finalidade pública não lucrativa, sob regime jurídico próprio.",
+    "examTip": "A sociedade de economia mista tem instituição autorizada por lei; autarquia é criada diretamente por lei específica. Áreas de atuação fundacional cabem à lei complementar.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1039,7 +1221,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "CF/1988, art. 37, XIX"
+    "referenciaLegal": "CF/1988, art. 37, XIX",
+    "optionComments": [
+      "Não atende ao comando. A sociedade de economia mista tem instituição autorizada por lei; autarquia é criada diretamente por lei específica. Áreas de atuação fundacional cabem à lei complementar.",
+      "Resposta do gabarito. O art. 37, XIX, exige lei específica para criar autarquia e autorizar empresa pública, sociedade de economia mista e fundação; lei complementar define áreas de atuação fundacional.",
+      "Não atende ao comando. A Constituição exige lei específica, não necessariamente complementar, para criação da autarquia; decreto não substitui autorização legislativa para estatais.",
+      "Não atende ao comando. A lei autoriza a instituição das estatais e da fundação, não cria diretamente todas elas; ato administrativo isolado não basta.",
+      "Não atende ao comando. A autarquia depende de criação por lei específica, não de autorização genérica posterior; empresa pública tem instituição autorizada, não diretamente criada pelo dispositivo constitucional."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-UFAC-2026-026",
@@ -1057,9 +1246,9 @@ export const REAL_LOTE_01 = [
       "Os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência aplicam-se à Administração Pública direta e indireta de todos os entes federativos, alcançando a atuação administrativa no âmbito dos Poderes."
     ],
     "answer": 4,
-    "explanation": "Os princípios expressos do art. 37 alcançam a atuação administrativa direta e indireta dos entes federativos. Referência de estudo: CF/1988, art. 37.",
-    "concept": "Princípios expressos do art. 37 da Constituição",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O caput do art. 37 explicita LIMPE para Administração direta e indireta de qualquer Poder da União, estados, DF e municípios. Contraste importante: O art. 37 não estabelece intensidade menor dos princípios na Administração indireta; suas entidades também estão vinculadas aos princípios constitucionais. Referência de estudo: CF/1988, art. 37.",
+    "concept": "O art. 37 da Constituição estabelece legalidade, impessoalidade, moralidade, publicidade e eficiência para a atuação administrativa direta e indireta dos entes e Poderes.",
+    "examTip": "O art. 37 não estabelece intensidade menor dos princípios na Administração indireta; suas entidades também estão vinculadas aos princípios constitucionais.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1078,7 +1267,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "CF/1988, art. 37"
+    "referenciaLegal": "CF/1988, art. 37",
+    "optionComments": [
+      "Não atende ao comando. O art. 37 não estabelece intensidade menor dos princípios na Administração indireta; suas entidades também estão vinculadas aos princípios constitucionais.",
+      "Não atende ao comando. Gestão interna e atividades instrumentais também são administrativas e devem observar legalidade, moralidade, eficiência e os demais princípios.",
+      "Não atende ao comando. Os princípios alcançam a atuação administrativa de qualquer Poder, sem estabelecer predominância constitucional do Executivo.",
+      "Não atende ao comando. Poder de polícia é apenas uma das manifestações da função administrativa; os princípios não têm incidência restrita ou privilegiada nele.",
+      "Resposta do gabarito. O caput do art. 37 explicita LIMPE para Administração direta e indireta de qualquer Poder da União, estados, DF e municípios."
+    ]
   },
   {
     "id": "Q-REAL-DA-25-UFAC-2026-027",
@@ -1096,9 +1292,9 @@ export const REAL_LOTE_01 = [
       "Da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório e segurança jurídica."
     ],
     "answer": 4,
-    "explanation": "A alternativa indicada reúne princípios expressos do processo administrativo federal, entre eles motivação, contraditório e segurança jurídica. Referência de estudo: Lei 9.784/1999, art. 2º.",
-    "concept": "Fundamentos e princípios da Lei 9.784/1999",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 2º enumera todos os princípios citados, além de outros como interesse público e eficiência. Eles limitam a atuação administrativa e protegem o administrado. Contraste importante: Motivação e proporcionalidade são princípios expressos no art. 2º; discricionariedade não significa liberdade para desconsiderá-los. Referência de estudo: Lei 9.784/1999, art. 2º.",
+    "concept": "A Lei 9.784/1999 estabelece normas básicas do processo administrativo federal, com princípios de legalidade, finalidade, motivação, contraditório, ampla defesa e segurança jurídica.",
+    "examTip": "Motivação e proporcionalidade são princípios expressos no art. 2º; discricionariedade não significa liberdade para desconsiderá-los.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1117,7 +1313,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Lei 9.784/1999, art. 2º"
+    "referenciaLegal": "Lei 9.784/1999, art. 2º",
+    "optionComments": [
+      "Não atende ao comando. Motivação e proporcionalidade são princípios expressos no art. 2º; discricionariedade não significa liberdade para desconsiderá-los.",
+      "Não atende ao comando. Contraditório e ampla defesa são garantias expressas do processo administrativo, particularmente quando a decisão afeta direitos.",
+      "Não atende ao comando. Atos discricionários também podem exigir motivação, nos casos do art. 50; não há dispensa geral para essa espécie de ato.",
+      "Não atende ao comando. Urgência pode justificar providências específicas previstas em lei, mas não autoriza afastar indiscriminadamente razoabilidade e proporcionalidade.",
+      "Resposta do gabarito. O art. 2º enumera todos os princípios citados, além de outros como interesse público e eficiência. Eles limitam a atuação administrativa e protegem o administrado."
+    ]
   },
   {
     "id": "Q-REAL-DA-23-UFAC-2026-028",
@@ -1135,9 +1338,9 @@ export const REAL_LOTE_01 = [
       "Pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder."
     ],
     "answer": 4,
-    "explanation": "A fiscalização constitucional combina controle externo exercido pelo Congresso Nacional e o sistema de controle interno de cada Poder. Referência de estudo: CF/1988, art. 70.",
-    "concept": "Controle interno e externo",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "O art. 70 atribui a fiscalização ao Congresso, por controle externo, e ao sistema de controle interno de cada Poder; o art. 71 trata do auxílio do TCU. Contraste importante: O Executivo possui controle interno próprio, mas o controle externo pertence ao Congresso Nacional com auxílio do TCU. Referência de estudo: CF/1988, art. 70.",
+    "concept": "Controle interno é exercido dentro de cada Poder; controle externo fiscaliza a atuação por instituições externas competentes, como Legislativo auxiliado pelos tribunais de contas.",
+    "examTip": "O Executivo possui controle interno próprio, mas o controle externo pertence ao Congresso Nacional com auxílio do TCU.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1156,7 +1359,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "CF/1988, art. 70"
+    "referenciaLegal": "CF/1988, art. 70",
+    "optionComments": [
+      "Não atende ao comando. O Executivo possui controle interno próprio, mas o controle externo pertence ao Congresso Nacional com auxílio do TCU.",
+      "Não atende ao comando. O TCU auxilia o Congresso no controle externo e possui competências constitucionais próprias, não exerce privativamente toda a fiscalização.",
+      "Não atende ao comando. O controle interno também participa da fiscalização; o TCU tem atribuições decisórias, como julgar contas de administradores, e não só consultivas.",
+      "Não atende ao comando. Cada Poder mantém controle interno, mas o Congresso exerce efetivo controle externo, não apenas apreciação de relatórios anuais.",
+      "Resposta do gabarito. O art. 70 atribui a fiscalização ao Congresso, por controle externo, e ao sistema de controle interno de cada Poder; o art. 71 trata do auxílio do TCU."
+    ]
   },
   {
     "id": "Q-REAL-DA-23-UFAC-2026-029",
@@ -1174,9 +1384,9 @@ export const REAL_LOTE_01 = [
       "Apenas as afirmativas II, III e IV estão corretas."
     ],
     "answer": 1,
-    "explanation": "As assertivas I, II e IV são acolhidas no gabarito. Revise a publicidade como regra e as hipóteses legalmente justificadas de restrição. Referência de estudo: Lei 12.527/2011.",
-    "concept": "Recursos e instrumentos de controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "I protege acesso a registros, II estabelece publicidade e divulgação ativa, IV abrange patrimônio, recursos e resultados de programas. III contraria o art. 10, § 3º. Contraste importante: II expressa publicidade como regra e transparência ativa; III é falsa porque não se pode exigir motivação do pedido de acesso. Referência de estudo: Lei 12.527/2011.",
+    "concept": "Recursos administrativos, transparência, pedidos de informação, denúncias e outras medidas permitem acompanhar, impugnar ou corrigir atos e decisões administrativas, segundo suas regras específicas.",
+    "examTip": "II expressa publicidade como regra e transparência ativa; III é falsa porque não se pode exigir motivação do pedido de acesso.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1195,7 +1405,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Lei 12.527/2011"
+    "referenciaLegal": "Lei 12.527/2011",
+    "optionComments": [
+      "Não atende ao comando. II expressa publicidade como regra e transparência ativa; III é falsa porque não se pode exigir motivação do pedido de acesso.",
+      "Resposta do gabarito. I protege acesso a registros, II estabelece publicidade e divulgação ativa, IV abrange patrimônio, recursos e resultados de programas. III contraria o art. 10, § 3º.",
+      "Não atende ao comando. I é verdadeira pelo direito de acessar documentos; III é falsa, pois a LAI veda exigir os motivos determinantes da solicitação.",
+      "Não atende ao comando. I, II e IV são verdadeiras; III não é, já que o cidadão não precisa provar interesse direto na informação.",
+      "Não atende ao comando. II e IV correspondem à transparência ativa e ao controle social, mas III exige motivação indevidamente; também exclui I, que assegura acesso a registros."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-UFAC-2026-032",
@@ -1213,9 +1430,9 @@ export const REAL_LOTE_01 = [
       "A presença de grupos informais no ambiente organizacional pode influenciar processos de interação e tomada de decisão, cabendo à gestão institucional adotar mecanismos que favoreçam integração, equilíbrio relacional e prevenção de práticas incompatíveis com um ambiente de trabalho saudável."
     ],
     "answer": 4,
-    "explanation": "Grupos informais influenciam relações e decisões. A gestão pode integrar equipes e prevenir comportamentos prejudiciais sem suprimir toda interação espontânea.",
-    "concept": "Cultura e clima organizacional",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Grupos informais influenciam relações e decisões; a gestão deve aproveitar a cooperação e prevenir exclusão, discriminação e eventuais práticas de assédio. Contraste importante: Canais formais podem reduzir ruídos, porém não resolvem isoladamente exclusão e desvalorização reiteradas; é preciso enfrentar as práticas relacionais nocivas.",
+    "concept": "Cultura é o conjunto de valores, crenças e práticas compartilhadas; clima é a percepção dos trabalhadores sobre o ambiente em determinado momento.",
+    "examTip": "Canais formais podem reduzir ruídos, porém não resolvem isoladamente exclusão e desvalorização reiteradas; é preciso enfrentar as práticas relacionais nocivas.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1233,7 +1450,14 @@ export const REAL_LOTE_01 = [
       "pagina": "16",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Canais formais podem reduzir ruídos, porém não resolvem isoladamente exclusão e desvalorização reiteradas; é preciso enfrentar as práticas relacionais nocivas.",
+      "Não atende ao comando. Vínculos informais podem dar coesão a um grupo, mas também excluir outros servidores; o caso não descreve apenas dificuldade pontual de adaptação.",
+      "Não atende ao comando. Produtividade não é prioridade suficiente diante de manifestações depreciativas recorrentes: é necessário proteger a dignidade e investigar possíveis práticas abusivas.",
+      "Não atende ao comando. Distribuir tarefas para acomodar grupos pode perpetuar a exclusão, especialmente quando restringe a visibilidade de determinados servidores sem critério legítimo.",
+      "Resposta do gabarito. Grupos informais influenciam relações e decisões; a gestão deve aproveitar a cooperação e prevenir exclusão, discriminação e eventuais práticas de assédio."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-UFAC-2026-033",
@@ -1251,9 +1475,9 @@ export const REAL_LOTE_01 = [
       "Atualizar os registros administrativos com base nas informações disponíveis no sistema, promovendo ajustes graduais conforme a consolidação dos dados patrimoniais."
     ],
     "answer": 2,
-    "explanation": "Inventário envolve conciliação física e contábil, identificação das divergências e encaminhamento formal de regularização.",
-    "concept": "Inventário e almoxarifado",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Conciliação confronta inventário físico, controle patrimonial e contabilidade; permite registrar bens omitidos, apurar ausências e identificar responsáveis. Contraste importante: Revisar somente registros existentes pode perpetuar divergências: é necessário verificar a existência física e a responsabilidade pelos bens.",
+    "concept": "Almoxarifado recebe, guarda e distribui materiais; inventário confronta existência física e registros para apurar divergências e manter informações confiáveis.",
+    "examTip": "Revisar somente registros existentes pode perpetuar divergências: é necessário verificar a existência física e a responsabilidade pelos bens.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1271,7 +1495,14 @@ export const REAL_LOTE_01 = [
       "pagina": "16",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Revisar somente registros existentes pode perpetuar divergências: é necessário verificar a existência física e a responsabilidade pelos bens.",
+      "Não atende ao comando. Atualizar registros consolidados sem conferência física não soluciona a presença de bens sem cadastro nem a ausência de bens registrados.",
+      "Resposta do gabarito. Conciliação confronta inventário físico, controle patrimonial e contabilidade; permite registrar bens omitidos, apurar ausências e identificar responsáveis.",
+      "Não atende ao comando. Registrar e encaminhar é parte do procedimento, mas não basta: inconsistências demandam apuração e regularização documentada.",
+      "Não atende ao comando. Os dados do sistema não são prova suficiente da existência do bem; a verificação física deve orientar a regularização dos registros."
+    ]
   },
   {
     "id": "Q-REAL-DA-21-UFAC-2026-034",
@@ -1289,9 +1520,9 @@ export const REAL_LOTE_01 = [
       "A inserção de critérios sustentáveis nos processos de aquisição favorece maior alinhamento entre planejamento institucional e desenvolvimento sustentável, embora tais critérios não integrem diretamente a seleção da proposta mais vantajosa."
     ],
     "answer": 0,
-    "explanation": "A proposta mais vantajosa não se limita ao preço nominal: critérios de sustentabilidade podem integrar a contratação conforme seus requisitos. Referência de estudo: Lei 14.133/2021.",
-    "concept": "Fundamentos e princípios da Lei 14.133/2021",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Sustentabilidade pode compor a vantajosidade pelo ciclo de vida, consumo de recursos e impactos ambientais, com critérios objetivos, pertinentes e compatíveis com a competição. Contraste importante: Critérios socioambientais precisam ser pertinentes e proporcionais; não legitimam restrições injustificadas à competitividade. Referência de estudo: Lei 14.133/2021.",
+    "concept": "A Lei 14.133/2021 estabelece princípios e objetivos das contratações, como planejamento, isonomia, competição, julgamento objetivo, vantajosidade e desenvolvimento nacional sustentável.",
+    "examTip": "Critérios socioambientais precisam ser pertinentes e proporcionais; não legitimam restrições injustificadas à competitividade.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1310,7 +1541,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Lei 14.133/2021"
+    "referenciaLegal": "Lei 14.133/2021",
+    "optionComments": [
+      "Resposta do gabarito. Sustentabilidade pode compor a vantajosidade pelo ciclo de vida, consumo de recursos e impactos ambientais, com critérios objetivos, pertinentes e compatíveis com a competição.",
+      "Não atende ao comando. Critérios socioambientais precisam ser pertinentes e proporcionais; não legitimam restrições injustificadas à competitividade.",
+      "Não atende ao comando. Vantajosidade integra dimensões econômicas, sociais e ambientais; custos não são apenas elemento secundário perante a qualidade.",
+      "Não atende ao comando. A sustentabilidade pode orientar compras rotineiras, como papel e equipamentos eficientes, não apenas contratações complexas ou de órgãos ambientais.",
+      "Não atende ao comando. Critérios sustentáveis podem integrar diretamente a definição da proposta mais vantajosa, desde que observadas as regras legais da contratação."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-UFAC-2026-036",
@@ -1328,9 +1566,9 @@ export const REAL_LOTE_01 = [
       "Atribuir maior responsabilidade aos usuários diretos pelos bens, com simplificação dos registros e menor dependência de atualizações sistemáticas no controle patrimonial."
     ],
     "answer": 2,
-    "explanation": "Tombamento, levantamento físico e regularização ou baixa formal resolvem divergências patrimoniais de naturezas diferentes.",
-    "concept": "Bens patrimoniais: registro, tombamento e baixa",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Tombar bens omitidos, verificar os registrados e formalizar apuração, regularização ou baixa conforme a situação permite manter controle patrimonial confiável. Contraste importante: Atualizar o sistema sem identificar e confrontar fisicamente os bens não garante rastreabilidade; bens sem tombamento exigem regularização.",
+    "concept": "Tombamento identifica e registra bens permanentes; inventário verifica sua existência e localização; baixa formal exclui o bem do patrimônio segundo procedimento aplicável.",
+    "examTip": "Atualizar o sistema sem identificar e confrontar fisicamente os bens não garante rastreabilidade; bens sem tombamento exigem regularização.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1348,7 +1586,14 @@ export const REAL_LOTE_01 = [
       "pagina": "18",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Atualizar o sistema sem identificar e confrontar fisicamente os bens não garante rastreabilidade; bens sem tombamento exigem regularização.",
+      "Não atende ao comando. Divergências afetam controle, responsabilização e confiabilidade contábil; não devem ser tratadas como irrelevantes.",
+      "Resposta do gabarito. Tombar bens omitidos, verificar os registrados e formalizar apuração, regularização ou baixa conforme a situação permite manter controle patrimonial confiável.",
+      "Não atende ao comando. Descarte não pode anteceder indiscriminadamente a avaliação e os procedimentos formais de desfazimento; baixa é ato documentado.",
+      "Não atende ao comando. Responsabilidade dos usuários complementa, não substitui, registros atualizados, identificação física e inventários periódicos."
+    ]
   },
   {
     "id": "Q-REAL-DA-15-UFAC-2026-038",
@@ -1366,9 +1611,9 @@ export const REAL_LOTE_01 = [
       "As dificuldades relacionadas à demora, retrabalho e inconsistências procedimentais demonstram necessidade de aperfeiçoamento operacional da Administração, especialmente quanto aos mecanismos de supervisão e racionalização das rotinas institucionais."
     ],
     "answer": 2,
-    "explanation": "As ocorrências envolvem vários princípios, não só aperfeiçoamento operacional: legalidade, impessoalidade, publicidade e eficiência.",
-    "concept": "Princípios expressos do art. 37 da Constituição",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Descumprir normas afeta legalidade; promoção pessoal e distinções injustificadas, impessoalidade; falhas de divulgação, publicidade; demora e baixa qualidade, eficiência. Contraste importante: A comunicação institucional é permitida nos limites do art. 37, § 1º, mas promoção pessoal é vedada. A alternativa aborda apenas parte das ocorrências.",
+    "concept": "O art. 37 da Constituição estabelece legalidade, impessoalidade, moralidade, publicidade e eficiência para a atuação administrativa direta e indireta dos entes e Poderes.",
+    "examTip": "A comunicação institucional é permitida nos limites do art. 37, § 1º, mas promoção pessoal é vedada. A alternativa aborda apenas parte das ocorrências.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1386,7 +1631,14 @@ export const REAL_LOTE_01 = [
       "pagina": "19",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. A comunicação institucional é permitida nos limites do art. 37, § 1º, mas promoção pessoal é vedada. A alternativa aborda apenas parte das ocorrências.",
+      "Não atende ao comando. Discricionariedade não dispensa publicidade legalmente exigida nem permite tratamento desigual arbitrário; esses fatos devem ser examinados à luz dos princípios.",
+      "Resposta do gabarito. Descumprir normas afeta legalidade; promoção pessoal e distinções injustificadas, impessoalidade; falhas de divulgação, publicidade; demora e baixa qualidade, eficiência.",
+      "Não atende ao comando. Organização interna pode explicar problemas operacionais, porém não abrange a totalidade das violações de princípios descritas.",
+      "Não atende ao comando. Supervisão e racionalização tratam da eficiência, mas deixam de examinar legalidade, impessoalidade e publicidade, essenciais no caso."
+    ]
   },
   {
     "id": "Q-REAL-AP-14-UFAC-2026-039",
@@ -1404,9 +1656,9 @@ export const REAL_LOTE_01 = [
       "gerencial − patrimonialista"
     ],
     "answer": 3,
-    "explanation": "Formalização e hierarquia caracterizam o modelo burocrático; resultados e qualidade dos serviços orientam o gerencial.",
-    "concept": "Comparação entre os modelos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Formalização, hierarquia e procedimentos caracterizam burocracia; foco em resultados, indicadores e autonomia responsável identifica o modelo gerencial. Contraste importante: O gerencial valoriza resultados e autonomia, não a situação inicial centrada em hierarquia e procedimentos; a proposta de mudança não é burocrática.",
+    "concept": "Patrimonialismo confunde bens e interesses públicos e privados; burocracia enfatiza regras e profissionalização; gestão gerencial valoriza resultados e qualidade das entregas.",
+    "examTip": "O gerencial valoriza resultados e autonomia, não a situação inicial centrada em hierarquia e procedimentos; a proposta de mudança não é burocrática.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1424,7 +1676,14 @@ export const REAL_LOTE_01 = [
       "pagina": "19",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. O gerencial valoriza resultados e autonomia, não a situação inicial centrada em hierarquia e procedimentos; a proposta de mudança não é burocrática.",
+      "Não atende ao comando. O primeiro modelo é burocrático, mas o patrimonialista mistura interesses públicos e privados, não gestão por metas e resultados.",
+      "Não atende ao comando. Patrimonialismo envolve apropriação privada da coisa pública; não se identifica com formalização racional e hierarquia burocrática da situação inicial.",
+      "Resposta do gabarito. Formalização, hierarquia e procedimentos caracterizam burocracia; foco em resultados, indicadores e autonomia responsável identifica o modelo gerencial.",
+      "Não atende ao comando. O modelo gerencial não corresponde à descrição inicial e patrimonialismo não representa modernização orientada à qualidade do serviço."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-UFAC-2026-040",
@@ -1442,9 +1701,9 @@ export const REAL_LOTE_01 = [
       "O recrutamento interno é em regra preferível ao externo, pois elimina custos relacionados à contratação e garante maior renovação de ideias e perspectivas dentro da organização."
     ],
     "answer": 3,
-    "explanation": "Recrutamento interno e externo têm vantagens diferentes; o externo pode trazer competências que não estão disponíveis na equipe.",
-    "concept": "Recrutamento, seleção e integração",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "A escolha depende das competências necessárias: o interno valoriza experiência existente; o externo amplia acesso a conhecimentos novos, respeitando a forma legal de ingresso. Contraste importante: Recrutamento interno aproveita pessoas já vinculadas à organização, mas deve respeitar critérios objetivos, regras de movimentação e transparência.",
+    "concept": "Recrutamento atrai candidatos, seleção identifica os mais adequados e integração socializa os ingressantes. Fontes internas e externas apresentam vantagens e limitações distintas.",
+    "examTip": "Recrutamento interno aproveita pessoas já vinculadas à organização, mas deve respeitar critérios objetivos, regras de movimentação e transparência.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1462,7 +1721,14 @@ export const REAL_LOTE_01 = [
       "pagina": "19",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Recrutamento interno aproveita pessoas já vinculadas à organização, mas deve respeitar critérios objetivos, regras de movimentação e transparência.",
+      "Não atende ao comando. Recrutamento externo busca candidatos fora da organização e é compatível com concurso público, observadas as exigências constitucionais e legais.",
+      "Não atende ao comando. Urgência não dispensa legalidade; eventuais contratações temporárias exigem hipótese legal e necessidade temporária de excepcional interesse público.",
+      "Resposta do gabarito. A escolha depende das competências necessárias: o interno valoriza experiência existente; o externo amplia acesso a conhecimentos novos, respeitando a forma legal de ingresso.",
+      "Não atende ao comando. Interno não elimina todos os custos e tende a renovar menos as perspectivas do que o externo; não é sempre preferível."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-UFAC-2026-041",
@@ -1480,9 +1746,9 @@ export const REAL_LOTE_01 = [
       "A predominância de registros operacionais vinculados à saída dos materiais tende a ampliar a flexibilidade administrativa do almoxarifado, reduzindo a necessidade de segmentação técnica dos mecanismos de controle."
     ],
     "answer": 0,
-    "explanation": "Critérios diferenciados de controle e armazenagem devem considerar demanda, características e uso dos materiais.",
-    "concept": "Gestão e controle de estoques",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Materiais têm demanda, fragilidade e criticidade diferentes; armazenamento e reposição devem considerar essas características para evitar faltas e perdas. Contraste importante: Valor de aquisição é um critério (como na curva ABC), mas não substitui criticidade, perecibilidade, giro e características físicas dos itens.",
+    "concept": "Gestão de estoques equilibra disponibilidade e custos, considerando demanda, reposição, armazenagem e perdas. Registros de entradas e saídas devem refletir saldos reais.",
+    "examTip": "Valor de aquisição é um critério (como na curva ABC), mas não substitui criticidade, perecibilidade, giro e características físicas dos itens.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1500,7 +1766,14 @@ export const REAL_LOTE_01 = [
       "pagina": "20",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Materiais têm demanda, fragilidade e criticidade diferentes; armazenamento e reposição devem considerar essas características para evitar faltas e perdas.",
+      "Não atende ao comando. Valor de aquisição é um critério (como na curva ABC), mas não substitui criticidade, perecibilidade, giro e características físicas dos itens.",
+      "Não atende ao comando. Centralização pode facilitar controles, mas não resolve sozinha requisitos de armazenagem, acesso, movimentação e segurança de materiais distintos.",
+      "Não atende ao comando. Padronizar processos é útil, porém tratamento operacional uniforme de itens distintos reproduz o problema identificado no enunciado.",
+      "Não atende ao comando. Controlar somente saídas prejudica a conciliação de entradas, saldos e perdas; segmentar itens por requisitos de controle é necessário."
+    ]
   },
   {
     "id": "Q-REAL-ADM-02-UFAC-2026-042",
@@ -1518,9 +1791,9 @@ export const REAL_LOTE_01 = [
       "As situações descritas evidenciam predominância de problemas relacionados à função de planejamento, uma vez que inconsistências na definição de metas tendem a repercutir sobre a execução das demais atividades administrativas."
     ],
     "answer": 3,
-    "explanation": "O cenário envolve planejamento de metas, organização do trabalho, direção e controle, não uma única função administrativa.",
-    "concept": "Visão integrada do processo administrativo",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Metas incompatíveis revelam falha de planejamento; distribuição desigual, de organização; orientações variáveis, de direção; ausência de acompanhamento, de controle. Contraste importante: Coordenação e supervisão são relevantes, mas não resolvem metas incompatíveis com recursos nem ausência de indicadores e parâmetros de controle.",
+    "concept": "As funções administrativas são interdependentes: objetivos orientam a organização e a direção; o controle produz informação para corrigir a execução e revisar planos.",
+    "examTip": "Coordenação e supervisão são relevantes, mas não resolvem metas incompatíveis com recursos nem ausência de indicadores e parâmetros de controle.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1538,7 +1811,14 @@ export const REAL_LOTE_01 = [
       "pagina": "20",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Coordenação e supervisão são relevantes, mas não resolvem metas incompatíveis com recursos nem ausência de indicadores e parâmetros de controle.",
+      "Não atende ao comando. Comunicação inconsistente evidencia falha de direção, mas não explica integralmente a má distribuição de trabalho e a inadequação das metas.",
+      "Não atende ao comando. Redistribuir responsabilidades melhora organização, mas não corrige por si só planejamento, orientações gerenciais e monitoramento.",
+      "Resposta do gabarito. Metas incompatíveis revelam falha de planejamento; distribuição desigual, de organização; orientações variáveis, de direção; ausência de acompanhamento, de controle.",
+      "Não atende ao comando. Planejamento é uma das funções afetadas, mas o caso explicita também problemas de organização, direção e controle, exigindo abordagem integrada."
+    ]
   },
   {
     "id": "Q-REAL-DA-20-UFAC-2026-044",
@@ -1556,9 +1836,9 @@ export const REAL_LOTE_01 = [
       "formalização − hierarquização − centralização"
     ],
     "answer": 1,
-    "explanation": "O cenário associa digitalização dos serviços a transparência e participação do cidadão.",
-    "concept": "Direitos dos usuários e serviço adequado",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Digitalização permite solicitar serviços remotamente, transparência divulga informações e participação possibilita ao cidadão avaliar e fiscalizar a atuação pública. Contraste importante: Regulamentação e supervisão institucional não descrevem o acesso por dispositivos móveis nem a atuação da população; formalidade não equivale a transparência.",
+    "concept": "Serviço adequado deve atender requisitos de regularidade, continuidade, eficiência, segurança, atualidade, generalidade e cortesia, respeitando direitos e acessibilidade dos usuários.",
+    "examTip": "Regulamentação e supervisão institucional não descrevem o acesso por dispositivos móveis nem a atuação da população; formalidade não equivale a transparência.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1576,7 +1856,14 @@ export const REAL_LOTE_01 = [
       "pagina": "21",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Regulamentação e supervisão institucional não descrevem o acesso por dispositivos móveis nem a atuação da população; formalidade não equivale a transparência.",
+      "Resposta do gabarito. Digitalização permite solicitar serviços remotamente, transparência divulga informações e participação possibilita ao cidadão avaliar e fiscalizar a atuação pública.",
+      "Não atende ao comando. Padronização pode facilitar serviços digitais, mas burocratização contraria simplificação; fiscalização interna não equivale a controle social.",
+      "Não atende ao comando. A plataforma unificada não pressupõe transferência de competência; especialização e segregação tampouco traduzem divulgação e participação popular.",
+      "Não atende ao comando. Formalização e hierarquia descrevem estrutura administrativa, enquanto centralização não explica o papel ativo do cidadão na avaliação dos serviços."
+    ]
   },
   {
     "id": "Q-REAL-ADM-08-UFAC-2026-046",
@@ -1594,9 +1881,9 @@ export const REAL_LOTE_01 = [
       "A predominância de comunicações técnicas e registros formais nas relações de trabalho reduz a ocorrência de conflitos interpessoais, especialmente em equipes submetidas a elevada demanda operacional."
     ],
     "answer": 1,
-    "explanation": "Comunicação participativa e colaboração ajudam a integrar a equipe e aperfeiçoar o clima organizacional.",
-    "concept": "Trabalho em equipe e colaboração",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Diálogo, participação e interação colaborativa enfrentam diretamente a baixa integração e as divergências, fortalecendo o clima e a coordenação coletiva. Contraste importante: Reconhecimento individual competitivo pode incentivar desempenho, mas agravar a rivalidade quando o problema central é falta de cooperação.",
+    "concept": "Equipe combina competências complementares e responsabilidade por objetivos comuns. Cooperação, confiança e coordenação favorecem sinergia e desempenho coletivo.",
+    "examTip": "Reconhecimento individual competitivo pode incentivar desempenho, mas agravar a rivalidade quando o problema central é falta de cooperação.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1614,7 +1901,14 @@ export const REAL_LOTE_01 = [
       "pagina": "22",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Reconhecimento individual competitivo pode incentivar desempenho, mas agravar a rivalidade quando o problema central é falta de cooperação.",
+      "Resposta do gabarito. Diálogo, participação e interação colaborativa enfrentam diretamente a baixa integração e as divergências, fortalecendo o clima e a coordenação coletiva.",
+      "Não atende ao comando. Metas operacionais não são suficientes para superar dificuldades relacionais; produtividade estável pode ocultar conflitos e problemas de colaboração.",
+      "Não atende ao comando. Supervisão e padronização podem organizar rotinas, mas não substituem diálogo e construção conjunta de soluções para divergências interpessoais.",
+      "Não atende ao comando. Registros formais são úteis à rastreabilidade, mas a comunicação técnica isolada não garante escuta, confiança ou solução de conflitos."
+    ]
   },
   {
     "id": "Q-REAL-AP-14-UFAC-2026-048",
@@ -1632,9 +1926,9 @@ export const REAL_LOTE_01 = [
       "I e II: Modelo Burocrático; III e IV: Modelo Gerencial."
     ],
     "answer": 2,
-    "explanation": "I e III priorizam procedimentos e formalização burocrática; II e IV priorizam metas, autonomia, eficiência e resultados gerenciais.",
-    "concept": "Comparação entre os modelos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "I e III enfatizam legalidade, procedimentos e hierarquia (burocracia); II e IV privilegiam metas, resultados e atendimento ao cidadão (gerencial). Contraste importante: I e III são burocráticas, porém II descreve autonomia e metas de desempenho, próprias do modelo gerencial, assim como IV.",
+    "concept": "Patrimonialismo confunde bens e interesses públicos e privados; burocracia enfatiza regras e profissionalização; gestão gerencial valoriza resultados e qualidade das entregas.",
+    "examTip": "I e III são burocráticas, porém II descreve autonomia e metas de desempenho, próprias do modelo gerencial, assim como IV.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1652,7 +1946,14 @@ export const REAL_LOTE_01 = [
       "pagina": "23",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. I e III são burocráticas, porém II descreve autonomia e metas de desempenho, próprias do modelo gerencial, assim como IV.",
+      "Não atende ao comando. I e III valorizam normas e formalização, próprias da burocracia; II e IV orientam-se por resultados e eficiência, próprios da gestão gerencial.",
+      "Resposta do gabarito. I e III enfatizam legalidade, procedimentos e hierarquia (burocracia); II e IV privilegiam metas, resultados e atendimento ao cidadão (gerencial).",
+      "Não atende ao comando. I é burocrática e II e IV gerenciais; III também é burocrática porque enfatiza formalização e registros, não resultados.",
+      "Não atende ao comando. I é burocrática e IV gerencial, mas II corresponde à gestão gerencial e III à burocracia, ao contrário da associação proposta."
+    ]
   },
   {
     "id": "Q-REAL-ADM-06-UFAC-2026-049",
@@ -1670,9 +1971,9 @@ export const REAL_LOTE_01 = [
       "A utilização de indicadores como IAD e TMA está associada à gestão por resultados e à eficiência administrativa, contribuindo também para a transparência e a prestação de contas no setor público."
     ],
     "answer": 4,
-    "explanation": "Indicadores como atendimento à demanda e tempo de atendimento permitem acompanhar resultados e prestar contas.",
-    "concept": "Padrões, indicadores e avaliação de desempenho",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "IAD permite acompanhar cobertura da demanda e TMA a agilidade; ambos subsidiam decisões, gestão por resultados e prestação de contas. Contraste importante: Disponibilidade digital também mede acesso, conveniência e qualidade da prestação ao usuário, podendo integrar avaliação de eficiência e resultados.",
+    "concept": "Indicadores traduzem aspectos do desempenho em medidas verificáveis; padrões e metas fornecem referência para comparar o resultado observado e orientar decisões.",
+    "examTip": "Disponibilidade digital também mede acesso, conveniência e qualidade da prestação ao usuário, podendo integrar avaliação de eficiência e resultados.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1690,7 +1991,14 @@ export const REAL_LOTE_01 = [
       "pagina": "23",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Disponibilidade digital também mede acesso, conveniência e qualidade da prestação ao usuário, podendo integrar avaliação de eficiência e resultados.",
+      "Não atende ao comando. O IEGM é multidimensional, abrangendo áreas de políticas públicas como saúde, educação e planejamento, não apenas finanças e recursos.",
+      "Não atende ao comando. TMA mede duração média do atendimento; pode indicar agilidade operacional, não é por si só indicador de maturidade ou transparência.",
+      "Não atende ao comando. IAD mede atendimento da demanda; efetividade social de longo prazo exige indicadores de impacto, e não apenas cobertura do serviço.",
+      "Resposta do gabarito. IAD permite acompanhar cobertura da demanda e TMA a agilidade; ambos subsidiam decisões, gestão por resultados e prestação de contas."
+    ]
   },
   {
     "id": "Q-REAL-ADM-01-UFAC-2026-052",
@@ -1708,9 +2016,9 @@ export const REAL_LOTE_01 = [
       "A sustentabilidade aplicada à gestão pública envolve a incorporação de critérios relacionados à utilização racional de recursos, à eficiência administrativa e à mitigação de impactos socioambientais nas atividades desenvolvidas pelos órgãos públicos."
     ],
     "answer": 4,
-    "explanation": "Gestão sustentável combina uso racional de recursos, eficiência e redução de impactos socioambientais.",
-    "concept": "Eficiência, eficácia, efetividade e produtividade",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Gestão sustentável combina uso responsável de recursos, desempenho administrativo e redução de impactos sociais e ambientais, preservando a qualidade da entrega. Contraste importante: Sustentabilidade não depende de alta capacidade tecnológica: reduzir desperdício de água, energia e materiais pode exigir apenas mudanças de rotinas.",
+    "concept": "Eficiência relaciona entregas e recursos; eficácia mede alcance de metas; efetividade mede impactos; produtividade é a razão entre produção e insumos.",
+    "examTip": "Sustentabilidade não depende de alta capacidade tecnológica: reduzir desperdício de água, energia e materiais pode exigir apenas mudanças de rotinas.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1728,7 +2036,14 @@ export const REAL_LOTE_01 = [
       "pagina": "25",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Sustentabilidade não depende de alta capacidade tecnológica: reduzir desperdício de água, energia e materiais pode exigir apenas mudanças de rotinas.",
+      "Não atende ao comando. Consumo racional depende de diagnóstico e participação; centralização decisória e uniformização integral não são requisitos necessários para resultados sustentáveis.",
+      "Não atende ao comando. Cumprir normas ambientais é importante, mas sustentabilidade inclui também eficiência econômica e impactos sociais nas escolhas administrativas.",
+      "Não atende ao comando. Redução de despesas não justifica deterioração da qualidade ou continuidade dos serviços; gestão sustentável busca conciliar essas dimensões.",
+      "Resposta do gabarito. Gestão sustentável combina uso responsável de recursos, desempenho administrativo e redução de impactos sociais e ambientais, preservando a qualidade da entrega."
+    ]
   },
   {
     "id": "Q-REAL-ADM-06-UFAC-2026-053",
@@ -1746,9 +2061,9 @@ export const REAL_LOTE_01 = [
       "A análise qualitativa do desempenho administrativo pode reduzir distorções decorrentes de indicadores quantitativos, desde que haja comunicação eficiente entre os setores envolvidos."
     ],
     "answer": 1,
-    "explanation": "Controle requer parâmetros e registros para comparar desempenho efetivo com objetivos previamente definidos.",
-    "concept": "Conceito, objetivos e etapas do controle",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Controle efetivo exige padrões ou metas, mensuração e registro dos resultados, comparação e ação corretiva quando necessária. Contraste importante: Acompanhar continuamente ajuda, mas sem critérios prévios não há base confiável para identificar e medir os desvios, problema central do enunciado.",
+    "concept": "Controle estabelece padrões, mede desempenho, compara resultados com o previsto e promove correções. Pode atuar antes, durante ou após a execução.",
+    "examTip": "Acompanhar continuamente ajuda, mas sem critérios prévios não há base confiável para identificar e medir os desvios, problema central do enunciado.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1766,7 +2081,14 @@ export const REAL_LOTE_01 = [
       "pagina": "25",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Acompanhar continuamente ajuda, mas sem critérios prévios não há base confiável para identificar e medir os desvios, problema central do enunciado.",
+      "Resposta do gabarito. Controle efetivo exige padrões ou metas, mensuração e registro dos resultados, comparação e ação corretiva quando necessária.",
+      "Não atende ao comando. Experiência do supervisor pode complementar dados, mas não substitui critérios objetivos, especialmente em processos complexos que exigem rastreabilidade.",
+      "Não atende ao comando. Flexibilidade pode ajudar a adaptar indicadores quando justificada, mas não resolve a ausência de parâmetros e registros do desempenho.",
+      "Não atende ao comando. Avaliação qualitativa pode complementar indicadores quantitativos, desde que use critérios definidos; comunicação sozinha não cria o padrão de comparação necessário."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-UFAC-2026-054",
@@ -1784,9 +2106,9 @@ export const REAL_LOTE_01 = [
       "Padronizar comportamentos e opiniões, de forma a minimizar divergências e aumentar a uniformidade das decisões."
     ],
     "answer": 2,
-    "explanation": "Diversidade pode fortalecer a equipe quando acompanhada por práticas inclusivas, diálogo e cooperação.",
-    "concept": "Qualidade de vida e relações no trabalho",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Inclusão significa permitir participação efetiva de diferentes pessoas, com escuta, respeito e cooperação para transformar diversidade em capacidade coletiva. Contraste importante: Subgrupos homogêneos podem reduzir contato entre perfis e aprofundar exclusões, em vez de integrar a equipe e aproveitar perspectivas distintas.",
+    "concept": "Qualidade de vida no trabalho envolve condições físicas, psicológicas e relacionais que favoreçam saúde, dignidade, segurança e desempenho sustentável.",
+    "examTip": "Subgrupos homogêneos podem reduzir contato entre perfis e aprofundar exclusões, em vez de integrar a equipe e aproveitar perspectivas distintas.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1804,7 +2126,14 @@ export const REAL_LOTE_01 = [
       "pagina": "26",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Subgrupos homogêneos podem reduzir contato entre perfis e aprofundar exclusões, em vez de integrar a equipe e aproveitar perspectivas distintas.",
+      "Não atende ao comando. Silenciar opiniões divergentes reduz participação, inovação e segurança psicológica; conflitos devem ser tratados de modo construtivo.",
+      "Resposta do gabarito. Inclusão significa permitir participação efetiva de diferentes pessoas, com escuta, respeito e cooperação para transformar diversidade em capacidade coletiva.",
+      "Não atende ao comando. Critérios técnicos são importantes, mas ignorar relações interpessoais não enfrenta o problema de integração e desempenho coletivo.",
+      "Não atende ao comando. Padronizar opiniões suprime diversidade e pode gerar pensamento de grupo; regras de convivência devem garantir respeito sem exigir uniformidade de ideias."
+    ]
   },
   {
     "id": "Q-REAL-ADM-07-UFAC-2026-055",
@@ -1822,9 +2151,9 @@ export const REAL_LOTE_01 = [
       "Apenas as assertivas I e II estão corretas."
     ],
     "answer": 2,
-    "explanation": "As quatro afirmações relacionam lacunas de competência, capacitação, avaliação objetiva e providências adequadas às garantias legais.",
-    "concept": "Avaliação de desempenho e competências",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "I vincula diagnóstico a capacitação; II exige critérios objetivos; III condiciona providências às garantias legais; IV integra avaliação ao desenvolvimento contínuo. Contraste importante: I, II e IV são verdadeiras, mas III também é: desempenho reiteradamente insuficiente pode motivar providências, respeitados requisitos legais e garantias do servidor.",
+    "concept": "Avaliação de desempenho compara entregas e comportamentos com critérios definidos; gestão por competências identifica lacunas entre capacidades necessárias e disponíveis e orienta seu desenvolvimento.",
+    "examTip": "I, II e IV são verdadeiras, mas III também é: desempenho reiteradamente insuficiente pode motivar providências, respeitados requisitos legais e garantias do servidor.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1842,7 +2171,14 @@ export const REAL_LOTE_01 = [
       "pagina": "26",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. I, II e IV são verdadeiras, mas III também é: desempenho reiteradamente insuficiente pode motivar providências, respeitados requisitos legais e garantias do servidor.",
+      "Não atende ao comando. II, III e IV são verdadeiras, porém I também é: identificar lacunas de competências orienta capacitação direcionada.",
+      "Resposta do gabarito. I vincula diagnóstico a capacitação; II exige critérios objetivos; III condiciona providências às garantias legais; IV integra avaliação ao desenvolvimento contínuo.",
+      "Não atende ao comando. I, III e IV são verdadeiras; II também, pois avaliação sem parâmetros prévios favorece arbitrariedade e dificulta aferir resultados.",
+      "Não atende ao comando. I e II são verdadeiras, mas III reconhece providências legalmente condicionadas e IV a integração entre avaliação e desenvolvimento; ambas também corretas."
+    ]
   },
   {
     "id": "Q-REAL-ADM-01-UFAC-2026-056",
@@ -1860,9 +2196,9 @@ export const REAL_LOTE_01 = [
       "Execução, avaliação do impacto social de longo prazo das políticas públicas implementadas."
     ],
     "answer": 0,
-    "explanation": "Eficiência diz respeito à relação entre entregas e recursos empregados; reduzir procedimentos sem prejudicar qualidade é o exemplo escolhido.",
-    "concept": "Eficiência, eficácia, efetividade e produtividade",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Eficiência é relação entre recursos e entregas; eliminar etapas desnecessárias mantendo qualidade reduz esforço para o mesmo resultado. Contraste importante: Melhorar aprendizagem é impacto da política educacional, associado à efetividade; eficácia diz respeito ao alcance de metas estabelecidas.",
+    "concept": "Eficiência relaciona entregas e recursos; eficácia mede alcance de metas; efetividade mede impactos; produtividade é a razão entre produção e insumos.",
+    "examTip": "Melhorar aprendizagem é impacto da política educacional, associado à efetividade; eficácia diz respeito ao alcance de metas estabelecidas.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1880,7 +2216,14 @@ export const REAL_LOTE_01 = [
       "pagina": "27",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Eficiência é relação entre recursos e entregas; eliminar etapas desnecessárias mantendo qualidade reduz esforço para o mesmo resultado.",
+      "Não atende ao comando. Melhorar aprendizagem é impacto da política educacional, associado à efetividade; eficácia diz respeito ao alcance de metas estabelecidas.",
+      "Não atende ao comando. Ampliar serviços e recursos proporcionalmente não demonstra economicidade, que busca obter insumos adequados ao menor custo compatível com a qualidade.",
+      "Não atende ao comando. Cumprir meta de matrículas mede eficácia (alcance do objetivo), não necessariamente efetividade, que mede mudanças na realidade social.",
+      "Não atende ao comando. Impacto de longo prazo é efetividade; execução verifica se as atividades planejadas foram realizadas conforme previsto."
+    ]
   },
   {
     "id": "Q-REAL-ADM-03-UFAC-2026-057",
@@ -1898,9 +2241,9 @@ export const REAL_LOTE_01 = [
       "Os aspectos apontados evidenciam inadequações associadas ao planejamento administrativo, particularmente quanto à compatibilização entre objetivos institucionais, capacidade operacional e definição de parâmetros que subsidiem a implementação e o acompanhamento das ações previstas."
     ],
     "answer": 4,
-    "explanation": "Planejamento exige compatibilizar metas, capacidade operacional, recursos e parâmetros de acompanhamento.",
-    "concept": "Objetivos, metas, estratégias e planos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Planejamento transforma diretrizes em ações exequíveis, compatibilizando objetivos, recursos, capacidades e indicadores que permitirão acompanhar a execução. Contraste importante: Autonomia pode ajudar equipes a se adaptar, mas não corrige a incompatibilidade entre objetivos e capacidades nem a falta de referências de acompanhamento.",
+    "concept": "Objetivo é o resultado pretendido; meta o torna verificável; estratégia estabelece como alcançá-lo; plano detalha ações e recursos.",
+    "examTip": "Autonomia pode ajudar equipes a se adaptar, mas não corrige a incompatibilidade entre objetivos e capacidades nem a falta de referências de acompanhamento.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1918,7 +2261,14 @@ export const REAL_LOTE_01 = [
       "pagina": "27",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. Autonomia pode ajudar equipes a se adaptar, mas não corrige a incompatibilidade entre objetivos e capacidades nem a falta de referências de acompanhamento.",
+      "Não atende ao comando. Controle usa parâmetros para monitorar resultados; a dificuldade está antes, na definição desses parâmetros e no desenho do plano.",
+      "Não atende ao comando. Direção mobiliza e orienta pessoas; o caso enfatiza dificuldades de concepção do plano, não apenas comunicação ou condução das equipes.",
+      "Não atende ao comando. Coordenação alinha atividades entre setores, mas o problema inclui capacidade executiva e parâmetros de implementação que precisam ser tratados no planejamento.",
+      "Resposta do gabarito. Planejamento transforma diretrizes em ações exequíveis, compatibilizando objetivos, recursos, capacidades e indicadores que permitirão acompanhar a execução."
+    ]
   },
   {
     "id": "Q-REAL-ADM-11-UFAC-2026-058",
@@ -1936,9 +2286,9 @@ export const REAL_LOTE_01 = [
       "A intensificação da supervisão hierárquica e da centralização das decisões operacionais constitui medida suficiente para assegurar uniformidade administrativa, mesmo sem revisão estrutural dos processos de trabalho."
     ],
     "answer": 0,
-    "explanation": "Fluxos claros, procedimentos padronizados e coordenação permitem reduzir divergências e retrabalho.",
-    "concept": "Gargalos e melhoria de processos",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Mapear e padronizar fluxos reduz variações indevidas, esclarece responsabilidades e torna o resultado previsível, enfrentando a causa do retrabalho. Contraste importante: Autonomia sem padrões mínimos pode ampliar as divergências já existentes entre equipes que executam tarefas equivalentes.",
+    "concept": "Gargalo é uma restrição que limita o desempenho do fluxo. Melhorar processos exige identificar causas, eliminar retrabalho e desperdícios e acompanhar resultados.",
+    "examTip": "Autonomia sem padrões mínimos pode ampliar as divergências já existentes entre equipes que executam tarefas equivalentes.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1956,7 +2306,14 @@ export const REAL_LOTE_01 = [
       "pagina": "28",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Resposta do gabarito. Mapear e padronizar fluxos reduz variações indevidas, esclarece responsabilidades e torna o resultado previsível, enfrentando a causa do retrabalho.",
+      "Não atende ao comando. Autonomia sem padrões mínimos pode ampliar as divergências já existentes entre equipes que executam tarefas equivalentes.",
+      "Não atende ao comando. Avaliação individual não elimina falhas sistêmicas de processo; é preciso rever o modo como as rotinas são executadas.",
+      "Não atende ao comando. Comunicação informal pode facilitar interação, mas não substitui procedimentos compartilhados necessários para garantir consistência.",
+      "Não atende ao comando. Centralizar e supervisionar não basta se os fluxos continuarem mal definidos; revisão dos processos é indispensável."
+    ]
   },
   {
     "id": "Q-REAL-DA-20-UFAC-2026-059",
@@ -1974,9 +2331,9 @@ export const REAL_LOTE_01 = [
       "A incorporação de soluções digitais à atuação administrativa relaciona-se ao fortalecimento da eficiência pública e pode alcançar tanto a prestação de serviços quanto a organização dos processos internos da Administração."
     ],
     "answer": 4,
-    "explanation": "Governo digital pode melhorar a prestação de serviços e também os processos administrativos internos. Referência de estudo: Lei 14.129/2021.",
-    "concept": "Direitos dos usuários e serviço adequado",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "Governo digital alcança serviços ao cidadão e processos internos, promovendo simplificação, integração de dados e eficiência administrativa. Contraste importante: Duplicar controles físicos e digitais pode aumentar retrabalho; governo digital busca simplificação e não exige validação física paralela como regra. Referência de estudo: Lei 14.129/2021.",
+    "concept": "Serviço adequado deve atender requisitos de regularidade, continuidade, eficiência, segurança, atualidade, generalidade e cortesia, respeitando direitos e acessibilidade dos usuários.",
+    "examTip": "Duplicar controles físicos e digitais pode aumentar retrabalho; governo digital busca simplificação e não exige validação física paralela como regra.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -1995,7 +2352,14 @@ export const REAL_LOTE_01 = [
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
     },
-    "referenciaLegal": "Lei 14.129/2021"
+    "referenciaLegal": "Lei 14.129/2021",
+    "optionComments": [
+      "Não atende ao comando. Duplicar controles físicos e digitais pode aumentar retrabalho; governo digital busca simplificação e não exige validação física paralela como regra.",
+      "Não atende ao comando. Interoperabilidade é relevante justamente para conectar sistemas e permitir uso de dados e documentos também em atividades finalísticas.",
+      "Não atende ao comando. Documentos eletrônicos podem ter autenticidade e integridade verificadas por mecanismos digitais legalmente adequados, sem conferência física obrigatória em geral.",
+      "Não atende ao comando. Sistemas digitais também modernizam rotinas internas, como tramitação de processos e gestão documental, e não apenas políticas finalísticas.",
+      "Resposta do gabarito. Governo digital alcança serviços ao cidadão e processos internos, promovendo simplificação, integração de dados e eficiência administrativa."
+    ]
   },
   {
     "id": "Q-REAL-ADM-10-UFAC-2026-060",
@@ -2013,9 +2377,9 @@ export const REAL_LOTE_01 = [
       "III, I, IV, II."
     ],
     "answer": 4,
-    "explanation": "A sequência III, I, IV, II liga conciliação à confiabilidade, rotatividade à priorização, classificação à padronização e controle de perecíveis à redução de perdas.",
-    "concept": "Gestão e controle de estoques",
-    "examTip": "Analise o comando e diferencie os conceitos antes de escolher a alternativa.",
+    "explanation": "III reconcilia registros, I prioriza acesso por uso e criticidade, IV padroniza classificação e II reduz perdas por perecimento; essa é a correspondência completa. Contraste importante: A primeira relação está invertida: confiabilidade dos registros vem de III (confrontação físico-sistêmica), não de I (rotatividade); a segunda deve ser I.",
+    "concept": "Gestão de estoques equilibra disponibilidade e custos, considerando demanda, reposição, armazenagem e perdas. Registros de entradas e saídas devem refletir saldos reais.",
+    "examTip": "A primeira relação está invertida: confiabilidade dos registros vem de III (confrontação físico-sistêmica), não de I (rotatividade); a segunda deve ser I.",
     "tipo": "REAL",
     "origem": "REAL",
     "banca": "Instituto ACCESS",
@@ -2033,6 +2397,13 @@ export const REAL_LOTE_01 = [
       "pagina": "29, 30",
       "transcricao": "lote3_ufac_2026_questoes_completas.txt",
       "situacao": "PRELIMINAR"
-    }
+    },
+    "optionComments": [
+      "Não atende ao comando. A primeira relação está invertida: confiabilidade dos registros vem de III (confrontação físico-sistêmica), não de I (rotatividade); a segunda deve ser I.",
+      "Não atende ao comando. Controle de perecíveis (II) reduz perdas, não concilia registros; confronto físico e sistêmico (III) corresponde ao primeiro efeito, não ao segundo.",
+      "Não atende ao comando. Classificação (IV) padroniza a destinação, não é o mecanismo principal de conciliação dos registros; III pertence à primeira posição.",
+      "Não atende ao comando. III corresponde corretamente à primeira posição, mas a segunda deve ser I (rotatividade/criticidade), a terceira IV (classificação) e a quarta II (perecíveis).",
+      "Resposta do gabarito. III reconcilia registros, I prioriza acesso por uso e criticidade, IV padroniza classificação e II reduz perdas por perecimento; essa é a correspondência completa."
+    ]
   }
 ];
